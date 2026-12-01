@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "<research-root>/projects/study-002/qa/exports/audit-record-P-laplace0.8-n1000-audit-1.json" --data website/dist/data.json --run results/runs/eval-1
+exit 0
+export check PASS (P-laplace0.8-n1000 audit 0)
+

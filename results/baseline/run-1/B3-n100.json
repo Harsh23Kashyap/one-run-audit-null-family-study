@@ -1,0 +1,104 @@
+{
+ "summary": {
+  "cell": {
+   "id": "B3-n100",
+   "mechanism": "rr",
+   "params": {
+    "eps": 3.2,
+    "delta": 0.01
+   },
+   "n": 100,
+   "r": 20,
+   "delta": 0.01,
+   "rule": "score"
+  },
+  "true_eps": 3.2,
+  "n_audits": 5,
+  "base_seed": 7,
+  "cell_index": 10,
+  "sim_seconds": 0.001,
+  "bound_seconds": 0.028,
+  "families": {
+   "four_atom": {
+    "eps_mean": 1.5465183697376332,
+    "eps_sd": 0.2959770009587366,
+    "eps_min": 1.2222918098819768,
+    "eps_max": 1.7626694096414042,
+    "exceed_count": 0,
+    "status_counts": {
+     "ok": 5,
+     "nothing_rejected": 0,
+     "ceiling": 0
+    },
+    "predicted_exceedance": 0.0,
+    "critical_u": -1
+   },
+   "steinke": {
+    "eps_mean": 0.0,
+    "eps_sd": 0.0,
+    "eps_min": 0.0,
+    "eps_max": 0.0
+   },
+   "steinke_shifted": {
+    "eps_mean": 0.0,
+    "eps_sd": 0.0,
+    "eps_min": 0.0,
+    "eps_max": 0.0
+   }
+  },
+  "u_mean": 0.4,
+  "u_sd": 0.5477225575051662
+ },
+ "audits": [
+  {
+   "audit": 0,
+   "u": 1
+  },
+  {
+   "audit": 1,
+   "u": 1
+  },
+  {
+   "audit": 2,
+   "u": 0
+  },
+  {
+   "audit": 3,
+   "u": 0
+  },
+  {
+   "audit": 4,
+   "u": 0
+  }
+ ],
+ "per_u": {
+  "0": {
+   "four_atom": {
+    "eps": 1.7626694096414042,
+    "theta": 1.7626694096414042,
+    "status": "ok",
+    "exceeds": false
+   },
+   "steinke": {
+    "eps": 0.0
+   },
+   "steinke_shifted": {
+    "eps": 0.0
+   }
+  },
+  "1": {
+   "four_atom": {
+    "eps": 1.2222918098819768,
+    "theta": 1.2222918098819768,
+    "status": "ok",
+    "exceeds": false
+   },
+   "steinke": {
+    "eps": 0.0
+   },
+   "steinke_shifted": {
+    "eps": 0.0
+   }
+  }
+ }
+}

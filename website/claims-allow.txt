@@ -1,0 +1,7 @@
+# Numbers on the page that are identifiers or version labels, not results.
+# arXiv identifier of the paper (2509.08704v2)
+2509
+# SIL Open Font License version
+1.1
+# Creative Commons Attribution license version of Unslop
+4.0

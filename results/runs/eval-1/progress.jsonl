@@ -1,0 +1,26 @@
+{"at": "2026-12-01T01:28:46+0530", "config": "scripts/extension_config.json", "event": "start"}
+{"cell": "P-laplace0.8-n1000", "event": "cell_done", "seconds": 3.66}
+{"cell": "S-laplace0.8-n100", "event": "cell_done", "seconds": 0.55}
+{"cell": "S-laplace0.8-n10000", "event": "cell_done", "seconds": 11.22}
+{"cell": "S-laplace0.8-n100000", "event": "cell_done", "seconds": 59.37}
+{"cell": "S-rr3.2-d1e-2-n100", "event": "cell_done", "seconds": 0.48}
+{"cell": "S-rr3.2-d1e-2-n1000", "event": "cell_done", "seconds": 1.48}
+{"cell": "S-rr3.2-d1e-2-n10000", "event": "cell_done", "seconds": 5.84}
+{"cell": "S-rr3.2-d1e-2-n100000", "event": "cell_done", "seconds": 36.51}
+{"cell": "S-rr3.2-d1e-4-n100", "event": "cell_done", "seconds": 0.48}
+{"cell": "S-rr3.2-d1e-4-n1000", "event": "cell_done", "seconds": 1.69}
+{"cell": "S-rr3.2-d1e-4-n10000", "event": "cell_done", "seconds": 6.01}
+{"cell": "S-rr3.2-d1e-4-n100000", "event": "cell_done", "seconds": 36.48}
+{"cell": "S-gauss1-n100", "event": "cell_done", "seconds": 0.5}
+{"cell": "S-gauss1-n1000", "event": "cell_done", "seconds": 2.9}
+{"cell": "S-gauss1-n10000", "event": "cell_done", "seconds": 9.67}
+{"cell": "S-gauss1-n100000", "event": "cell_done", "seconds": 58.97}
+{"cell": "S-sgm0.8q0.5-n100", "event": "cell_done", "seconds": 0.57}
+{"cell": "S-sgm0.8q0.5-n1000", "event": "cell_done", "seconds": 3.56}
+{"cell": "S-sgm0.8q0.5-n10000", "event": "cell_done", "seconds": 12.27}
+{"cell": "S-sgm0.8q0.5-n100000", "event": "cell_done", "seconds": 69.04}
+{"cell": "S-gauss1-balanced-n1000", "event": "cell_done", "seconds": 2.37}
+{"cell": "S-sgm0.8q0.5-balanced-n1000", "event": "cell_done", "seconds": 3.1}
+{"cell": "S-gauss1-balanced-n10000", "event": "cell_done", "seconds": 8.76}
+{"cell": "S-sgm0.8q0.5-balanced-n10000", "event": "cell_done", "seconds": 12.2}
+{"at": "2026-12-01T01:34:33+0530", "event": "end"}

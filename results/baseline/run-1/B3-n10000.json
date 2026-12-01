@@ -1,0 +1,132 @@
+{
+ "summary": {
+  "cell": {
+   "id": "B3-n10000",
+   "mechanism": "rr",
+   "params": {
+    "eps": 3.2,
+    "delta": 0.01
+   },
+   "n": 10000,
+   "r": 2000,
+   "delta": 0.01,
+   "rule": "score"
+  },
+  "true_eps": 3.2,
+  "n_audits": 5,
+  "base_seed": 7,
+  "cell_index": 12,
+  "sim_seconds": 0.009,
+  "bound_seconds": 0.153,
+  "families": {
+   "four_atom": {
+    "eps_mean": 2.9636959557644875,
+    "eps_sd": 0.09296004700812353,
+    "eps_min": 2.8426965124997494,
+    "eps_max": 3.101364121280712,
+    "exceed_count": 0,
+    "status_counts": {
+     "ok": 5,
+     "nothing_rejected": 0,
+     "ceiling": 0
+    },
+    "predicted_exceedance": 0.04662396946768586,
+    "critical_u": 60
+   },
+   "steinke": {
+    "eps_mean": 0.0,
+    "eps_sd": 0.0,
+    "eps_min": 0.0,
+    "eps_max": 0.0
+   },
+   "steinke_shifted": {
+    "eps_mean": 0.0,
+    "eps_sd": 0.0,
+    "eps_min": 0.0,
+    "eps_max": 0.0
+   }
+  },
+  "u_mean": 77.8,
+  "u_sd": 7.52994023880668
+ },
+ "audits": [
+  {
+   "audit": 0,
+   "u": 77
+  },
+  {
+   "audit": 1,
+   "u": 88
+  },
+  {
+   "audit": 2,
+   "u": 67
+  },
+  {
+   "audit": 3,
+   "u": 80
+  },
+  {
+   "audit": 4,
+   "u": 77
+  }
+ ],
+ "per_u": {
+  "67": {
+   "four_atom": {
+    "eps": 3.101364121280712,
+    "theta": 3.101364121280712,
+    "status": "ok",
+    "exceeds": false
+   },
+   "steinke": {
+    "eps": 0.0
+   },
+   "steinke_shifted": {
+    "eps": 0.0
+   }
+  },
+  "77": {
+   "four_atom": {
+    "eps": 2.970252221348346,
+    "theta": 2.970252221348346,
+    "status": "ok",
+    "exceeds": false
+   },
+   "steinke": {
+    "eps": 0.0
+   },
+   "steinke_shifted": {
+    "eps": 0.0
+   }
+  },
+  "80": {
+   "four_atom": {
+    "eps": 2.933914702345284,
+    "theta": 2.933914702345284,
+    "status": "ok",
+    "exceeds": false
+   },
+   "steinke": {
+    "eps": 0.0
+   },
+   "steinke_shifted": {
+    "eps": 0.0
+   }
+  },
+  "88": {
+   "four_atom": {
+    "eps": 2.8426965124997494,
+    "theta": 2.8426965124997494,
+    "status": "ok",
+    "exceeds": false
+   },
+   "steinke": {
+    "eps": 0.0
+   },
+   "steinke_shifted": {
+    "eps": 0.0
+   }
+  }
+ }
+}

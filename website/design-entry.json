@@ -1,0 +1,10 @@
+{
+ "slug": "study-002",
+ "institution": "University of California, Los Angeles",
+ "area": "privacy auditing of differentially private mechanisms",
+ "accent": "#0c616e",
+ "type_pairing": "Atkinson Hyperlegible Next text and headings / Atkinson Hyperlegible Mono readings and counts",
+ "archetype": "split first screen: claim column beside the mirrored readings chart of the primary setting, then an audit inspector with a setting picker, audit stepper, family comparison and export",
+ "signature": "calibration mirror: one null family's eps readings for 1,000 audits as stems above a shared axis and a second family's below it, a true-eps reference line crossing both, readings above the truth in petrol teal, the selected audit's two readings joined by a connector",
+ "motion": "user-started finite replay that adds the 1,000 audits to the mirror in run order, 40 batches of 25; pausable, stops on a hidden tab, skipped under reduced motion; no entrance motion"
+}

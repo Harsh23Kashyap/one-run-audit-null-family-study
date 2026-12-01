@@ -1,0 +1,22 @@
+dev computation, no simulated audits; exact under Theorem 2 equality (special case)
+gaussian mu=1  d=1e-05 true=4.377 n=   100 r=   20 E[T]=     2.7 | gdp: P(exceed)=0.0000 eps@E[T]=1.410 | four_atom: P(exceed)=0.0000 eps@E[T]=0.647 | laplace: P(exceed)=0.0000 eps@E[T]=0.647
+gaussian mu=1  d=1e-05 true=4.377 n=  1000 r=  200 E[T]=    26.3 | gdp: P(exceed)=0.0488 eps@E[T]=3.553 | four_atom: P(exceed)=0.0000 eps@E[T]=1.545 | laplace: P(exceed)=0.0000 eps@E[T]=1.545
+gaussian mu=1  d=1e-05 true=4.377 n= 10000 r= 2000 E[T]=   262.3 | gdp: P(exceed)=0.0441 eps@E[T]=4.118 | four_atom: P(exceed)=0.0000 eps@E[T]=1.782 | laplace: P(exceed)=0.0000 eps@E[T]=1.782
+gaussian mu=1  d=1e-05 true=4.377 n=100000 r=20000 E[T]=  2622.9 | gdp: P(exceed)=0.0498 eps@E[T]=4.295 | four_atom: P(exceed)=0.0000 eps@E[T]=1.856 | laplace: P(exceed)=0.0000 eps@E[T]=1.856
+rr 3.2,1e-2    d=0.01 true=3.200 n=   100 r=   20 E[T]=     0.7 | gdp: P(exceed)=0.0000 eps@E[T]=1.461 | four_atom: P(exceed)=0.0000 eps@E[T]=1.222 | laplace: P(exceed)=0.0000 eps@E[T]=1.268
+rr 3.2,1e-2    d=0.01 true=3.200 n=  1000 r=  200 E[T]=     7.4 | gdp: P(exceed)=0.6715 eps@E[T]=3.435 | four_atom: P(exceed)=0.0196 eps@E[T]=2.616 | laplace: P(exceed)=0.0581 eps@E[T]=2.650
+rr 3.2,1e-2    d=0.01 true=3.200 n= 10000 r= 2000 E[T]=    74.4 | gdp: P(exceed)=1.0000 eps@E[T]=3.995 | four_atom: P(exceed)=0.0466 eps@E[T]=3.008 | laplace: P(exceed)=0.0767 eps@E[T]=3.042
+rr 3.2,1e-2    d=0.01 true=3.200 n=100000 r=20000 E[T]=   744.1 | gdp: P(exceed)=1.0000 eps@E[T]=4.180 | four_atom: P(exceed)=0.0466 eps@E[T]=3.138 | laplace: P(exceed)=0.2209 eps@E[T]=3.172
+rr 3.2,1e-4    d=0.0001 true=3.200 n=   100 r=   20 E[T]=     0.8 | gdp: P(exceed)=0.4499 eps@E[T]=2.536 | four_atom: P(exceed)=0.0000 eps@E[T]=1.288 | laplace: P(exceed)=0.0000 eps@E[T]=1.288
+rr 3.2,1e-4    d=0.0001 true=3.200 n=  1000 r=  200 E[T]=     7.8 | gdp: P(exceed)=1.0000 eps@E[T]=5.194 | four_atom: P(exceed)=0.0445 eps@E[T]=2.571 | laplace: P(exceed)=0.0445 eps@E[T]=2.571
+rr 3.2,1e-4    d=0.0001 true=3.200 n= 10000 r= 2000 E[T]=    78.3 | gdp: P(exceed)=1.0000 eps@E[T]=6.073 | four_atom: P(exceed)=0.0407 eps@E[T]=3.011 | laplace: P(exceed)=0.0407 eps@E[T]=3.012
+rr 3.2,1e-4    d=0.0001 true=3.200 n=100000 r=20000 E[T]=   782.9 | gdp: P(exceed)=1.0000 eps@E[T]=6.325 | four_atom: P(exceed)=0.0478 eps@E[T]=3.140 | laplace: P(exceed)=0.0478 eps@E[T]=3.140
+laplace m=0.8  d=1e-05 true=0.800 n=   100 r=   20 E[T]=     6.2 | gdp: P(exceed)=0.2088 eps@E[T]=0.000(nothing_rejected) | four_atom: P(exceed)=0.0289 eps@E[T]=0.000(nothing_rejected) | laplace: P(exceed)=0.0289 eps@E[T]=0.000(nothing_rejected)
+laplace m=0.8  d=1e-05 true=0.800 n=  1000 r=  200 E[T]=    62.0 | gdp: P(exceed)=0.8735 eps@E[T]=1.154 | four_atom: P(exceed)=0.0374 eps@E[T]=0.540 | laplace: P(exceed)=0.0374 eps@E[T]=0.540
+laplace m=0.8  d=1e-05 true=0.800 n= 10000 r= 2000 E[T]=   620.1 | gdp: P(exceed)=1.0000 eps@E[T]=1.576 | four_atom: P(exceed)=0.0469 eps@E[T]=0.720 | laplace: P(exceed)=0.0469 eps@E[T]=0.720
+laplace m=0.8  d=1e-05 true=0.800 n=100000 r=20000 E[T]=  6200.5 | gdp: P(exceed)=1.0000 eps@E[T]=1.706 | four_atom: P(exceed)=0.0492 eps@E[T]=0.775 | laplace: P(exceed)=0.0492 eps@E[T]=0.775
+sgm 0.8,q0.5   d=1e-05 true=2.599 n=   100 r=   20 E[T]=     6.7 | gdp: P(exceed)=0.0034 eps@E[T]=0.000(nothing_rejected) | four_atom: P(exceed)=0.0000 eps@E[T]=0.000(nothing_rejected) | laplace: P(exceed)=0.0000 eps@E[T]=0.000(nothing_rejected)
+sgm 0.8,q0.5   d=1e-05 true=2.599 n=  1000 r=  200 E[T]=    66.7 | gdp: P(exceed)=0.0000 eps@E[T]=0.903 | four_atom: P(exceed)=0.0000 eps@E[T]=0.431 | laplace: P(exceed)=0.0000 eps@E[T]=0.431
+sgm 0.8,q0.5   d=1e-05 true=2.599 n= 10000 r= 2000 E[T]=   666.6 | gdp: P(exceed)=0.0000 eps@E[T]=1.326 | four_atom: P(exceed)=0.0000 eps@E[T]=0.613 | laplace: P(exceed)=0.0000 eps@E[T]=0.613
+sgm 0.8,q0.5   d=1e-05 true=2.599 n=100000 r=20000 E[T]=  6665.8 | gdp: P(exceed)=0.0000 eps@E[T]=1.455 | four_atom: P(exceed)=0.0000 eps@E[T]=0.668 | laplace: P(exceed)=0.0000 eps@E[T]=0.669
+seconds 1.8

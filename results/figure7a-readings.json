@@ -1,0 +1,142 @@
+{
+ "what": "Bar heights read from Figure 7(a) of the paper (arXiv 2509.08704v2, page 11: randomized response, eps = 3.2, delta = 1e-4, r = n/5), next to this study's values for the same settings. A reading of a published figure, not a run output.",
+ "how": "Page 11 of private/papers/2509.08704v2.pdf rendered at 400 dpi with pdftoppm (-f 11 -l 11 -r 400 -x 330 -y 1460 -W 1300 -H 760), saved as private/papers/pages/fig7a-400dpi.png. The y axis was calibrated from its ten tick marks (eps 0 at pixel row 611, 128 rows per unit, largest tick residual 0 rows). As for Figure 7(b), a bar's height is the median, over its pixel columns, of the highest row of bar colour reached by walking up from the x axis. One rule was added: a column counts only if the pixel right above that row is background, so columns whose top is hidden under an error-bar cap, an error-bar line or the dashed true-eps line are left out. Check: the dashed true-eps line is centred on row 201, which this calibration reads as 3.203. Script: private/notes/read_fig7a_bars.py (argument a for this panel).",
+ "precision": "About 0.02 eps. Error-bar caps cover most columns of the bar tops for Steinke et al. at n = 10^5 and 10^6 and for the paper's method at n = 10^6, so those readings rest on 10, 10 and 5 of 40 columns. The n = 10^4 bar for the paper's method ends under the legend box, which is drawn at 80 percent opacity, so its reading is a range: the top of its solid fill at the legend's lower edge (low) and the top of its fill seen through the legend (high).",
+ "read_at": "2026-12-01T08:30+0530",
+ "cross_check_on_figure_7b": {
+  "what": "The same script with argument b, on the Figure 7(b) crop used in results/figure7b-readings.json (-x 330 -y 2240 -W 1300 -H 700).",
+  "readings": {
+   "steinke_n_100": 0.492,
+   "ours": {
+    "n_100": 2.422,
+    "n_1000": 2.664,
+    "n_10000": {
+     "low": 2.906,
+     "high": 2.984
+    },
+    "n_100000": 3.133,
+    "n_1000000": 3.187
+   }
+  },
+  "result": "Within 0.01 of results/figure7b-readings.json at n = 10^2 to 10^5. At n = 10^6, a setting this study does not have, it reads 3.187 against 3.16 there; most columns of that bar top lie under its error-bar caps."
+ },
+ "figure_7a": {
+  "true_eps_line": 3.2,
+  "steinke": {
+   "n_100": 2.4,
+   "n_1000": 1.8,
+   "n_10000": 2.44,
+   "n_100000": 2.34,
+   "n_1000000": 2.28
+  },
+  "ours": {
+   "n_100": 2.61,
+   "n_1000": 2.33,
+   "n_10000": {
+    "low": 2.91,
+    "high": 2.98
+   },
+   "n_100000": 3.15,
+   "n_1000000": 3.18
+  },
+  "ours_note": "Ours is the paper's method as plotted; the figure does not name the null family it searched. The error bars were not read. This study has no n = 10^6 setting."
+ },
+ "this_study": {
+  "n_100": {
+   "cell": "S-rr3.2-d1e-4-n100",
+   "audits": 1000,
+   "steinke_eps_mean": 1.4357249706629664,
+   "steinke_mean_over_true": 0.448664053332177,
+   "four_atom_eps_mean": 1.4598941502967782,
+   "four_atom_mean_over_true": 0.45621692196774316,
+   "pointers": {
+    "audits": "results/runs/eval-1.report.json#/cells/8/n_audits",
+    "steinke_eps_mean": "results/runs/eval-1.report.json#/cells/8/families/steinke/eps_mean",
+    "steinke_mean_over_true": "results/runs/eval-1.report.json#/cells/8/families/steinke/mean_over_true",
+    "four_atom_eps_mean": "results/runs/eval-1.report.json#/cells/8/families/four_atom/eps_mean",
+    "four_atom_mean_over_true": "results/runs/eval-1.report.json#/cells/8/families/four_atom/mean_over_true"
+   }
+  },
+  "n_1000": {
+   "cell": "S-rr3.2-d1e-4-n1000",
+   "audits": 1000,
+   "steinke_eps_mean": 2.5549224151223897,
+   "steinke_mean_over_true": 0.7984132547257468,
+   "four_atom_eps_mean": 2.6128683985516528,
+   "four_atom_mean_over_true": 0.8165213745473915,
+   "pointers": {
+    "audits": "results/runs/eval-1.report.json#/cells/9/n_audits",
+    "steinke_eps_mean": "results/runs/eval-1.report.json#/cells/9/families/steinke/eps_mean",
+    "steinke_mean_over_true": "results/runs/eval-1.report.json#/cells/9/families/steinke/mean_over_true",
+    "four_atom_eps_mean": "results/runs/eval-1.report.json#/cells/9/families/four_atom/eps_mean",
+    "four_atom_mean_over_true": "results/runs/eval-1.report.json#/cells/9/families/four_atom/mean_over_true"
+   }
+  },
+  "n_10000": {
+   "cell": "S-rr3.2-d1e-4-n10000",
+   "audits": 1000,
+   "steinke_eps_mean": 2.900837776305154,
+   "steinke_mean_over_true": 0.9065118050953606,
+   "four_atom_eps_mean": 3.0159419007575012,
+   "four_atom_mean_over_true": 0.9424818439867191,
+   "pointers": {
+    "audits": "results/runs/eval-1.report.json#/cells/10/n_audits",
+    "steinke_eps_mean": "results/runs/eval-1.report.json#/cells/10/families/steinke/eps_mean",
+    "steinke_mean_over_true": "results/runs/eval-1.report.json#/cells/10/families/steinke/mean_over_true",
+    "four_atom_eps_mean": "results/runs/eval-1.report.json#/cells/10/families/four_atom/eps_mean",
+    "four_atom_mean_over_true": "results/runs/eval-1.report.json#/cells/10/families/four_atom/mean_over_true"
+   }
+  },
+  "n_100000": {
+   "cell": "S-rr3.2-d1e-4-n100000",
+   "audits": 1000,
+   "steinke_eps_mean": 2.8338235700894145,
+   "steinke_mean_over_true": 0.885569865652942,
+   "four_atom_eps_mean": 3.1398984874544342,
+   "four_atom_mean_over_true": 0.9812182773295106,
+   "pointers": {
+    "audits": "results/runs/eval-1.report.json#/cells/11/n_audits",
+    "steinke_eps_mean": "results/runs/eval-1.report.json#/cells/11/families/steinke/eps_mean",
+    "steinke_mean_over_true": "results/runs/eval-1.report.json#/cells/11/families/steinke/mean_over_true",
+    "four_atom_eps_mean": "results/runs/eval-1.report.json#/cells/11/families/four_atom/eps_mean",
+    "four_atom_mean_over_true": "results/runs/eval-1.report.json#/cells/11/families/four_atom/mean_over_true"
+   }
+  }
+ },
+ "differences": {
+  "what": "Computed from the stored values above, rounded to 0.01. steinke_minus_bar: this study's Steinke et al. mean minus the Steinke et al. bar. four_atom_minus_ours_bar: this study's family-free (four-atom) mean minus the bar for the paper's method. lead_over_steinke: the paper's method minus Steinke et al. in the figure, and the four-atom mean minus the Steinke et al. mean here.",
+  "steinke_minus_bar": {
+   "n_100": -0.96,
+   "n_1000": 0.75,
+   "n_10000": 0.46,
+   "n_100000": 0.49
+  },
+  "four_atom_minus_ours_bar": {
+   "n_100": -1.15,
+   "n_1000": 0.28,
+   "n_10000": {
+    "vs_low": 0.11,
+    "vs_high": 0.04
+   },
+   "n_100000": -0.01
+  },
+  "lead_over_steinke": {
+   "figure": {
+    "n_100": 0.21,
+    "n_1000": 0.53,
+    "n_10000": {
+     "low": 0.47,
+     "high": 0.54
+    },
+    "n_100000": 0.81
+   },
+   "this_study": {
+    "n_100": 0.02,
+    "n_1000": 0.06,
+    "n_10000": 0.12,
+    "n_100000": 0.31
+   }
+  }
+ },
+ "comparison": "At n = 10^2 both of this study's means sit below the bars: Steinke et al. by 0.96 and the family-free null by 1.15 against the paper's method. From n = 10^3 to 10^5 this study's Steinke et al. means sit 0.46 to 0.75 above their bars, and the family-free null sits within 0.28 of the bars for the paper's method (+0.28, +0.04 to +0.11 and -0.01). The family-free null stays above Steinke et al. at every n, as the paper's method does in the figure, but its lead is 0.02 to 0.31 here against 0.21 to 0.81 in the figure. The cause was not checked."
+}

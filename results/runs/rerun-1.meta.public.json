@@ -1,0 +1,21 @@
+{
+ "environment": "fresh venv environment/clean/.venv built from environment/uv.lock by uv sync --frozen --no-cache (wheels downloaded and hash-checked against the lock, uv cache not used): CPython 3.13.14, numpy 2.5.5, scipy 1.18.1; bytecode caches off (PYTHONDONTWRITEBYTECODE=1, python -B, PYTHONPYCACHEPREFIX set to a directory that does not exist, so src/famaudit/__pycache__ is never read); empty environment (env -i), network denied (sandbox-exec); new output directory results/runs/rerun-1",
+ "commands": [
+  "cd <research-root>/projects/study-002/environment && UV_PROJECT_ENVIRONMENT=<research-root>/projects/study-002/environment/clean/.venv UV_PYTHON_DOWNLOADS=never uv sync --frozen --no-cache --no-install-project",
+  "cd <research-root>/projects/study-002 && /usr/bin/env -i HOME=/tmp PATH=/usr/bin:/bin PYTHONDONTWRITEBYTECODE=1 PYTHONPYCACHEPREFIX=<research-root>/projects/study-002/environment/clean/no-pycache environment/clean/.venv/bin/python -B scripts/run_extension.py --out results/runs/rerun-1 --check-only",
+  "cd <research-root>/toolkit && python3 -m prt heavy -- /usr/bin/sandbox-exec -p '(version 1)(allow default)(deny network*)' /usr/bin/env -i HOME=/tmp PATH=/usr/bin:/bin PYTHONDONTWRITEBYTECODE=1 PYTHONPYCACHEPREFIX=<research-root>/projects/study-002/environment/clean/no-pycache <research-root>/projects/study-002/environment/clean/.venv/bin/python -B <research-root>/projects/study-002/scripts/run_extension.py --out results/runs/rerun-1 >> <research-root>/projects/study-002/results/runs/rerun-1.console.log 2>&1",
+  "cd <research-root>/projects/study-002 && environment/clean/.venv/bin/python -B validate/compare_rerun.py --a results/runs/eval-1 --b results/runs/rerun-1 --out results/rerun.json --meta results/runs/rerun-1.meta.json"
+ ],
+ "same_machine": true,
+ "rule_source": "PROTOCOL.md, Rerun tolerance: on this machine every u exact and every reported eps to 1e-9",
+ "timing": {
+  "queued": "2026-12-01T01:43:58+0530",
+  "started": "2026-12-01T02:42:39+0530",
+  "ended": "2026-12-01T02:48:30+0530",
+  "note": "58 min 41 s waiting for a heavy-job slot held by other packages, 5 min 51 s running; exit 0"
+ },
+ "checks_after_run": {
+  "pycache_prefix_dir_created": false,
+  "pyc_files_written_under_src_or_scripts": 0
+ }
+}

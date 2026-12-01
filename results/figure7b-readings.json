@@ -1,0 +1,83 @@
+{
+ "what": "Bar heights read from Figure 7(b) of the paper (arXiv 2509.08704v2, page 11: randomized response, eps = 3.2, delta = 1e-2, r = n/5), next to this study's values for the same settings. A reading of a published figure, not a run output.",
+ "how": "Page 11 of private/papers/2509.08704v2.pdf rendered at 400 dpi with pdftoppm (-f 11 -l 11 -r 400 -x 330 -y 2240 -W 1300 -H 700), saved as private/papers/pages/fig7b-400dpi.png. The y axis was calibrated from its ten tick marks (eps 0 at pixel row 619, 128 rows per unit). A bar's height is the median, over its pixel columns, of the highest row of bar colour reached by walking up from the x axis. Check: the dashed true-eps line is centred on row 209, which this calibration reads as 3.203.",
+ "precision": "About 0.02 eps for bars clear of the legend. The n = 10^4 bar top lies under the legend box, so its reading is a range.",
+ "read_at": "2026-12-01T04:53+0530",
+ "figure_7b": {
+  "true_eps_line": 3.2,
+  "steinke": {
+   "n_100": 0.49,
+   "n_1000": null,
+   "n_10000": null,
+   "n_100000": null,
+   "n_1000000": null
+  },
+  "steinke_note": "No Steinke et al. bar is drawn from n = 10^3 on (no bar colour in the 20 pixel rows above the x axis); the caption says Steinke et al. fail to give any meaningful result when n > 10^2.",
+  "ours": {
+   "n_100": 2.42,
+   "n_1000": 2.66,
+   "n_10000": {
+    "low": 2.91,
+    "high": 2.98
+   },
+   "n_100000": 3.13,
+   "n_1000000": 3.16
+  },
+  "ours_note": "Ours is the paper's method as plotted; the figure does not name the null family it searched. This study has no n = 10^6 setting."
+ },
+ "this_study": {
+  "n_100": {
+   "cell": "S-rr3.2-d1e-2-n100",
+   "audits": 1000,
+   "steinke_eps_max": 0.0,
+   "four_atom_eps_mean": 1.4233264733856397,
+   "four_atom_mean_over_true": 0.4447895229330124,
+   "pointers": {
+    "audits": "results/runs/eval-1.report.json#/cells/4/n_audits",
+    "steinke_eps_max": "results/runs/eval-1.report.json#/cells/4/families/steinke/eps_max",
+    "four_atom_eps_mean": "results/runs/eval-1.report.json#/cells/4/families/four_atom/eps_mean",
+    "four_atom_mean_over_true": "results/runs/eval-1.report.json#/cells/4/families/four_atom/mean_over_true"
+   }
+  },
+  "n_1000": {
+   "cell": "S-rr3.2-d1e-2-n1000",
+   "audits": 1000,
+   "steinke_eps_max": 0.0,
+   "four_atom_eps_mean": 2.595159743652873,
+   "four_atom_mean_over_true": 0.8109874198915227,
+   "pointers": {
+    "audits": "results/runs/eval-1.report.json#/cells/5/n_audits",
+    "steinke_eps_max": "results/runs/eval-1.report.json#/cells/5/families/steinke/eps_max",
+    "four_atom_eps_mean": "results/runs/eval-1.report.json#/cells/5/families/four_atom/eps_mean",
+    "four_atom_mean_over_true": "results/runs/eval-1.report.json#/cells/5/families/four_atom/mean_over_true"
+   }
+  },
+  "n_10000": {
+   "cell": "S-rr3.2-d1e-2-n10000",
+   "audits": 1000,
+   "steinke_eps_max": 0.0,
+   "four_atom_eps_mean": 3.0095239019945783,
+   "four_atom_mean_over_true": 0.9404762193733057,
+   "pointers": {
+    "audits": "results/runs/eval-1.report.json#/cells/6/n_audits",
+    "steinke_eps_max": "results/runs/eval-1.report.json#/cells/6/families/steinke/eps_max",
+    "four_atom_eps_mean": "results/runs/eval-1.report.json#/cells/6/families/four_atom/eps_mean",
+    "four_atom_mean_over_true": "results/runs/eval-1.report.json#/cells/6/families/four_atom/mean_over_true"
+   }
+  },
+  "n_100000": {
+   "cell": "S-rr3.2-d1e-2-n100000",
+   "audits": 1000,
+   "steinke_eps_max": 0.0,
+   "four_atom_eps_mean": 3.140632769048544,
+   "four_atom_mean_over_true": 0.98144774032767,
+   "pointers": {
+    "audits": "results/runs/eval-1.report.json#/cells/7/n_audits",
+    "steinke_eps_max": "results/runs/eval-1.report.json#/cells/7/families/steinke/eps_max",
+    "four_atom_eps_mean": "results/runs/eval-1.report.json#/cells/7/families/four_atom/eps_mean",
+    "four_atom_mean_over_true": "results/runs/eval-1.report.json#/cells/7/families/four_atom/mean_over_true"
+   }
+  }
+ },
+ "comparison": "From n = 10^3 to 10^5 both show Steinke et al. at 0 (no bar) and the family-free null within 0.1 of the plotted bar for the paper's method (differences 0.065, 0.03 to 0.10 and 0.011). At n = 10^2 they differ: the figure shows Steinke et al. at 0.49 and the paper's method at 2.42; this study's 1,000 audits gave Steinke et al. 0 in every audit and a family-free mean of 1.423. The cause was not checked."
+}

@@ -1,0 +1,15 @@
+{
+  "name": "one-run-audit-study-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "data": "python3 build/project_data.py",
+    "build": "npm run data && tsc && vite build",
+    "check": "python3 build/check_projection.py && python3 tools/check_export.py --self-test --data dist/data.json",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "vite": "^7.2.0"
+  }
+}

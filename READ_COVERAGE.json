@@ -1,0 +1,76 @@
+{
+  "paper": {
+    "title": "Tight Privacy Audit in One Run",
+    "version": "arXiv 2509.08704v2 (18 Sep 2026)",
+    "url": "https://arxiv.org/abs/2509.08704v2",
+    "pdf_sha256": "1a8e116e5ed714c7255b0af39a976e6d4bada60f70072148405823131bc46f3b"
+  },
+  "pages_total": 18,
+  "pages_read": 18,
+  "pages_read_how": "all 18 pages viewed as 120 dpi images; full text also extracted with pdftotext; Figures 3 and 5 re-read at 300 dpi to read bar heights",
+  "figures_total": 13,
+  "figures_inspected": [
+    "Figure 1 (p5): audit framework diagram, n bits, one run of M, decoder scores, r released",
+    "Figure 2 (p6): base distribution pairs P, Q and trade-off curves for 1-GDP, Laplace mu=0.5, (0.5, 0.1)-DP",
+    "Figure 3 (p10): special case, Gaussian mechanism 0.4/0.8/1.6-GDP, Steinke vs Xiang vs ours, r=n/5, delta=1e-5",
+    "Figure 4 (p10): special case, Laplace Lap(0,1) vs Lap(0.4/0.8/1.6,1), Steinke vs Xiang vs ours, r=n/5",
+    "Figure 5 (p10): general case, Gaussian 0.5/1/2-GDP, Steinke vs Mahloujifar vs ours, r=n/5, delta=1e-5",
+    "Figure 6 (p11): DP-SGD white-box audit on CIFAR-10, privacy upper bound 1/2/4/8, n=1e4, r=n/2",
+    "Figure 7 (p11): randomized response eps=3.2, delta=1e-4 and 1e-2, Steinke vs ours, r=n/5",
+    "Figure 8 (p12): base distribution pair for the sub-sampled Gaussian 2-GDP, q=0.5",
+    "Figure 9 (p12): sub-sampled Gaussian 0.2/0.4/0.8-GDP, q=0.5, delta=1e-7, Steinke vs ours",
+    "Figure 10 (p12): p-value vs number of wrong guesses, randomized response eps=1, delta=0.01 and 0.1, n=r=100",
+    "Figure 11 (p12): fixed r=1000, varying n, Gaussian mechanism, ours vs Steinke, with guessing accuracy",
+    "Figure 12 (p13): 0.8-GDP, n=1e5, varying r, delta=1e-6 and 1e-4, ours vs Steinke, with accuracy",
+    "Figure 13 (p15): framework with the bit overwritten by an f-DP channel guess (proof device)"
+  ],
+  "tables_inspected": [
+    "Table 1 (p5): notation",
+    "Table 2 (p15): DP-SGD results for r=n/4",
+    "Table 3 (p15): DP-SGD results for r=n/2",
+    "Table 4 (p15): sub-sampled Gaussian results for q=0.1 and q=0.9"
+  ],
+  "code": {
+    "repo": "https://github.com/zihangxiang/tight-privacy-audit-in-one-run",
+    "commit": "4d0a20a22163d8653b4331b1aa310900a8bb1768",
+    "license": "none: no LICENSE, COPYING or NOTICE file in the tree at 4d0a20a; GitHub license endpoint returns 404. Private use only.",
+    "files_read": [
+      {"path": "onerun/__init__.py", "lines": 8},
+      {"path": "onerun/profile.py", "lines": 128},
+      {"path": "onerun/mechanisms.py", "lines": 206},
+      {"path": "onerun/tail.py", "lines": 106},
+      {"path": "onerun/audit.py", "lines": 101},
+      {"path": "onerun/validate.py", "lines": 52},
+      {"path": "compare/steinke.py", "lines": 58},
+      {"path": "compare/compare_methods.py", "lines": 138},
+      {"path": "examples/quickstart.py", "lines": 25},
+      {"path": "examples/compare_mechanisms.py", "lines": 39},
+      {"path": "examples/validate_all.py", "lines": 137},
+      {"path": "tests/test_all.py", "lines": 61},
+      {"path": "README.md", "lines": 71},
+      {"path": "docs/USAGE.md", "lines": 133},
+      {"path": "docs/IMPLEMENTATION.md", "lines": 205},
+      {"path": "docs/VALIDATION.md", "lines": 72},
+      {"path": "compare/README.md", "lines": 184},
+      {"path": "compare/RESULTS.txt (lines 1-120 of 192)", "lines": 120},
+      {"path": "examples/validate_all_output.txt (lines 1-12 and 92-116 of 116)", "lines": 37}
+    ]
+  },
+  "excluded": [
+    {"path": "compare/RESULTS.txt lines 121-192", "reason": "Markdown copies of the 60 rows already read in lines 1-120; first block spot-checked as identical"},
+    {"path": "examples/validate_all_output.txt lines 13-91", "reason": "per-setting Monte Carlo rows; the summary was read and the baseline stage regenerates these rows locally"},
+    {"path": ".gitignore", "reason": "2 lines, not code"},
+    {"path": "DP-SGD CIFAR-10 audit code (ResNet14 from the GitHub of reference [31])", "reason": "not in this repository; the experiment needs a GPU and is out of scope"},
+    {"path": "Steinke et al. reference implementation (original)", "reason": "not read; compare/steinke.py says it is a port; fidelity is an open question"},
+    {"path": "Mahloujifar et al. code", "reason": "not in this repository; the paper uses their best reported numbers rather than rerunning them"}
+  ],
+  "open_questions": [
+    "The reported eps comes from rejecting a null family (for example mu-GDP) and converting the rejected member to (eps, delta). That is a valid eps lower bound only if the mechanism's trade-off curve lies in that family. docs/IMPLEMENTATION.md section 9 states this assumption; the paper does not. How much lower is the bound with the family-free (eps, delta) null, and can a family-mismatched audit (for example a Laplace mechanism audited with the GDP family) overshoot the true eps?",
+    "The dashed true-eps lines in Figures 3 and 5 (captions: delta = 1e-5) read at 300 dpi as about 1.78, 3.74, 8.08 (0.4, 0.8, 1.6-GDP) and 2.24, 4.79, 10.57 (0.5, 1, 2-GDP). The closed-form mu-GDP values at delta = 1e-5 are 1.555, 3.387, 7.619, 1.993, 4.377, 9.997 (computed with the standard GDP delta(eps) formula). The plotted lines and the n = 1e6 bars sit 6 to 15 percent above these values. The repo's RESULTS.txt uses the closed-form values. Is the figure drawn at a different delta, or is it an error?",
+    "The paper's error bars come from 5 repeated runs, but compare/compare_methods.py feeds u = round(E[T]) instead of simulating audits. Which inputs produced Figures 3 to 5?",
+    "No experiment reports coverage: over many independent audits at 95 percent confidence, how often does the bound exceed the true eps? The repo's Monte Carlo check validates the tail formula on idealized independent channels, not end-to-end audits with the r/2 smallest and r/2 largest guessing rule.",
+    "The appendix says the white-box Dirac-canary DP-SGD result hardly depends on the network. Can Figure 6 be emulated on a CPU as a composed sub-sampled Gaussian mechanism?",
+    "Is compare/steinke.py a faithful port of Steinke et al.'s p_value_DP_audit and get_eps_audit? The original was not read.",
+    "The README claims IEEE S&P 2027; her publication page (checked 2026-12-01) does not list the paper yet."
+  ]
+}

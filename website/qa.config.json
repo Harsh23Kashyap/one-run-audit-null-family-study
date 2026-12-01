@@ -1,0 +1,21 @@
+{
+  "base": "/study/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["one-run-audit-study:prefs"],
+  "steps": [
+    {"name": "choose a Gaussian setting", "actions": [{"select": ["#setting", "S-gauss1-n1000"]}], "expect": [{"text": ["#case-line", "Gaussian mu 1, n = 1,000"]}, {"text": ["#legend", "GDP family: 49 of 1,000"]}]},
+    {"name": "type an audit number", "actions": [{"fill": ["#audit", "5"]}, {"press": "Enter"}], "expect": [{"text": ["#case-line", "Audit 5 of 1,000"]}]},
+    {"name": "next audit", "actions": [{"click": "#next"}], "expect": [{"text": ["#case-line", "Audit 6 of 1,000"]}]},
+    {"name": "compare with the Laplace family", "actions": [{"click": "input[name=below][value=laplace]"}], "expect": [{"text": ["#legend", "Laplace family"]}, {"text": ["#mirror-summary", "Laplace family"]}]},
+    {"name": "reject an out-of-range audit number", "actions": [{"fill": ["#audit", "1001"]}, {"press": "Enter"}], "expect": [{"text": ["#audit-help", "Enter a whole number from 1 to 1,000"]}, {"text": ["#case-line", "Audit 6 of 1,000"]}]},
+    {"name": "inspect the saved audit", "actions": [{"click": "#inspect-saved"}], "expect": [{"text": ["#case-line", "Audit 1 of 1,000 \\(record index 0\\) in Laplace shift 0.8"]}, {"text": ["#readings-body", "0.903"]}, {"text": ["#readings-body", "0.431"]}]},
+    {"name": "open methods and limits", "actions": [{"click": "summary >> text=Methods and limits"}], "expect": [{"visible": "details[open] >> text=search status"}]},
+    {"name": "start the replay", "actions": [{"click": "#play"}], "expect": [{"text": ["#playstate", "playing|done"]}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "colorSchemes": ["dark"],
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file} --data website/dist/data.json --run results/runs/eval-1"},
+  "minTabStops": 10
+}

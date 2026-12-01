@@ -1,0 +1,32 @@
+{
+ "n_audits": 1000,
+ "family": "gdp",
+ "control": "four_atom",
+ "exceed_family": 878,
+ "exceed_control": 41,
+ "rate_family": 0.878,
+ "rate_control": 0.041,
+ "wilson95_family": [
+  0.8562557152982502,
+  0.8968512552866701
+ ],
+ "wilson95_control": [
+  0.030364971082098315,
+  0.0551479932076413
+ ],
+ "clopper_pearson95_control": [
+  0.02958016853403612,
+  0.05521245931529929
+ ],
+ "discordant_family_only": 837,
+ "discordant_control_only": 0,
+ "mcnemar_exact_p": 2.182346090406108e-252,
+ "binomial_p_family_above_nominal": 0.0,
+ "predicted_rate_family": 0.8735265657779567,
+ "predicted_99_interval_counts": [
+  846,
+  900
+ ],
+ "simulation_agrees_with_prediction": true,
+ "decision": "supported"
+}

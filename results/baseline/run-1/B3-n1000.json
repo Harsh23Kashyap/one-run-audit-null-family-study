@@ -1,0 +1,118 @@
+{
+ "summary": {
+  "cell": {
+   "id": "B3-n1000",
+   "mechanism": "rr",
+   "params": {
+    "eps": 3.2,
+    "delta": 0.01
+   },
+   "n": 1000,
+   "r": 200,
+   "delta": 0.01,
+   "rule": "score"
+  },
+  "true_eps": 3.2,
+  "n_audits": 5,
+  "base_seed": 7,
+  "cell_index": 11,
+  "sim_seconds": 0.001,
+  "bound_seconds": 0.077,
+  "families": {
+   "four_atom": {
+    "eps_mean": 2.8820655883199056,
+    "eps_sd": 0.47379138052813213,
+    "eps_min": 2.5158495751077137,
+    "eps_max": 3.6744588477882534,
+    "exceed_count": 1,
+    "status_counts": {
+     "ok": 5,
+     "nothing_rejected": 0,
+     "ceiling": 0
+    },
+    "predicted_exceedance": 0.019566373053034103,
+    "critical_u": 2
+   },
+   "steinke": {
+    "eps_mean": 0.0,
+    "eps_sd": 0.0,
+    "eps_min": 0.0,
+    "eps_max": 0.0
+   },
+   "steinke_shifted": {
+    "eps_mean": 0.0,
+    "eps_sd": 0.0,
+    "eps_min": 0.0,
+    "eps_max": 0.0
+   }
+  },
+  "u_mean": 5.4,
+  "u_sd": 2.8809720581775866
+ },
+ "audits": [
+  {
+   "audit": 0,
+   "u": 5
+  },
+  {
+   "audit": 1,
+   "u": 8
+  },
+  {
+   "audit": 2,
+   "u": 1
+  },
+  {
+   "audit": 3,
+   "u": 5
+  },
+  {
+   "audit": 4,
+   "u": 8
+  }
+ ],
+ "per_u": {
+  "1": {
+   "four_atom": {
+    "eps": 3.6744588477882534,
+    "theta": 3.6744588477882534,
+    "status": "ok",
+    "exceeds": true
+   },
+   "steinke": {
+    "eps": 0.0
+   },
+   "steinke_shifted": {
+    "eps": 0.0
+   }
+  },
+  "5": {
+   "four_atom": {
+    "eps": 2.8520849717979235,
+    "theta": 2.8520849717979235,
+    "status": "ok",
+    "exceeds": false
+   },
+   "steinke": {
+    "eps": 0.0
+   },
+   "steinke_shifted": {
+    "eps": 0.0
+   }
+  },
+  "8": {
+   "four_atom": {
+    "eps": 2.5158495751077137,
+    "theta": 2.5158495751077137,
+    "status": "ok",
+    "exceeds": false
+   },
+   "steinke": {
+    "eps": 0.0
+   },
+   "steinke_shifted": {
+    "eps": 0.0
+   }
+  }
+ }
+}

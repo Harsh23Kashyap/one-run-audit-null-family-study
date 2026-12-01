@@ -1,0 +1,186 @@
+{
+ "what": "Bar heights read from Figure 5(b) of the paper (arXiv 2509.08704v2, page 10: Gaussian mechanism, 1-GDP, general case, r = n/5, delta = 1e-5, guesses by Steinke et al.'s balanced rule), next to this study's values for the same mechanism, delta and r. A reading of a published figure, not a run output.",
+ "how": "Page 10 of private/papers/2509.08704v2.pdf rendered at 400 dpi with pdftoppm (-f 10 -l 10 -r 400 -x 1180 -y 2060 -W 1100 -H 600). The y axis was calibrated from its eight tick marks (eps 0 at pixel row 568.54, 61.619 rows per unit, largest tick residual 0.327 rows). As for the Figure 7 files, a bar's height is the median, over its pixel columns, of the highest row of bar colour reached by walking up from the x axis, counting a column only if the pixel right above that row is background. Check: the dashed true-eps line spans rows 273 to 276, which this calibration reads as 4.772. Script: private/notes/read_fig5b_bars.py.",
+ "precision": "About 0.03 eps (one pixel row is 0.016 eps). Error-bar caps cover most columns of every Mahloujifar et al. bar top (4 or 5 of 27 to 28 columns used), of Steinke et al. at n = 10^6 (4 of 27) and of the paper's method at n = 10^6 (3 of 29). The bars for the paper's method at n = 10^3 and 10^4 are read through the legend box on 18 of 29 and 22 of 28 columns.",
+ "read_at": "2026-12-01T09:40+0530",
+ "figure_5b": {
+  "true_eps_line": 4.77,
+  "steinke": {
+   "n_100": 0.32,
+   "n_1000": 1.44,
+   "n_10000": 1.76,
+   "n_100000": 1.81,
+   "n_1000000": 1.86
+  },
+  "mahloujifar": {
+   "n_100": 1.58,
+   "n_1000": 2.59,
+   "n_10000": 3.19,
+   "n_100000": 3.38,
+   "n_1000000": 3.6
+  },
+  "ours": {
+   "n_100": 2.12,
+   "n_1000": {
+    "seen_through_legend": 4.26,
+    "solid_fill_to_legend_edge": 3.74
+   },
+   "n_10000": {
+    "seen_through_legend": 4.62,
+    "solid_fill_to_legend_edge": 3.74
+   },
+   "n_100000": 4.65,
+   "n_1000000": 4.73
+  },
+  "ours_note": "Ours is the paper's method as plotted. At n = 10^3 and 10^4 its bars end under the legend box, drawn at 80 percent opacity: seen_through_legend is the top of the fill seen through the box, the reading used here; solid_fill_to_legend_edge is where the solid fill stops, at the box's lower edge, so it is only a lower bound. Mahloujifar et al. is read for completeness; this study did not implement it. The error bars were not read. This study has no n = 10^6 setting."
+ },
+ "this_study": {
+  "score_rule": {
+   "n_100": {
+    "cell": "S-gauss1-n100",
+    "rule": "score",
+    "audits": 1000,
+    "true_eps": 4.377178095681235,
+    "steinke_eps_mean": 0.7840314480783418,
+    "gdp_eps_mean": 1.7541728091041513,
+    "four_atom_eps_mean": 0.7855022011011271,
+    "pointers": {
+     "audits": "results/runs/eval-1.report.json#/cells/12/n_audits",
+     "true_eps": "results/runs/eval-1.report.json#/cells/12/true_eps",
+     "steinke_eps_mean": "results/runs/eval-1.report.json#/cells/12/families/steinke/eps_mean",
+     "gdp_eps_mean": "results/runs/eval-1.report.json#/cells/12/families/gdp/eps_mean",
+     "four_atom_eps_mean": "results/runs/eval-1.report.json#/cells/12/families/four_atom/eps_mean"
+    }
+   },
+   "n_1000": {
+    "cell": "S-gauss1-n1000",
+    "rule": "score",
+    "audits": 1000,
+    "true_eps": 4.377178095681235,
+    "steinke_eps_mean": 1.5583114778334275,
+    "gdp_eps_mean": 3.5874812441919905,
+    "four_atom_eps_mean": 1.5604489392027392,
+    "pointers": {
+     "audits": "results/runs/eval-1.report.json#/cells/13/n_audits",
+     "true_eps": "results/runs/eval-1.report.json#/cells/13/true_eps",
+     "steinke_eps_mean": "results/runs/eval-1.report.json#/cells/13/families/steinke/eps_mean",
+     "gdp_eps_mean": "results/runs/eval-1.report.json#/cells/13/families/gdp/eps_mean",
+     "four_atom_eps_mean": "results/runs/eval-1.report.json#/cells/13/families/four_atom/eps_mean"
+    }
+   },
+   "n_10000": {
+    "cell": "S-gauss1-n10000",
+    "rule": "score",
+    "audits": 1000,
+    "true_eps": 4.377178095681235,
+    "steinke_eps_mean": 1.7819601065330208,
+    "gdp_eps_mean": 4.123461067013471,
+    "four_atom_eps_mean": 1.7843808875781961,
+    "pointers": {
+     "audits": "results/runs/eval-1.report.json#/cells/14/n_audits",
+     "true_eps": "results/runs/eval-1.report.json#/cells/14/true_eps",
+     "steinke_eps_mean": "results/runs/eval-1.report.json#/cells/14/families/steinke/eps_mean",
+     "gdp_eps_mean": "results/runs/eval-1.report.json#/cells/14/families/gdp/eps_mean",
+     "four_atom_eps_mean": "results/runs/eval-1.report.json#/cells/14/families/four_atom/eps_mean"
+    }
+   },
+   "n_100000": {
+    "cell": "S-gauss1-n100000",
+    "rule": "score",
+    "audits": 1000,
+    "true_eps": 4.377178095681235,
+    "steinke_eps_mean": 1.8534553559739142,
+    "gdp_eps_mean": 4.294520211406991,
+    "four_atom_eps_mean": 1.8561045741250906,
+    "pointers": {
+     "audits": "results/runs/eval-1.report.json#/cells/15/n_audits",
+     "true_eps": "results/runs/eval-1.report.json#/cells/15/true_eps",
+     "steinke_eps_mean": "results/runs/eval-1.report.json#/cells/15/families/steinke/eps_mean",
+     "gdp_eps_mean": "results/runs/eval-1.report.json#/cells/15/families/gdp/eps_mean",
+     "four_atom_eps_mean": "results/runs/eval-1.report.json#/cells/15/families/four_atom/eps_mean"
+    }
+   }
+  },
+  "balanced_rule": {
+   "n_1000": {
+    "cell": "S-gauss1-balanced-n1000",
+    "rule": "balanced",
+    "audits": 1000,
+    "true_eps": 4.377178095681235,
+    "steinke_eps_mean": 1.5495454339953139,
+    "gdp_eps_mean": 3.5666668837828235,
+    "four_atom_eps_mean": 1.5516673848734095,
+    "pointers": {
+     "audits": "results/runs/eval-1.report.json#/cells/20/n_audits",
+     "true_eps": "results/runs/eval-1.report.json#/cells/20/true_eps",
+     "steinke_eps_mean": "results/runs/eval-1.report.json#/cells/20/families/steinke/eps_mean",
+     "gdp_eps_mean": "results/runs/eval-1.report.json#/cells/20/families/gdp/eps_mean",
+     "four_atom_eps_mean": "results/runs/eval-1.report.json#/cells/20/families/four_atom/eps_mean"
+    }
+   },
+   "n_10000": {
+    "cell": "S-gauss1-balanced-n10000",
+    "rule": "balanced",
+    "audits": 1000,
+    "true_eps": 4.377178095681235,
+    "steinke_eps_mean": 1.7817428552713246,
+    "gdp_eps_mean": 4.122917243860276,
+    "four_atom_eps_mean": 1.7841637002694033,
+    "pointers": {
+     "audits": "results/runs/eval-1.report.json#/cells/22/n_audits",
+     "true_eps": "results/runs/eval-1.report.json#/cells/22/true_eps",
+     "steinke_eps_mean": "results/runs/eval-1.report.json#/cells/22/families/steinke/eps_mean",
+     "gdp_eps_mean": "results/runs/eval-1.report.json#/cells/22/families/gdp/eps_mean",
+     "four_atom_eps_mean": "results/runs/eval-1.report.json#/cells/22/families/four_atom/eps_mean"
+    }
+   }
+  }
+ },
+ "differences": {
+  "what": "Computed from the stored values above, rounded half up to 0.01. steinke_minus_bar: this study's Steinke et al. mean minus the Steinke et al. bar. gdp_minus_ours_bar: this study's GDP-family mean minus the bar for the paper's method (seen through the legend at n = 10^3 and 10^4). ratio_over_steinke: the bar for the paper's method over the Steinke et al. bar in the figure, and the GDP-family mean over the Steinke et al. mean here (a ratio of means, not the per-audit ratio of C9).",
+  "steinke_minus_bar": {
+   "score_rule": {
+    "n_100": 0.46,
+    "n_1000": 0.12,
+    "n_10000": 0.02,
+    "n_100000": 0.04
+   },
+   "balanced_rule": {
+    "n_1000": 0.11,
+    "n_10000": 0.02
+   }
+  },
+  "gdp_minus_ours_bar": {
+   "score_rule": {
+    "n_100": -0.37,
+    "n_1000": -0.67,
+    "n_10000": -0.5,
+    "n_100000": -0.36
+   },
+   "balanced_rule": {
+    "n_1000": -0.69,
+    "n_10000": -0.5
+   }
+  },
+  "ratio_over_steinke": {
+   "figure": {
+    "n_100": 6.63,
+    "n_1000": 2.96,
+    "n_10000": 2.63,
+    "n_100000": 2.57
+   },
+   "this_study_score_rule": {
+    "n_100": 2.24,
+    "n_1000": 2.3,
+    "n_10000": 2.31,
+    "n_100000": 2.32
+   },
+   "this_study_balanced_rule": {
+    "n_1000": 2.3,
+    "n_10000": 2.31
+   }
+  },
+  "true_eps_line_minus_closed_form": 0.39
+ },
+ "comparison": "From n = 10^3 on, Steinke et al.'s bars sit within 0.12 of this study's means: with the balanced rule the means are 0.11 and 0.02 above the bars at n = 10^3 and 10^4, and with the score rule 0.12, 0.02 and 0.04 above at n = 10^3 to 10^5; at n = 10^2 the score-rule mean is 0.46 above its bar. The GDP family sits below the bars for the paper's method at every n: with the balanced rule by 0.69 and 0.50 at n = 10^3 and 10^4, with the score rule by 0.36 to 0.67 at n = 10^2 to 10^5. In the figure the paper's method is 2.96 and 2.63 times Steinke et al. at n = 10^3 and 10^4; here the GDP-family mean is 2.30 and 2.31 times the Steinke et al. mean. The figure's dashed true-eps line reads 4.77, 0.39 above the closed-form 1-GDP eps at delta = 1e-5 used here (4.377). The cause was not checked."
+}

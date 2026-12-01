@@ -1,0 +1,131 @@
+{
+ "summary": {
+  "cell": {
+   "id": "B2-n1000-d1e-05",
+   "mechanism": "gaussian",
+   "params": {
+    "mu": 0.8
+   },
+   "n": 1000,
+   "r": 200,
+   "delta": 1e-05,
+   "rule": "score"
+  },
+  "true_eps": 3.3869331861562655,
+  "n_audits": 5,
+  "base_seed": 7,
+  "cell_index": 1,
+  "sim_seconds": 0.001,
+  "bound_seconds": 0.626,
+  "families": {
+   "gdp": {
+    "eps_mean": 2.4987374552309554,
+    "eps_sd": 0.22972468291102074,
+    "eps_min": 2.2517321037095406,
+    "eps_max": 2.8100477205244805,
+    "exceed_count": 0,
+    "status_counts": {
+     "ok": 5,
+     "nothing_rejected": 0,
+     "ceiling": 0
+    },
+    "predicted_exceedance": 0.03512110465161622,
+    "critical_u": 27
+   },
+   "steinke": {
+    "eps_mean": 1.1042874835431575,
+    "eps_sd": 0.0954511164028575,
+    "eps_min": 1.0016199480742216,
+    "eps_max": 1.233622120693326
+   },
+   "steinke_shifted": {
+    "eps_mean": 1.1043614260852337,
+    "eps_sd": 0.09545732350385168,
+    "eps_min": 1.0016875807195902,
+    "eps_max": 1.2337040957063437
+   }
+  },
+  "u_mean": 39.4,
+  "u_sd": 3.2863353450309964
+ },
+ "audits": [
+  {
+   "audit": 0,
+   "u": 35
+  },
+  {
+   "audit": 1,
+   "u": 37
+  },
+  {
+   "audit": 2,
+   "u": 43
+  },
+  {
+   "audit": 3,
+   "u": 41
+  },
+  {
+   "audit": 4,
+   "u": 41
+  }
+ ],
+ "per_u": {
+  "35": {
+   "gdp": {
+    "eps": 2.8100477205244805,
+    "theta": 0.6787832496504922,
+    "status": "ok",
+    "exceeds": false
+   },
+   "steinke": {
+    "eps": 1.233622120693326
+   },
+   "steinke_shifted": {
+    "eps": 1.2337040957063437
+   }
+  },
+  "37": {
+   "gdp": {
+    "eps": 2.6631153303513684,
+    "theta": 0.6472835400692682,
+    "status": "ok",
+    "exceeds": false
+   },
+   "steinke": {
+    "eps": 1.1725932098925114
+   },
+   "steinke_shifted": {
+    "eps": 1.1726723462343216
+   }
+  },
+  "41": {
+   "gdp": {
+    "eps": 2.3843960607846935,
+    "theta": 0.5867715552501263,
+    "status": "ok",
+    "exceeds": false
+   },
+   "steinke": {
+    "eps": 1.0568010695278645
+   },
+   "steinke_shifted": {
+    "eps": 1.0568715538829565
+   }
+  },
+  "43": {
+   "gdp": {
+    "eps": 2.2517321037095406,
+    "theta": 0.5576011525520423,
+    "status": "ok",
+    "exceeds": false
+   },
+   "steinke": {
+    "eps": 1.0016199480742216
+   },
+   "steinke_shifted": {
+    "eps": 1.0016875807195902
+   }
+  }
+ }
+}

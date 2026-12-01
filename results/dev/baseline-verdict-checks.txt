@@ -1,0 +1,10 @@
+B2-n1000-d1e-05 ours above steinke in 5 of 5
+B2-n10000-d1e-05 ours above steinke in 5 of 5
+B3-n1000 ours above steinke in 5 of 5
+B3-n10000 ours above steinke in 5 of 5
+dev check: expected-u inputs, 0.8-GDP special case, r=n/5
+100 E[T]=3.8 eps@1e-5=0.840 eps@1e-6=0.964
+1000 E[T]=37.3 eps@1e-5=2.663 eps@1e-6=2.998
+10000 E[T]=372.7 eps@1e-5=3.154 eps@1e-6=3.540
+100000 E[T]=3726.9 eps@1e-5=3.314 eps@1e-6=3.717
+1000000 E[T]=37269.1 eps@1e-5=3.364 eps@1e-6=3.772

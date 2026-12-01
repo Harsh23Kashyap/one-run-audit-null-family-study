@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>One-run privacy audits when the null family does not fit the mechanism</title>
+  <meta name="description" content="An independent study of Tight Privacy Audit in One Run: what the audit reports when its null family does not contain the mechanism, with every simulated audit open to inspection.">
+  <link rel="preload" href="/one-run-audit-null-family-study/src/fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="study-line">Independent study of "Tight Privacy Audit in One Run" by Zihang Xiang, Tianhao Wang, Hanshen Xiao, Yuan Tian and Di Wang</p>
+  </header>
+  <main id="main">
+    <section class="first" aria-labelledby="question">
+      <div class="claim-col">
+        <h1 id="question">What a one-run privacy audit reports when its null family does not contain the mechanism</h1>
+        <p class="lede" data-claim="C0"><!--claim:C0--></p>
+        <h2 class="minor">What we found on a Laplace mechanism</h2>
+        <p data-claim="C1"><!--claim:C1--></p>
+        <h2 class="minor">The control, on the same audits and in all 24 settings</h2>
+        <p data-claim="C2"><!--claim:C2--></p>
+        <p class="limit" data-claim="C11"><!--claim:C11--></p>
+        <div class="saved">
+          <h2 class="minor">One saved audit from the Laplace setting</h2>
+          <p data-claim="C22"><!--claim:C22--></p>
+          <a class="button" id="inspect-saved" href="#evidence-title">Inspect this audit</a>
+        </div>
+      </div>
+
+      <div class="chart-col">
+        <div class="panel mirror-panel">
+          <div class="panel-head">
+            <h2 class="minor" id="mirror-title">Calibration mirror</h2>
+            <p class="panel-note">Each stem is a group of audits with the same error count, placed at the eps that family reads from it. The vertical rule is the true eps.</p>
+          </div>
+          <div id="app" class="app">
+            <div class="controls">
+              <div class="field setting-field">
+                <label for="setting">Setting</label>
+                <select id="setting" disabled></select>
+              </div>
+              <div class="field">
+                <label for="audit">Audit</label>
+                <div class="stepper">
+                  <button id="prev" type="button" class="button quiet" aria-label="Previous audit" disabled>Previous</button>
+                  <input id="audit" type="number" inputmode="numeric" aria-describedby="audit-help" disabled>
+                  <button id="next" type="button" class="button quiet" aria-label="Next audit" disabled>Next</button>
+                </div>
+                <p id="audit-help" class="help"></p>
+              </div>
+              <fieldset class="field compare">
+                <legend>Below the axis</legend>
+                <label><input type="radio" name="below" value="four_atom" checked disabled> Family-free null</label>
+                <label><input type="radio" name="below" value="laplace" disabled> Laplace family</label>
+              </fieldset>
+            </div>
+            <div id="legend" class="legend" aria-live="polite"></div>
+            <div class="mirror-wrap">
+              <svg id="mirror" class="mirror" viewBox="0 0 640 344" role="img" aria-labelledby="mirror-title mirror-summary"></svg>
+              <p id="status" class="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+            </div>
+            <p id="mirror-summary" class="summary"></p>
+            <div class="replay" id="replay">
+              <button id="play" type="button" class="button quiet" disabled>Replay the audits</button>
+              <button id="pause" type="button" class="button quiet" disabled>Pause</button>
+              <button id="reset" type="button" class="button quiet" disabled>Show all</button>
+              <p class="help">Replay state: <span id="playstate">ready</span></p>
+            </div>
+          </div>
+          <div id="error" class="error" hidden>
+            <p>The saved results could not be loaded. They are in data.json next to this page; the findings on the left do not depend on them.</p>
+            <button id="retry" type="button" class="button">Retry</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="evidence" id="evidence" aria-labelledby="evidence-title" hidden>
+      <h2 id="evidence-title" tabindex="-1">Selected audit</h2>
+      <p id="case-line" class="case-line"></p>
+      <div class="evidence-grid">
+        <div class="table-wrap" role="region" aria-labelledby="readings-caption" tabindex="0">
+          <table class="readings" role="table">
+            <caption id="readings-caption">What each null family reads from this audit's error count</caption>
+            <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Null family</th><th scope="col" role="columnheader" class="num">eps reported</th><th scope="col" role="columnheader">Against the true eps</th><th scope="col" role="columnheader">Search status</th></tr></thead>
+            <tbody id="readings-body" role="rowgroup"></tbody>
+          </table>
+        </div>
+        <div class="setting-summary">
+          <h3>This setting, all audits</h3>
+          <ul id="setting-counts" class="counts"></ul>
+          <p id="critical-line" class="help"></p>
+        </div>
+      </div>
+      <div class="export">
+        <button id="export" type="button" class="button">Download this audit record</button>
+        <p class="help">The file names the package version, the sha256 of data.json and the claim ids it relates to. The checker check_export.py sits next to this page; run <code>python3 check_export.py record.json <span class="nb">--data</span> data.json</code> to compare a record with the published data.</p>
+      </div>
+    </section>
+
+    <section class="statements" aria-labelledby="statements-title">
+      <h2 id="statements-title">What was replicated, what was extended, what the inspector does</h2>
+      <div class="three">
+        <div>
+          <h3>Replicated against the authors' code</h3>
+          <p data-claim="C17"><!--claim:C17--></p>
+        </div>
+        <div>
+          <h3>Extended and measured in 24 settings</h3>
+          <p data-claim="C19"><!--claim:C19--></p>
+        </div>
+        <div>
+          <h3>The inspector</h3>
+          <p>It opens any simulated audit, shows the error count it observed and the eps each null family reads from that count, puts two families on the same audits, and downloads the record with its provenance. It computes no new results: every value is a stored run record that the separate validator checked.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="halves">
+    <section class="prose" aria-labelledby="paper-title">
+      <h2 id="paper-title">What the paper does</h2>
+      <p>A one-run audit plants canaries in a single run of a mechanism, includes each one by a fair coin, and then guesses which canaries were included. Only the guesses with the most confident scores are released, and the audit counts the wrong ones among them.</p>
+      <p>Earlier one-run audits were tight only for pure differential privacy. The paper's Theorem 1 compares the real audit with independent f-DP channels, which removes the dependence between guesses, and its Theorem 2 bounds the chance of that many wrong guesses or fewer for those channels. That bound becomes a test of the null hypothesis that the mechanism is f-DP for a given trade-off curve. The audit searches a family of curves for the strongest null it can reject at 95 percent confidence and reports the eps of that curve.</p>
+      <p data-claim="C20"><!--claim:C20--></p>
+      <details open data-open-wide>
+        <summary>Reproduction method and limits</summary>
+        <p>We wrote the tail bound, the three null families and Steinke et al.'s bound from the papers, without code from the authors' repository, which has no license. The repository was used only to compare outputs on shared inputs.</p>
+        <p>The paper's DP-SGD audit was not reproduced; it needs a GPU.</p>
+        <h3>Figure 3(b), a Gaussian mechanism at its captioned delta = 1e-5</h3>
+        <p data-claim="C18"><!--claim:C18--></p>
+        <h3>Figure 5(b), a Gaussian mechanism at delta = 1e-5 with r = n/5</h3>
+        <p data-claim="C24"><!--claim:C24--></p>
+        <h3>Figure 7(a), randomized response at eps 3.2 and delta = 1e-4</h3>
+        <p data-claim="C23"><!--claim:C23--></p>
+        <h3>Figure 7(b), randomized response at eps 3.2 and delta = 1e-2</h3>
+        <p data-claim="C10"><!--claim:C10--></p>
+      </details>
+    </section>
+
+    <section class="prose" aria-labelledby="ours-title">
+      <h2 id="ours-title">What we measured</h2>
+      <h3>The 1,000 audits of the Laplace setting above</h3>
+      <p data-claim="C3"><!--claim:C3--></p>
+      <p data-claim="C4"><!--claim:C4--></p>
+      <p data-claim="C5"><!--claim:C5--></p>
+      <h3>The Gaussian mechanism, searched with its own family</h3>
+      <p data-claim="C6"><!--claim:C6--></p>
+      <h3>The GDP family read low on a sub-sampled Gaussian mechanism</h3>
+      <p data-claim="C8"><!--claim:C8--></p>
+      <h3>A failed prediction with balanced guessing on the Gaussian mechanism</h3>
+      <p data-claim="C12"><!--claim:C12--></p>
+      <h3>How the 24,000 audits were checked</h3>
+      <p data-claim="C15"><!--claim:C15--></p>
+      <p data-claim="C16"><!--claim:C16--></p>
+
+      <details open data-open-wide>
+        <summary>The extension's other settings</summary>
+        <h3>Randomized response at eps 3.2 and delta = 1e-2</h3>
+        <p data-claim="C7"><!--claim:C7--></p>
+        <h3>The gain over Steinke et al. on the Gaussian mechanism at delta = 1e-5</h3>
+        <p data-claim="C9"><!--claim:C9--></p>
+        <h3>Across all 24 settings</h3>
+        <p data-claim="C13"><!--claim:C13--></p>
+        <p data-claim="C14"><!--claim:C14--></p>
+      </details>
+    </section>
+    </div>
+
+    <section class="disclosures" aria-labelledby="disclosures-title">
+      <h2 id="disclosures-title">Methods, evidence and sources</h2>
+      <div class="disclosure-grid">
+        <details>
+          <summary>Methods and limits</summary>
+          <p>An audit's reading exceeds the truth when the eps it reports is above the true eps of the simulated mechanism. Each reading is stored with its search status. When the error count is too high for any null in the family to be rejected, the status is "none rejected" and the reading is eps 0.</p>
+          <p>The protocol, the code and the lockfile were sealed before any evaluation seed was used. The primary decision rule, the control ceiling and the floor of discordant audits were fixed in that protocol.</p>
+          <p data-claim="C21"><!--claim:C21--></p>
+          <p>The study used two guessing rules, five mechanisms and one confidence level (95 percent). The clean rerun reproduced Steinke et al.'s values, but the validator did not recompute them. The search for related work covered arXiv only.</p>
+        </details>
+
+        <details>
+          <summary>What the inspector does and does not do</summary>
+          <p>Pick a setting and an audit, by number or with Previous and Next. The chart shows the readings of all audits in that setting, the GDP family above the axis and the family you choose below it, and outlines the selected audit's two readings. The table lists every reading for that audit. The download is the same record with the package version, the sha256 of data.json and the claim ids.</p>
+          <p>The numbers in the sentences on this page are the study's claims, written in from claims.json at build time. The numbers in the inspector are fields of data.json, which the build projects from the run records and checks back field by field. The inspector reruns no audit; its only request is for data.json.</p>
+        </details>
+
+        <details>
+          <summary>Evidence and how to check it</summary>
+          <p>The primary result, the control and every exceedance count carry the evidence labels "separately implemented local validation" and "clean rerun"; the ratios to Steinke et al. are "clean rerun"; the baseline is "actual local execution"; the protocol is "locally frozen". This page is "locally QA checked".</p>
+          <ul class="files">
+            <li><code>results/runs/eval-1/</code>: one record per setting, with every audit's error count and every family's reading.</li>
+            <li><code>results/eval-1-validation.json</code>: the separate validator's checks and planted corruptions.</li>
+            <li><code>results/rerun.json</code>: the clean rerun compared with the run of record.</li>
+            <li><code>claims.json</code>: every sentence on this page with its evidence pointers.</li>
+          </ul>
+          <p>To rerun the validator from the package: <code>environment/.venv/bin/python <span class="nb">-B</span> validate/validate_eval.py <span class="nb">--run</span> results/runs/eval-1</code>. To check a downloaded record against the raw run as well: <code>python3 website/tools/check_export.py record.json <span class="nb">--data</span> website/dist/data.json <span class="nb">--run</span> results/runs/eval-1</code>.</p>
+        </details>
+
+        <details>
+          <summary>Sources and licenses</summary>
+          <ul class="files">
+            <li>Zihang Xiang, Tianhao Wang, Hanshen Xiao, Yuan Tian and Di Wang, "Tight Privacy Audit in One Run", <a href="https://arxiv.org/abs/2509.08704v2">arXiv 2509.08704v2</a>.</li>
+            <li>The authors' code, <a href="https://github.com/zihangxiang/tight-privacy-audit-in-one-run">github.com/zihangxiang/tight-privacy-audit-in-one-run</a>, has no license; it was read and run for comparison only, and none of it is in this site or the study's code.</li>
+            <li>Thomas Steinke, Milad Nasr and Matthew Jagielski, "Privacy Auditing with One (1) Training Run": the earlier one-run audit compared here.</li>
+            <li>Type: Atkinson Hyperlegible Next and Atkinson Hyperlegible Mono, both under the SIL Open Font License 1.1 (<a href="/one-run-audit-null-family-study/licenses/LICENSE-OFL-atkinson-hyperlegible-next">license text for Next</a>, <a href="/one-run-audit-null-family-study/licenses/LICENSE-OFL-atkinson-hyperlegible-mono">license text for Mono</a>).</li>
+            <li>The design review used Unslop by Damir Sokolovsky, CC BY 4.0.</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of "Tight Privacy Audit in One Run"; not affiliated with or endorsed by its authors.</p>
+  </footer>
+  <noscript><p class="noscript">The audit inspector needs JavaScript. The findings and claims on this page do not.</p></noscript>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

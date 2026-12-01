@@ -1,0 +1,294 @@
+{
+ "base_seed": 20261201,
+ "audits_per_cell": 1000,
+ "families": [
+  "gdp",
+  "four_atom",
+  "laplace"
+ ],
+ "primary": {
+  "cell": "P-laplace0.8-n1000",
+  "family": "gdp",
+  "control": "four_atom"
+ },
+ "cells": [
+  {
+   "id": "P-laplace0.8-n1000",
+   "mechanism": "laplace",
+   "params": {
+    "m": 0.8
+   },
+   "n": 1000,
+   "r": 200,
+   "delta": 1e-05,
+   "rule": "score"
+  },
+  {
+   "id": "S-laplace0.8-n100",
+   "mechanism": "laplace",
+   "params": {
+    "m": 0.8
+   },
+   "n": 100,
+   "r": 20,
+   "delta": 1e-05,
+   "rule": "score"
+  },
+  {
+   "id": "S-laplace0.8-n10000",
+   "mechanism": "laplace",
+   "params": {
+    "m": 0.8
+   },
+   "n": 10000,
+   "r": 2000,
+   "delta": 1e-05,
+   "rule": "score"
+  },
+  {
+   "id": "S-laplace0.8-n100000",
+   "mechanism": "laplace",
+   "params": {
+    "m": 0.8
+   },
+   "n": 100000,
+   "r": 20000,
+   "delta": 1e-05,
+   "rule": "score"
+  },
+  {
+   "id": "S-rr3.2-d1e-2-n100",
+   "mechanism": "rr",
+   "params": {
+    "eps": 3.2,
+    "delta": 0.01
+   },
+   "n": 100,
+   "r": 20,
+   "delta": 0.01,
+   "rule": "score"
+  },
+  {
+   "id": "S-rr3.2-d1e-2-n1000",
+   "mechanism": "rr",
+   "params": {
+    "eps": 3.2,
+    "delta": 0.01
+   },
+   "n": 1000,
+   "r": 200,
+   "delta": 0.01,
+   "rule": "score"
+  },
+  {
+   "id": "S-rr3.2-d1e-2-n10000",
+   "mechanism": "rr",
+   "params": {
+    "eps": 3.2,
+    "delta": 0.01
+   },
+   "n": 10000,
+   "r": 2000,
+   "delta": 0.01,
+   "rule": "score"
+  },
+  {
+   "id": "S-rr3.2-d1e-2-n100000",
+   "mechanism": "rr",
+   "params": {
+    "eps": 3.2,
+    "delta": 0.01
+   },
+   "n": 100000,
+   "r": 20000,
+   "delta": 0.01,
+   "rule": "score"
+  },
+  {
+   "id": "S-rr3.2-d1e-4-n100",
+   "mechanism": "rr",
+   "params": {
+    "eps": 3.2,
+    "delta": 0.0001
+   },
+   "n": 100,
+   "r": 20,
+   "delta": 0.0001,
+   "rule": "score"
+  },
+  {
+   "id": "S-rr3.2-d1e-4-n1000",
+   "mechanism": "rr",
+   "params": {
+    "eps": 3.2,
+    "delta": 0.0001
+   },
+   "n": 1000,
+   "r": 200,
+   "delta": 0.0001,
+   "rule": "score"
+  },
+  {
+   "id": "S-rr3.2-d1e-4-n10000",
+   "mechanism": "rr",
+   "params": {
+    "eps": 3.2,
+    "delta": 0.0001
+   },
+   "n": 10000,
+   "r": 2000,
+   "delta": 0.0001,
+   "rule": "score"
+  },
+  {
+   "id": "S-rr3.2-d1e-4-n100000",
+   "mechanism": "rr",
+   "params": {
+    "eps": 3.2,
+    "delta": 0.0001
+   },
+   "n": 100000,
+   "r": 20000,
+   "delta": 0.0001,
+   "rule": "score"
+  },
+  {
+   "id": "S-gauss1-n100",
+   "mechanism": "gaussian",
+   "params": {
+    "mu": 1.0
+   },
+   "n": 100,
+   "r": 20,
+   "delta": 1e-05,
+   "rule": "score"
+  },
+  {
+   "id": "S-gauss1-n1000",
+   "mechanism": "gaussian",
+   "params": {
+    "mu": 1.0
+   },
+   "n": 1000,
+   "r": 200,
+   "delta": 1e-05,
+   "rule": "score"
+  },
+  {
+   "id": "S-gauss1-n10000",
+   "mechanism": "gaussian",
+   "params": {
+    "mu": 1.0
+   },
+   "n": 10000,
+   "r": 2000,
+   "delta": 1e-05,
+   "rule": "score"
+  },
+  {
+   "id": "S-gauss1-n100000",
+   "mechanism": "gaussian",
+   "params": {
+    "mu": 1.0
+   },
+   "n": 100000,
+   "r": 20000,
+   "delta": 1e-05,
+   "rule": "score"
+  },
+  {
+   "id": "S-sgm0.8q0.5-n100",
+   "mechanism": "sgm",
+   "params": {
+    "mu": 0.8,
+    "q": 0.5
+   },
+   "n": 100,
+   "r": 20,
+   "delta": 1e-05,
+   "rule": "score"
+  },
+  {
+   "id": "S-sgm0.8q0.5-n1000",
+   "mechanism": "sgm",
+   "params": {
+    "mu": 0.8,
+    "q": 0.5
+   },
+   "n": 1000,
+   "r": 200,
+   "delta": 1e-05,
+   "rule": "score"
+  },
+  {
+   "id": "S-sgm0.8q0.5-n10000",
+   "mechanism": "sgm",
+   "params": {
+    "mu": 0.8,
+    "q": 0.5
+   },
+   "n": 10000,
+   "r": 2000,
+   "delta": 1e-05,
+   "rule": "score"
+  },
+  {
+   "id": "S-sgm0.8q0.5-n100000",
+   "mechanism": "sgm",
+   "params": {
+    "mu": 0.8,
+    "q": 0.5
+   },
+   "n": 100000,
+   "r": 20000,
+   "delta": 1e-05,
+   "rule": "score"
+  },
+  {
+   "id": "S-gauss1-balanced-n1000",
+   "mechanism": "gaussian",
+   "params": {
+    "mu": 1.0
+   },
+   "n": 1000,
+   "r": 200,
+   "delta": 1e-05,
+   "rule": "balanced"
+  },
+  {
+   "id": "S-sgm0.8q0.5-balanced-n1000",
+   "mechanism": "sgm",
+   "params": {
+    "mu": 0.8,
+    "q": 0.5
+   },
+   "n": 1000,
+   "r": 200,
+   "delta": 1e-05,
+   "rule": "balanced"
+  },
+  {
+   "id": "S-gauss1-balanced-n10000",
+   "mechanism": "gaussian",
+   "params": {
+    "mu": 1.0
+   },
+   "n": 10000,
+   "r": 2000,
+   "delta": 1e-05,
+   "rule": "balanced"
+  },
+  {
+   "id": "S-sgm0.8q0.5-balanced-n10000",
+   "mechanism": "sgm",
+   "params": {
+    "mu": 0.8,
+    "q": 0.5
+   },
+   "n": 10000,
+   "r": 2000,
+   "delta": 1e-05,
+   "rule": "balanced"
+  }
+ ]
+}

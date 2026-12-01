@@ -1,0 +1,5859 @@
+{
+ "validator": "validate/validate_eval.py",
+ "label": "separately implemented local validation",
+ "run": "results/runs/eval-1",
+ "inputs": {
+  "results/runs/eval-1/P-laplace0.8-n1000.json": "adc7cf74def1d85f30a43380efcb6596dd4bd1253e2ee90e25bf1ee17f862028",
+  "results/runs/eval-1/P-laplace0.8-n1000.receipt.json.gz": "7b9f7fc56f7a2482bbafd5f9122464f337920ce9236343237afd43fb404f2b00",
+  "results/runs/eval-1/S-gauss1-balanced-n1000.json": "ab0aa2dec0a53259416fd0fdbf922b9f29efa6dd14749a83662be77fe8cab693",
+  "results/runs/eval-1/S-gauss1-balanced-n1000.receipt.json.gz": "c9410b964ce826779169ff8a0b263d38080f3b6ecd5acf2eca1148ca56967c37",
+  "results/runs/eval-1/S-gauss1-balanced-n10000.json": "1203eb83911a5dd41ec3632282f329f1e2feaad668e992792f7e4bae3d0deccb",
+  "results/runs/eval-1/S-gauss1-balanced-n10000.receipt.json.gz": "6492164401772409a400afc88bdab11d214cb48fb42fb7522686b03222fca2df",
+  "results/runs/eval-1/S-gauss1-n100.json": "d4d6d6a5349fee3f80e78d6aa08c67a6e98428562662e5ec589bce3d352c5097",
+  "results/runs/eval-1/S-gauss1-n100.receipt.json.gz": "9d9e6e6f894685efd55bcdcfed0addd59313a9adac1b8e4c9f31fde927f63151",
+  "results/runs/eval-1/S-gauss1-n1000.json": "4cb3e04e64e7b4ca0e173838cbe1e03586fcb65fef278a7363a307ad05271379",
+  "results/runs/eval-1/S-gauss1-n1000.receipt.json.gz": "11f26e712c14750e7ac3be918a348de3c0a96c6db872ac33610f0e113f1b17bb",
+  "results/runs/eval-1/S-gauss1-n10000.json": "686813162097c8753ffe9ce7a517294175e5b01176ae3e1076ef540b2fb130d0",
+  "results/runs/eval-1/S-gauss1-n10000.receipt.json.gz": "b23b33497fd0546a472ae510e3920237d32dc8f5c9437aa4c6bcb65a8f1c0800",
+  "results/runs/eval-1/S-gauss1-n100000.json": "ad61f0a90fc2bcf302c6800f968c962824b5c2575e24b53e2a4277a1e683b496",
+  "results/runs/eval-1/S-gauss1-n100000.receipt.json.gz": "746f75e4d5e0f87ecbc4d37be8e43311ca70d7735c6d8e09a00a7bd96ece4630",
+  "results/runs/eval-1/S-laplace0.8-n100.json": "efe2cc71382608bdc42514dfdb9cbc8c0aa4d2dec6654bc24e5f89cb3e302feb",
+  "results/runs/eval-1/S-laplace0.8-n100.receipt.json.gz": "455cab145907df506c3045edab65ac2ca7a0537117b1b31dda1841ad39487789",
+  "results/runs/eval-1/S-laplace0.8-n10000.json": "e957f520057ebf6a1db98e7f4bbf16cc8e92e4a943daf4f2c2ea2c5bbe3d4aa5",
+  "results/runs/eval-1/S-laplace0.8-n10000.receipt.json.gz": "c48e5b00265f70364228fb75f9b592bd003e8758aec6486fada5c1f406453a8b",
+  "results/runs/eval-1/S-laplace0.8-n100000.json": "3712308fdb0a4ad7420bbc62ad4c4c811295fe4b813abae8d3ebd55f029099ea",
+  "results/runs/eval-1/S-laplace0.8-n100000.receipt.json.gz": "4f85659b668f2a0ba882e196ab2fde7236e39cee2cdce91ff5fe50956a183b4e",
+  "results/runs/eval-1/S-rr3.2-d1e-2-n100.json": "68e8eeecd28df1b2084afdda5e38e00a167c6fb5d33c1b98c4d7a52878f714f0",
+  "results/runs/eval-1/S-rr3.2-d1e-2-n100.receipt.json.gz": "39fd9992642c8eb508b618edfb6c653d7632885b8733f661157a291b60e49719",
+  "results/runs/eval-1/S-rr3.2-d1e-2-n1000.json": "5029c54a57d38614a6ce3489a96585821ff7214b2eaff87be8fd65f53f222af1",
+  "results/runs/eval-1/S-rr3.2-d1e-2-n1000.receipt.json.gz": "66cf28807f9c36bbdb6c3ebf4dd113df817ffefccbfc2e20efcaf5f1136772ee",
+  "results/runs/eval-1/S-rr3.2-d1e-2-n10000.json": "e95bd5ddbb882cb73ed4709d1d37631f6902017aa363f888f536b5de35628505",
+  "results/runs/eval-1/S-rr3.2-d1e-2-n10000.receipt.json.gz": "6bbf0d8a6c3c772b911b0fba505e1aaa8bebcb4aab83a0b35ca2d0a86878e92f",
+  "results/runs/eval-1/S-rr3.2-d1e-2-n100000.json": "d4248e1f7959540a53f5993d1c8a130e539278ebdc674db30277d79fbed4a6b7",
+  "results/runs/eval-1/S-rr3.2-d1e-2-n100000.receipt.json.gz": "d87c402d18f0b06ab4c26d56454fee0d3b48bb86c64c55a1d4e521a0c9e13a3d",
+  "results/runs/eval-1/S-rr3.2-d1e-4-n100.json": "481d09c5c16d94b8384199dc4f54ff8a32a9b05b10bbf7d5ee16c33d51f3b9e3",
+  "results/runs/eval-1/S-rr3.2-d1e-4-n100.receipt.json.gz": "555f10262966a183687b3ef106e1114d02e62a2a2e7c011f3893bd70f7e1f1bb",
+  "results/runs/eval-1/S-rr3.2-d1e-4-n1000.json": "f05ba764d150bd54ff65a73a48929e21c502d0e46903335c470bf82d7039337d",
+  "results/runs/eval-1/S-rr3.2-d1e-4-n1000.receipt.json.gz": "3e6fe09906d18b01ff96718c69ead691d69960b1ade1c49d88f9a9d51176578a",
+  "results/runs/eval-1/S-rr3.2-d1e-4-n10000.json": "47ca3e68020077574fe39c538978f153a26ba917c061f608acf701408c6746e4",
+  "results/runs/eval-1/S-rr3.2-d1e-4-n10000.receipt.json.gz": "c53a5acb991e5a2e6529d4b6cda60fd4130573df54f6fbbe193d715b985e3911",
+  "results/runs/eval-1/S-rr3.2-d1e-4-n100000.json": "80a10df9cec2a681522b531c30621d1e67f3ce558e0cae8bbcdd72e5bd780a90",
+  "results/runs/eval-1/S-rr3.2-d1e-4-n100000.receipt.json.gz": "5cf8e0142b60b349de311fffcc71081a0f76e8c16d3ceca81d834b787dec0052",
+  "results/runs/eval-1/S-sgm0.8q0.5-balanced-n1000.json": "f165469c092f96ec09563e6f8bb2f770dff9b48f1c1a4ae908bb40bfcf466ecd",
+  "results/runs/eval-1/S-sgm0.8q0.5-balanced-n1000.receipt.json.gz": "781358e082447ca3c1c765867372f2ac2b2eb63d7d74874628e89e2b3cfd6525",
+  "results/runs/eval-1/S-sgm0.8q0.5-balanced-n10000.json": "f12bb33c4f5fa3e470c2d237bec1fb68ff3fa021fbf2b72510ad0cccc697ddde",
+  "results/runs/eval-1/S-sgm0.8q0.5-balanced-n10000.receipt.json.gz": "59efc681263d92277f5146661a75298f1f055efecce888c83d13e1a37e840b8a",
+  "results/runs/eval-1/S-sgm0.8q0.5-n100.json": "2dec1b0909962f6c9c24c29b54e834611a571b1236e16fceb56dad0c3471265e",
+  "results/runs/eval-1/S-sgm0.8q0.5-n100.receipt.json.gz": "72d913de312502e552acf90e2e7f6b72ba7af055722f07c09d12f722f46ed709",
+  "results/runs/eval-1/S-sgm0.8q0.5-n1000.json": "73818c27c8bb92fb71beebf8561e6f9f00e5a87f1af520bbf583ead5d06bead9",
+  "results/runs/eval-1/S-sgm0.8q0.5-n1000.receipt.json.gz": "9da1de0e5abf5c001fc62c5893b947acd01e21ea730386db78f0e640c466e7a9",
+  "results/runs/eval-1/S-sgm0.8q0.5-n10000.json": "8b01f6a9b10f82108240e8604720124fbe1736ff3304a69e3c28ab550d225b80",
+  "results/runs/eval-1/S-sgm0.8q0.5-n10000.receipt.json.gz": "9063f0f645703b3117fe089095f9abc8cfbf6984c8e1ba6cb8dcaaac9bec9554",
+  "results/runs/eval-1/S-sgm0.8q0.5-n100000.json": "5649d2db56b6227711bf839f2ef70794afb1c2cdc1790342cdc09d991de7f018",
+  "results/runs/eval-1/S-sgm0.8q0.5-n100000.receipt.json.gz": "2fef7d6eadf3a3f3c82caa40b7faaf0b55f1c2c1abed0bdf23139b93eb26e0a0",
+  "results/runs/eval-1/primary.json": "0e19ebf96c2d60ac239f22d127379b303b669a47de63b2a4036bca864fe48acb",
+  "results/runs/eval-1/progress.jsonl": "506e8711db07a778d2add5ac3b5112a79a78f80c4aa1de88c890c54500aef48b",
+  "results/runs/eval-1/summary.json": "13c454680359169b00df0da43518c30c5a2c5a587b3276aefc6434ea121ca52b",
+  "scripts/extension_config.json": "543285d5940bb695580f4ce7e6313dc1ce57b58a7e554f7787a8f57ea0a6cc7f",
+  "PROTOCOL.md": "48642beb519bef8ca5b5a313fc2865d95251c72ea0c02ea2bda6969dc8fb6728",
+  "results/runs/eval-1.receipt.json.gz": "da421fd277fda215190b201f70124fa3acead2c556e5e6cd94c84f6d0e312a09"
+ },
+ "passed": true,
+ "numerics": {
+  "pairs": "densities on a uniform grid, step 0.0002, ordered by sorting |log q/p|",
+  "theorem_2": "trapezoid rule on 4001 nodes over the Beta mean plus or minus 14 sd",
+  "true_eps_and_conversions": "hockey-stick integral by the trapezoid rule from the bisected crossing point",
+  "tolerances": {
+   "true_eps": 1e-05,
+   "predicted": 1e-06,
+   "conversion_delta_rel": 1e-05,
+   "p_at_stored_theta": 1e-05,
+   "ambiguous_p": 1e-07,
+   "stat": 1e-09,
+   "interval": 1e-09
+  }
+ },
+ "not_checked": [
+  "Steinke et al. eps values are not recomputed (only their summary statistics, window differences and ratios from stored values)",
+  "u values are not re-simulated from their seeds here; the clean rerun (results/rerun.json) covers that",
+  "the p-value boundary at stored theta is checked for every u in the primary cell and the four-atom family, and at 5 u values per family elsewhere"
+ ],
+ "checks": [
+  {
+   "name": "P-laplace0.8-n1000: cell spec equals config entry 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "P-laplace0.8-n1000: cell_index is its config position",
+   "ok": true,
+   "detail": "stored 0, expected 0"
+  },
+  {
+   "name": "P-laplace0.8-n1000: evaluation seed base",
+   "ok": true,
+   "detail": "stored 20261201, expected 20261201"
+  },
+  {
+   "name": "P-laplace0.8-n1000: audit membership and order 0..999",
+   "ok": true,
+   "detail": "1000 records, n_audits 1000"
+  },
+  {
+   "name": "P-laplace0.8-n1000: every u is an integer in [0, r]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "P-laplace0.8-n1000: per_u keys equal the observed u values",
+   "ok": true,
+   "detail": "41 keys, 41 observed"
+  },
+  {
+   "name": "P-laplace0.8-n1000: u mean and sd",
+   "ok": true,
+   "detail": "mean 61.782000 vs 61.782000"
+  },
+  {
+   "name": "P-laplace0.8-n1000: true eps by a second route",
+   "ok": true,
+   "detail": "validator 0.799980000, stored 0.799980000, diff 1.58e-13"
+  },
+  {
+   "name": "P-laplace0.8-n1000: Beta weight integrates to 1 on the nodes",
+   "ok": true,
+   "detail": "1.000000000001"
+  },
+  {
+   "name": "P-laplace0.8-n1000/gdp: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.177473799 vs 1.177473799"
+  },
+  {
+   "name": "P-laplace0.8-n1000/gdp: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 878, stored 878, stored flags 878, critical u 69"
+  },
+  {
+   "name": "P-laplace0.8-n1000/gdp: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 41 flags differ"
+  },
+  {
+   "name": "P-laplace0.8-n1000/gdp: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "P-laplace0.8-n1000/gdp: critical u",
+   "ok": true,
+   "detail": "validator 69, stored 69, p {69: 0.04823132084031161, 70: 0.06478583578257316}"
+  },
+  {
+   "name": "P-laplace0.8-n1000/gdp: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {69: 0.04823132084031161, 70: 0.06478583578257316}"
+  },
+  {
+   "name": "P-laplace0.8-n1000/gdp: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.873526566, stored 0.8735265657779567"
+  },
+  {
+   "name": "P-laplace0.8-n1000/four_atom: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.548385301 vs 0.548385301"
+  },
+  {
+   "name": "P-laplace0.8-n1000/four_atom: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 41, stored 41, stored flags 41, critical u 50"
+  },
+  {
+   "name": "P-laplace0.8-n1000/four_atom: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 41 flags differ"
+  },
+  {
+   "name": "P-laplace0.8-n1000/four_atom: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "P-laplace0.8-n1000/four_atom: critical u",
+   "ok": true,
+   "detail": "validator 50, stored 50, p {50: 0.037388917556319436, 51: 0.052285376017406696}"
+  },
+  {
+   "name": "P-laplace0.8-n1000/four_atom: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {50: 0.037388917556319436, 51: 0.052285376017406696}"
+  },
+  {
+   "name": "P-laplace0.8-n1000/four_atom: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.037361422, stored 0.0373614222701993"
+  },
+  {
+   "name": "P-laplace0.8-n1000/laplace: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.548444510 vs 0.548444510"
+  },
+  {
+   "name": "P-laplace0.8-n1000/laplace: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 41, stored 41, stored flags 41, critical u 50"
+  },
+  {
+   "name": "P-laplace0.8-n1000/laplace: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 41 flags differ"
+  },
+  {
+   "name": "P-laplace0.8-n1000/laplace: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "P-laplace0.8-n1000/laplace: critical u",
+   "ok": true,
+   "detail": "validator 50, stored 50, p {50: 0.03736142227015879, 51: 0.05224928266107893}"
+  },
+  {
+   "name": "P-laplace0.8-n1000/laplace: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {50: 0.03736142227015879, 51: 0.05224928266107893}"
+  },
+  {
+   "name": "P-laplace0.8-n1000/laplace: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.037361422, stored 0.0373614222701993"
+  },
+  {
+   "name": "P-laplace0.8-n1000/steinke: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.547167369 vs 0.547167369"
+  },
+  {
+   "name": "P-laplace0.8-n1000/steinke_shifted: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.547220018 vs 0.547220018"
+  },
+  {
+   "name": "P-laplace0.8-n1000/gdp: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "41 entries, largest relative delta error 8.18e-07"
+  },
+  {
+   "name": "P-laplace0.8-n1000/gdp: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "41 entries, largest |p - 0.05| 2.76e-10"
+  },
+  {
+   "name": "P-laplace0.8-n1000/four_atom: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "41 entries, largest relative delta error 0.00e+00"
+  },
+  {
+   "name": "P-laplace0.8-n1000/four_atom: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "41 entries, largest |p - 0.05| 7.91e-14"
+  },
+  {
+   "name": "P-laplace0.8-n1000/laplace: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "41 entries, largest relative delta error 1.28e-07"
+  },
+  {
+   "name": "P-laplace0.8-n1000/laplace: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "41 entries, largest |p - 0.05| 1.06e-13"
+  },
+  {
+   "name": "S-laplace0.8-n100: cell spec equals config entry 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-laplace0.8-n100: cell_index is its config position",
+   "ok": true,
+   "detail": "stored 1, expected 1"
+  },
+  {
+   "name": "S-laplace0.8-n100: evaluation seed base",
+   "ok": true,
+   "detail": "stored 20261201, expected 20261201"
+  },
+  {
+   "name": "S-laplace0.8-n100: audit membership and order 0..999",
+   "ok": true,
+   "detail": "1000 records, n_audits 1000"
+  },
+  {
+   "name": "S-laplace0.8-n100: every u is an integer in [0, r]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-laplace0.8-n100: per_u keys equal the observed u values",
+   "ok": true,
+   "detail": "14 keys, 14 observed"
+  },
+  {
+   "name": "S-laplace0.8-n100: u mean and sd",
+   "ok": true,
+   "detail": "mean 6.146000 vs 6.146000"
+  },
+  {
+   "name": "S-laplace0.8-n100: true eps by a second route",
+   "ok": true,
+   "detail": "validator 0.799980000, stored 0.799980000, diff 1.58e-13"
+  },
+  {
+   "name": "S-laplace0.8-n100: Beta weight integrates to 1 on the nodes",
+   "ok": true,
+   "detail": "1.000000000000"
+  },
+  {
+   "name": "S-laplace0.8-n100/gdp: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.320797978 vs 0.320797978"
+  },
+  {
+   "name": "S-laplace0.8-n100/gdp: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 213, stored 213, stored flags 213, critical u 4"
+  },
+  {
+   "name": "S-laplace0.8-n100/gdp: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 14 flags differ"
+  },
+  {
+   "name": "S-laplace0.8-n100/gdp: status counts",
+   "ok": true,
+   "detail": "{'nothing_rejected': 602, 'ok': 398}"
+  },
+  {
+   "name": "S-laplace0.8-n100/gdp: critical u",
+   "ok": true,
+   "detail": "validator 4, stored 4, p {4: 0.046209328516847774, 5: 0.11591990765262922}"
+  },
+  {
+   "name": "S-laplace0.8-n100/gdp: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {4: 0.046209328516847774, 5: 0.11591990765262922}"
+  },
+  {
+   "name": "S-laplace0.8-n100/gdp: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.208836911, stored 0.20883691082566147"
+  },
+  {
+   "name": "S-laplace0.8-n100/four_atom: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.151463731 vs 0.151463731"
+  },
+  {
+   "name": "S-laplace0.8-n100/four_atom: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 30, stored 30, stored flags 30, critical u 2"
+  },
+  {
+   "name": "S-laplace0.8-n100/four_atom: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 14 flags differ"
+  },
+  {
+   "name": "S-laplace0.8-n100/four_atom: status counts",
+   "ok": true,
+   "detail": "{'nothing_rejected': 602, 'ok': 398}"
+  },
+  {
+   "name": "S-laplace0.8-n100/four_atom: critical u",
+   "ok": true,
+   "detail": "validator 2, stored 2, p {2: 0.028915469856078152, 3: 0.09076431458341985}"
+  },
+  {
+   "name": "S-laplace0.8-n100/four_atom: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {2: 0.028915469856078152, 3: 0.09076431458341985}"
+  },
+  {
+   "name": "S-laplace0.8-n100/four_atom: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.028908753, stored 0.028908753258605684"
+  },
+  {
+   "name": "S-laplace0.8-n100/laplace: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.151489659 vs 0.151489659"
+  },
+  {
+   "name": "S-laplace0.8-n100/laplace: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 30, stored 30, stored flags 30, critical u 2"
+  },
+  {
+   "name": "S-laplace0.8-n100/laplace: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 14 flags differ"
+  },
+  {
+   "name": "S-laplace0.8-n100/laplace: status counts",
+   "ok": true,
+   "detail": "{'nothing_rejected': 602, 'ok': 398}"
+  },
+  {
+   "name": "S-laplace0.8-n100/laplace: critical u",
+   "ok": true,
+   "detail": "validator 2, stored 2, p {2: 0.028908753258605317, 3: 0.09074721328466856}"
+  },
+  {
+   "name": "S-laplace0.8-n100/laplace: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {2: 0.028908753258605317, 3: 0.09074721328466856}"
+  },
+  {
+   "name": "S-laplace0.8-n100/laplace: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.028908753, stored 0.028908753258605684"
+  },
+  {
+   "name": "S-laplace0.8-n100/steinke: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.150983098 vs 0.150983098"
+  },
+  {
+   "name": "S-laplace0.8-n100/steinke_shifted: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.151047698 vs 0.151047698"
+  },
+  {
+   "name": "S-laplace0.8-n100/gdp: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "6 entries, largest relative delta error 9.12e-07"
+  },
+  {
+   "name": "S-laplace0.8-n100/gdp: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "3 entries, largest |p - 0.05| 1.63e-10"
+  },
+  {
+   "name": "S-laplace0.8-n100/four_atom: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "6 entries, largest relative delta error 0.00e+00"
+  },
+  {
+   "name": "S-laplace0.8-n100/four_atom: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "6 entries, largest |p - 0.05| 6.77e-15"
+  },
+  {
+   "name": "S-laplace0.8-n100/laplace: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "6 entries, largest relative delta error 1.28e-07"
+  },
+  {
+   "name": "S-laplace0.8-n100/laplace: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "3 entries, largest |p - 0.05| 4.70e-15"
+  },
+  {
+   "name": "S-laplace0.8-n10000: cell spec equals config entry 2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-laplace0.8-n10000: cell_index is its config position",
+   "ok": true,
+   "detail": "stored 2, expected 2"
+  },
+  {
+   "name": "S-laplace0.8-n10000: evaluation seed base",
+   "ok": true,
+   "detail": "stored 20261201, expected 20261201"
+  },
+  {
+   "name": "S-laplace0.8-n10000: audit membership and order 0..999",
+   "ok": true,
+   "detail": "1000 records, n_audits 1000"
+  },
+  {
+   "name": "S-laplace0.8-n10000: every u is an integer in [0, r]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-laplace0.8-n10000: per_u keys equal the observed u values",
+   "ok": true,
+   "detail": "104 keys, 104 observed"
+  },
+  {
+   "name": "S-laplace0.8-n10000: u mean and sd",
+   "ok": true,
+   "detail": "mean 619.982000 vs 619.982000"
+  },
+  {
+   "name": "S-laplace0.8-n10000: true eps by a second route",
+   "ok": true,
+   "detail": "validator 0.799980000, stored 0.799980000, diff 1.58e-13"
+  },
+  {
+   "name": "S-laplace0.8-n10000: Beta weight integrates to 1 on the nodes",
+   "ok": true,
+   "detail": "0.999999999997"
+  },
+  {
+   "name": "S-laplace0.8-n10000/gdp: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.576862818 vs 1.576862818"
+  },
+  {
+   "name": "S-laplace0.8-n10000/gdp: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 1000, stored 1000, stored flags 1000, critical u 773"
+  },
+  {
+   "name": "S-laplace0.8-n10000/gdp: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 104 flags differ"
+  },
+  {
+   "name": "S-laplace0.8-n10000/gdp: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-laplace0.8-n10000/gdp: critical u",
+   "ok": true,
+   "detail": "validator 773, stored 773, p {773: 0.049238978231646066, 774: 0.05407742320126531}"
+  },
+  {
+   "name": "S-laplace0.8-n10000/gdp: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {773: 0.049238978231646066, 774: 0.05407742320126531}"
+  },
+  {
+   "name": "S-laplace0.8-n10000/gdp: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 1.000000000, stored 0.9999999999970979"
+  },
+  {
+   "name": "S-laplace0.8-n10000/four_atom: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.720056894 vs 0.720056894"
+  },
+  {
+   "name": "S-laplace0.8-n10000/four_atom: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 45, stored 45, stored flags 45, critical u 585"
+  },
+  {
+   "name": "S-laplace0.8-n10000/four_atom: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 104 flags differ"
+  },
+  {
+   "name": "S-laplace0.8-n10000/four_atom: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-laplace0.8-n10000/four_atom: critical u",
+   "ok": true,
+   "detail": "validator 585, stored 585, p {585: 0.0469606608322429, 586: 0.051952783903619244}"
+  },
+  {
+   "name": "S-laplace0.8-n10000/four_atom: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {585: 0.0469606608322429, 586: 0.051952783903619244}"
+  },
+  {
+   "name": "S-laplace0.8-n10000/four_atom: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.046854851, stored 0.0468548512848911"
+  },
+  {
+   "name": "S-laplace0.8-n10000/laplace: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.720111257 vs 0.720111257"
+  },
+  {
+   "name": "S-laplace0.8-n10000/laplace: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 45, stored 45, stored flags 45, critical u 585"
+  },
+  {
+   "name": "S-laplace0.8-n10000/laplace: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 104 flags differ"
+  },
+  {
+   "name": "S-laplace0.8-n10000/laplace: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-laplace0.8-n10000/laplace: critical u",
+   "ok": true,
+   "detail": "validator 585, stored 585, p {585: 0.04685485128503841, 586: 0.0518380664077142}"
+  },
+  {
+   "name": "S-laplace0.8-n10000/laplace: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {585: 0.04685485128503841, 586: 0.0518380664077142}"
+  },
+  {
+   "name": "S-laplace0.8-n10000/laplace: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.046854851, stored 0.0468548512848911"
+  },
+  {
+   "name": "S-laplace0.8-n10000/steinke: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.718770349 vs 0.718770349"
+  },
+  {
+   "name": "S-laplace0.8-n10000/steinke_shifted: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.718788539 vs 0.718788539"
+  },
+  {
+   "name": "S-laplace0.8-n10000/gdp: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "104 entries, largest relative delta error 7.99e-07"
+  },
+  {
+   "name": "S-laplace0.8-n10000/gdp: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "3 entries, largest |p - 0.05| 7.26e-10"
+  },
+  {
+   "name": "S-laplace0.8-n10000/four_atom: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "104 entries, largest relative delta error 0.00e+00"
+  },
+  {
+   "name": "S-laplace0.8-n10000/four_atom: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "104 entries, largest |p - 0.05| 2.85e-13"
+  },
+  {
+   "name": "S-laplace0.8-n10000/laplace: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "104 entries, largest relative delta error 1.27e-07"
+  },
+  {
+   "name": "S-laplace0.8-n10000/laplace: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "5 entries, largest |p - 0.05| 3.23e-13"
+  },
+  {
+   "name": "S-laplace0.8-n100000: cell spec equals config entry 3",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-laplace0.8-n100000: cell_index is its config position",
+   "ok": true,
+   "detail": "stored 3, expected 3"
+  },
+  {
+   "name": "S-laplace0.8-n100000: evaluation seed base",
+   "ok": true,
+   "detail": "stored 20261201, expected 20261201"
+  },
+  {
+   "name": "S-laplace0.8-n100000: audit membership and order 0..999",
+   "ok": true,
+   "detail": "1000 records, n_audits 1000"
+  },
+  {
+   "name": "S-laplace0.8-n100000: every u is an integer in [0, r]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-laplace0.8-n100000: per_u keys equal the observed u values",
+   "ok": true,
+   "detail": "276 keys, 276 observed"
+  },
+  {
+   "name": "S-laplace0.8-n100000: u mean and sd",
+   "ok": true,
+   "detail": "mean 6198.750000 vs 6198.750000"
+  },
+  {
+   "name": "S-laplace0.8-n100000: true eps by a second route",
+   "ok": true,
+   "detail": "validator 0.799980000, stored 0.799980000, diff 1.58e-13"
+  },
+  {
+   "name": "S-laplace0.8-n100000: Beta weight integrates to 1 on the nodes",
+   "ok": true,
+   "detail": "0.999999999974"
+  },
+  {
+   "name": "S-laplace0.8-n100000/gdp: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.707724481 vs 1.707724481"
+  },
+  {
+   "name": "S-laplace0.8-n100000/gdp: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 1000, stored 1000, stored flags 1000, critical u 7982"
+  },
+  {
+   "name": "S-laplace0.8-n100000/gdp: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 276 flags differ"
+  },
+  {
+   "name": "S-laplace0.8-n100000/gdp: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-laplace0.8-n100000/gdp: critical u",
+   "ok": true,
+   "detail": "validator 7982, stored 7982, p {7982: 0.04903532665059405, 7983: 0.05051635956241505}"
+  },
+  {
+   "name": "S-laplace0.8-n100000/gdp: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {7982: 0.04903532665059405, 7983: 0.05051635956241505}"
+  },
+  {
+   "name": "S-laplace0.8-n100000/gdp: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 1.000000000, stored 0.9999999999743956"
+  },
+  {
+   "name": "S-laplace0.8-n100000/four_atom: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.775142355 vs 0.775142355"
+  },
+  {
+   "name": "S-laplace0.8-n100000/four_atom: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 55, stored 55, stored flags 55, critical u 6092"
+  },
+  {
+   "name": "S-laplace0.8-n100000/four_atom: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 276 flags differ"
+  },
+  {
+   "name": "S-laplace0.8-n100000/four_atom: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-laplace0.8-n100000/four_atom: critical u",
+   "ok": true,
+   "detail": "validator 6092, stored 6092, p {6092: 0.04951219215388806, 6093: 0.05110173676734505}"
+  },
+  {
+   "name": "S-laplace0.8-n100000/four_atom: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {6092: 0.04951219215388806, 6093: 0.05110173676734505}"
+  },
+  {
+   "name": "S-laplace0.8-n100000/four_atom: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.049162560, stored 0.049162560485023654"
+  },
+  {
+   "name": "S-laplace0.8-n100000/laplace: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.775195390 vs 0.775195390"
+  },
+  {
+   "name": "S-laplace0.8-n100000/laplace: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 55, stored 55, stored flags 55, critical u 6092"
+  },
+  {
+   "name": "S-laplace0.8-n100000/laplace: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 276 flags differ"
+  },
+  {
+   "name": "S-laplace0.8-n100000/laplace: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-laplace0.8-n100000/laplace: critical u",
+   "ok": true,
+   "detail": "validator 6092, stored 6092, p {6092: 0.04916256048609436, 6093: 0.050743173292438604}"
+  },
+  {
+   "name": "S-laplace0.8-n100000/laplace: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {6092: 0.04916256048609436, 6093: 0.050743173292438604}"
+  },
+  {
+   "name": "S-laplace0.8-n100000/laplace: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.049162560, stored 0.049162560485023654"
+  },
+  {
+   "name": "S-laplace0.8-n100000/steinke: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.773783926 vs 0.773783926"
+  },
+  {
+   "name": "S-laplace0.8-n100000/steinke_shifted: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.773790313 vs 0.773790313"
+  },
+  {
+   "name": "S-laplace0.8-n100000/gdp: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "276 entries, largest relative delta error 7.92e-07"
+  },
+  {
+   "name": "S-laplace0.8-n100000/gdp: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "3 entries, largest |p - 0.05| 2.13e-09"
+  },
+  {
+   "name": "S-laplace0.8-n100000/four_atom: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "276 entries, largest relative delta error 0.00e+00"
+  },
+  {
+   "name": "S-laplace0.8-n100000/four_atom: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "276 entries, largest |p - 0.05| 2.99e-12"
+  },
+  {
+   "name": "S-laplace0.8-n100000/laplace: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "276 entries, largest relative delta error 1.27e-07"
+  },
+  {
+   "name": "S-laplace0.8-n100000/laplace: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "5 entries, largest |p - 0.05| 1.93e-12"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100: cell spec equals config entry 4",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100: cell_index is its config position",
+   "ok": true,
+   "detail": "stored 4, expected 4"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100: evaluation seed base",
+   "ok": true,
+   "detail": "stored 20261201, expected 20261201"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100: audit membership and order 0..999",
+   "ok": true,
+   "detail": "1000 records, n_audits 1000"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100: every u is an integer in [0, r]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100: per_u keys equal the observed u values",
+   "ok": true,
+   "detail": "6 keys, 6 observed"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100: u mean and sd",
+   "ok": true,
+   "detail": "mean 0.689000 vs 0.689000"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100: true eps by a second route",
+   "ok": true,
+   "detail": "validator 3.200000000, stored 3.200000000, diff 0.00e+00"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100: Beta weight integrates to 1 on the nodes",
+   "ok": true,
+   "detail": "1.000000000000"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/gdp: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.749158424 vs 1.749158424"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/gdp: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u -1"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/gdp: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 6 flags differ"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/gdp: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/gdp: critical u",
+   "ok": true,
+   "detail": "validator -1, stored -1, p {0: 0.20366092684302692}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/gdp: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {0: 0.20366092684302692}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/gdp: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.000000000, stored 0.0"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/four_atom: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.423326473 vs 1.423326473"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/four_atom: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u -1"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/four_atom: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 6 flags differ"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/four_atom: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/four_atom: critical u",
+   "ok": true,
+   "detail": "validator -1, stored -1, p {0: 0.4684561563097611}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/four_atom: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {0: 0.4684561563097611}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/four_atom: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.000000000, stored 0.0"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/laplace: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.467591046 vs 1.467591046"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/laplace: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u -1"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/laplace: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 6 flags differ"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/laplace: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/laplace: critical u",
+   "ok": true,
+   "detail": "validator -1, stored -1, p {0: 0.4568168985853668}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/laplace: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {0: 0.4568168985853668}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/laplace: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.000000000, stored 0.0"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/steinke: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.000000000 vs 0.000000000"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/steinke_shifted: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.000000000 vs 0.000000000"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/gdp: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "6 entries, largest relative delta error 3.57e-07"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/gdp: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "3 entries, largest |p - 0.05| 1.63e-10"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/four_atom: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "6 entries, largest relative delta error 0.00e+00"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/four_atom: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "6 entries, largest |p - 0.05| 5.83e-15"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/laplace: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "6 entries, largest relative delta error 1.27e-07"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100/laplace: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "3 entries, largest |p - 0.05| 5.09e-15"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000: cell spec equals config entry 5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000: cell_index is its config position",
+   "ok": true,
+   "detail": "stored 5, expected 5"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000: evaluation seed base",
+   "ok": true,
+   "detail": "stored 20261201, expected 20261201"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000: audit membership and order 0..999",
+   "ok": true,
+   "detail": "1000 records, n_audits 1000"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000: every u is an integer in [0, r]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000: per_u keys equal the observed u values",
+   "ok": true,
+   "detail": "17 keys, 17 observed"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000: u mean and sd",
+   "ok": true,
+   "detail": "mean 7.588000 vs 7.588000"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000: true eps by a second route",
+   "ok": true,
+   "detail": "validator 3.200000000, stored 3.200000000, diff 0.00e+00"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000: Beta weight integrates to 1 on the nodes",
+   "ok": true,
+   "detail": "1.000000000001"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/gdp: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 3.405104020 vs 3.405104020"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/gdp: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 653, stored 653, stored flags 653, critical u 8"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/gdp: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 17 flags differ"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/gdp: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/gdp: critical u",
+   "ok": true,
+   "detail": "validator 8, stored 8, p {8: 0.03109493614107009, 9: 0.059857946586183576}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/gdp: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {8: 0.03109493614107009, 9: 0.059857946586183576}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/gdp: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.671462013, stored 0.6714620127197275"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/four_atom: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 2.595159744 vs 2.595159744"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/four_atom: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 16, stored 16, stored flags 16, critical u 2"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/four_atom: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 17 flags differ"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/four_atom: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/four_atom: critical u",
+   "ok": true,
+   "detail": "validator 2, stored 2, p {2: 0.01956637305301219, 3: 0.058138805998977985}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/four_atom: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {2: 0.01956637305301219, 3: 0.058138805998977985}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/four_atom: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.019566373, stored 0.019566373053034103"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/laplace: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 2.630263633 vs 2.630263633"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/laplace: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 55, stored 55, stored flags 55, critical u 3"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/laplace: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 17 flags differ"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/laplace: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/laplace: critical u",
+   "ok": true,
+   "detail": "validator 3, stored 3, p {3: 0.049271585341327105, 4: 0.1144850156390624}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/laplace: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {3: 0.049271585341327105, 4: 0.1144850156390624}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/laplace: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.058138806, stored 0.05813880599904305"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/steinke: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.000000000 vs 0.000000000"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/steinke_shifted: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.000000000 vs 0.000000000"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/gdp: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "17 entries, largest relative delta error 4.62e-07"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/gdp: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "4 entries, largest |p - 0.05| 8.86e-10"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/four_atom: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "17 entries, largest relative delta error 0.00e+00"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/four_atom: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "17 entries, largest |p - 0.05| 7.29e-14"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/laplace: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "17 entries, largest relative delta error 1.24e-07"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n1000/laplace: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "5 entries, largest |p - 0.05| 7.29e-14"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000: cell spec equals config entry 6",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000: cell_index is its config position",
+   "ok": true,
+   "detail": "stored 6, expected 6"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000: evaluation seed base",
+   "ok": true,
+   "detail": "stored 20261201, expected 20261201"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000: audit membership and order 0..999",
+   "ok": true,
+   "detail": "1000 records, n_audits 1000"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000: every u is an integer in [0, r]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000: per_u keys equal the observed u values",
+   "ok": true,
+   "detail": "47 keys, 47 observed"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000: u mean and sd",
+   "ok": true,
+   "detail": "mean 74.300000 vs 74.300000"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000: true eps by a second route",
+   "ok": true,
+   "detail": "validator 3.200000000, stored 3.200000000, diff 0.00e+00"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000: Beta weight integrates to 1 on the nodes",
+   "ok": true,
+   "detail": "0.999999999997"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/gdp: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 3.996696215 vs 3.996696215"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/gdp: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 1000, stored 1000, stored flags 1000, critical u 131"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/gdp: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 47 flags differ"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/gdp: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/gdp: critical u",
+   "ok": true,
+   "detail": "validator 131, stored 131, p {131: 0.046395614788290046, 132: 0.05548674574888247}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/gdp: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {131: 0.046395614788290046, 132: 0.05548674574888247}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/gdp: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 1.000000000, stored 0.9999999995340385"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/four_atom: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 3.009523902 vs 3.009523902"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/four_atom: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 56, stored 56, stored flags 56, critical u 60"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/four_atom: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 47 flags differ"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/four_atom: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/four_atom: critical u",
+   "ok": true,
+   "detail": "validator 60, stored 60, p {60: 0.04662396946792652, 61: 0.060247227631201564}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/four_atom: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {60: 0.04662396946792652, 61: 0.060247227631201564}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/four_atom: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.046623969, stored 0.04662396946768586"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/laplace: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 3.043202680 vs 3.043202680"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/laplace: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 81, stored 81, stored flags 81, critical u 62"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/laplace: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 47 flags differ"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/laplace: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/laplace: critical u",
+   "ok": true,
+   "detail": "validator 62, stored 62, p {62: 0.04428338658835486, 63: 0.057152818589528864}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/laplace: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {62: 0.04428338658835486, 63: 0.057152818589528864}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/laplace: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.076712055, stored 0.07671205492056546"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/steinke: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.000000000 vs 0.000000000"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/steinke_shifted: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.000000000 vs 0.000000000"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/gdp: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "47 entries, largest relative delta error 4.51e-07"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/gdp: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "3 entries, largest |p - 0.05| 3.09e-09"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/four_atom: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "47 entries, largest relative delta error 0.00e+00"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/four_atom: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "47 entries, largest |p - 0.05| 2.73e-13"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/laplace: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "47 entries, largest relative delta error 1.22e-07"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n10000/laplace: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "5 entries, largest |p - 0.05| 2.19e-13"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000: cell spec equals config entry 7",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000: cell_index is its config position",
+   "ok": true,
+   "detail": "stored 7, expected 7"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000: evaluation seed base",
+   "ok": true,
+   "detail": "stored 20261201, expected 20261201"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000: audit membership and order 0..999",
+   "ok": true,
+   "detail": "1000 records, n_audits 1000"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000: every u is an integer in [0, r]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000: per_u keys equal the observed u values",
+   "ok": true,
+   "detail": "136 keys, 136 observed"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000: u mean and sd",
+   "ok": true,
+   "detail": "mean 742.793000 vs 742.793000"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000: true eps by a second route",
+   "ok": true,
+   "detail": "validator 3.200000000, stored 3.200000000, diff 0.00e+00"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000: Beta weight integrates to 1 on the nodes",
+   "ok": true,
+   "detail": "0.999999999974"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/gdp: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 4.183415802 vs 4.183415802"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/gdp: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 1000, stored 1000, stored flags 1000, critical u 1450"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/gdp: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 136 flags differ"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/gdp: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/gdp: critical u",
+   "ok": true,
+   "detail": "validator 1450, stored 1450, p {1450: 0.047768028149689536, 1451: 0.05048488310582517}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/gdp: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {1450: 0.047768028149689536, 1451: 0.05048488310582517}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/gdp: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 1.000000000, stored 0.9999999999743956"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/four_atom: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 3.140632769 vs 3.140632769"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/four_atom: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 53, stored 53, stored flags 53, critical u 699"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/four_atom: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 136 flags differ"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/four_atom: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/four_atom: critical u",
+   "ok": true,
+   "detail": "validator 699, stored 699, p {699: 0.04661309891132675, 700: 0.05044804227351994}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/four_atom: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {699: 0.04661309891132675, 700: 0.05044804227351994}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/four_atom: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.046613099, stored 0.0466130989094709"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/laplace: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 3.173990131 vs 3.173990131"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/laplace: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 250, stored 250, stored flags 250, critical u 723"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/laplace: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 136 flags differ"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/laplace: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/laplace: critical u",
+   "ok": true,
+   "detail": "validator 723, stored 723, p {723: 0.048537535170970446, 724: 0.052432930337760655}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/laplace: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {723: 0.048537535170970446, 724: 0.052432930337760655}"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/laplace: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.220924539, stored 0.22092453934298262"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/steinke: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.000000000 vs 0.000000000"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/steinke_shifted: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.000000000 vs 0.000000000"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/gdp: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "136 entries, largest relative delta error 4.43e-07"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/gdp: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "3 entries, largest |p - 0.05| 9.97e-09"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/four_atom: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "136 entries, largest relative delta error 0.00e+00"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/four_atom: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "136 entries, largest |p - 0.05| 3.62e-12"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/laplace: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "136 entries, largest relative delta error 1.21e-07"
+  },
+  {
+   "name": "S-rr3.2-d1e-2-n100000/laplace: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "5 entries, largest |p - 0.05| 2.39e-12"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100: cell spec equals config entry 8",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100: cell_index is its config position",
+   "ok": true,
+   "detail": "stored 8, expected 8"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100: evaluation seed base",
+   "ok": true,
+   "detail": "stored 20261201, expected 20261201"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100: audit membership and order 0..999",
+   "ok": true,
+   "detail": "1000 records, n_audits 1000"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100: every u is an integer in [0, r]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100: per_u keys equal the observed u values",
+   "ok": true,
+   "detail": "6 keys, 6 observed"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100: u mean and sd",
+   "ok": true,
+   "detail": "mean 0.775000 vs 0.775000"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100: true eps by a second route",
+   "ok": true,
+   "detail": "validator 3.200000000, stored 3.200000000, diff 4.44e-16"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100: Beta weight integrates to 1 on the nodes",
+   "ok": true,
+   "detail": "1.000000000000"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/gdp: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 2.901112254 vs 2.901112254"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/gdp: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 488, stored 488, stored flags 488, critical u 0"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/gdp: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 6 flags differ"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/gdp: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/gdp: critical u",
+   "ok": true,
+   "detail": "validator 0, stored 0, p {0: 0.025520706741512772, 1: 0.12699873033514128}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/gdp: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {0: 0.025520706741512772, 1: 0.12699873033514128}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/gdp: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.449931900, stored 0.4499318995336793"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/four_atom: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.459894150 vs 1.459894150"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/four_atom: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u -1"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/four_atom: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 6 flags differ"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/four_atom: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/four_atom: critical u",
+   "ok": true,
+   "detail": "validator -1, stored -1, p {0: 0.44993189953366797}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/four_atom: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {0: 0.44993189953366797}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/four_atom: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.000000000, stored 0.0"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/laplace: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.460320420 vs 1.460320420"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/laplace: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u -1"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/laplace: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 6 flags differ"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/laplace: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/laplace: critical u",
+   "ok": true,
+   "detail": "validator -1, stored -1, p {0: 0.44981899630015104}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/laplace: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {0: 0.44981899630015104}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/laplace: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.000000000, stored 0.0"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/steinke: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.435724971 vs 1.435724971"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/steinke_shifted: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.440132584 vs 1.440132584"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/gdp: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "6 entries, largest relative delta error 7.35e-07"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/gdp: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "4 entries, largest |p - 0.05| 1.63e-10"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/four_atom: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "6 entries, largest relative delta error 0.00e+00"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/four_atom: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "6 entries, largest |p - 0.05| 5.26e-15"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/laplace: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "6 entries, largest relative delta error 1.28e-07"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100/laplace: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "3 entries, largest |p - 0.05| 5.09e-15"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000: cell spec equals config entry 9",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000: cell_index is its config position",
+   "ok": true,
+   "detail": "stored 9, expected 9"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000: evaluation seed base",
+   "ok": true,
+   "detail": "stored 20261201, expected 20261201"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000: audit membership and order 0..999",
+   "ok": true,
+   "detail": "1000 records, n_audits 1000"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000: every u is an integer in [0, r]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000: per_u keys equal the observed u values",
+   "ok": true,
+   "detail": "20 keys, 20 observed"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000: u mean and sd",
+   "ok": true,
+   "detail": "mean 7.989000 vs 7.989000"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000: true eps by a second route",
+   "ok": true,
+   "detail": "validator 3.200000000, stored 3.200000000, diff 4.44e-16"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000: Beta weight integrates to 1 on the nodes",
+   "ok": true,
+   "detail": "1.000000000001"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/gdp: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 5.273818469 vs 5.273818469"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/gdp: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 1000, stored 1000, stored flags 1000, critical u 24"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/gdp: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 20 flags differ"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/gdp: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/gdp: critical u",
+   "ok": true,
+   "detail": "validator 24, stored 24, p {24: 0.04114893859344821, 25: 0.06242139154414622}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/gdp: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {24: 0.04114893859344821, 25: 0.06242139154414622}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/gdp: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.999999625, stored 0.9999996247786893"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/four_atom: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 2.612868399 vs 2.612868399"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/four_atom: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 43, stored 43, stored flags 43, critical u 3"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/four_atom: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 20 flags differ"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/four_atom: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/four_atom: critical u",
+   "ok": true,
+   "detail": "validator 3, stored 3, p {3: 0.04453713415118269, 4: 0.10512665336084363}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/four_atom: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {3: 0.04453713415118269, 4: 0.10512665336084363}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/four_atom: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.044537134, stored 0.044537134151232526"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/laplace: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 2.613206707 vs 2.613206707"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/laplace: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 43, stored 43, stored flags 43, critical u 3"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/laplace: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 20 flags differ"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/laplace: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/laplace: critical u",
+   "ok": true,
+   "detail": "validator 3, stored 3, p {3: 0.04446254568889341, 4: 0.10497772816427328}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/laplace: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {3: 0.04446254568889341, 4: 0.10497772816427328}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/laplace: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.044537134, stored 0.044537134151232526"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/steinke: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 2.554922415 vs 2.554922415"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/steinke_shifted: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 2.560171328 vs 2.560171328"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/gdp: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "20 entries, largest relative delta error 8.95e-07"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/gdp: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "3 entries, largest |p - 0.05| 8.23e-10"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/four_atom: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "20 entries, largest relative delta error 0.00e+00"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/four_atom: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "20 entries, largest |p - 0.05| 7.43e-14"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/laplace: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "20 entries, largest relative delta error 1.24e-07"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n1000/laplace: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "5 entries, largest |p - 0.05| 6.96e-14"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000: cell spec equals config entry 10",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000: cell_index is its config position",
+   "ok": true,
+   "detail": "stored 10, expected 10"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000: evaluation seed base",
+   "ok": true,
+   "detail": "stored 20261201, expected 20261201"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000: audit membership and order 0..999",
+   "ok": true,
+   "detail": "1000 records, n_audits 1000"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000: every u is an integer in [0, r]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000: per_u keys equal the observed u values",
+   "ok": true,
+   "detail": "53 keys, 53 observed"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000: u mean and sd",
+   "ok": true,
+   "detail": "mean 78.076000 vs 78.076000"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000: true eps by a second route",
+   "ok": true,
+   "detail": "validator 3.200000000, stored 3.200000000, diff 4.44e-16"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000: Beta weight integrates to 1 on the nodes",
+   "ok": true,
+   "detail": "0.999999999997"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/gdp: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 6.080760744 vs 6.080760744"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/gdp: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 1000, stored 1000, stored flags 1000, critical u 306"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/gdp: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 53 flags differ"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/gdp: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/gdp: critical u",
+   "ok": true,
+   "detail": "validator 306, stored 306, p {306: 0.04481819102236008, 307: 0.050849497916821494}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/gdp: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {306: 0.04481819102236008, 307: 0.050849497916821494}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/gdp: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 1.000000000, stored 0.9999999999972689"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/four_atom: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 3.015941901 vs 3.015941901"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/four_atom: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 44, stored 44, stored flags 44, critical u 63"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/four_atom: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 53 flags differ"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/four_atom: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/four_atom: critical u",
+   "ok": true,
+   "detail": "validator 63, stored 63, p {63: 0.04065157407981027, 64: 0.05258395343205438}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/four_atom: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {63: 0.04065157407981027, 64: 0.05258395343205438}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/four_atom: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.040651574, stored 0.04065157407966693"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/laplace: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 3.016266658 vs 3.016266658"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/laplace: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 44, stored 44, stored flags 44, critical u 63"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/laplace: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 53 flags differ"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/laplace: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/laplace: critical u",
+   "ok": true,
+   "detail": "validator 63, stored 63, p {63: 0.04041694035055196, 64: 0.05229474104041139}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/laplace: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {63: 0.04041694035055196, 64: 0.05229474104041139}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/laplace: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.040651574, stored 0.04065157407966693"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/steinke: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 2.900837776 vs 2.900837776"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/steinke_shifted: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 2.906260682 vs 2.906260682"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/gdp: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "53 entries, largest relative delta error 8.52e-07"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/gdp: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "3 entries, largest |p - 0.05| 3.09e-09"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/four_atom: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "53 entries, largest relative delta error 0.00e+00"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/four_atom: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "53 entries, largest |p - 0.05| 2.74e-13"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/laplace: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "53 entries, largest relative delta error 1.23e-07"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n10000/laplace: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "5 entries, largest |p - 0.05| 2.39e-13"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000: cell spec equals config entry 11",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000: cell_index is its config position",
+   "ok": true,
+   "detail": "stored 11, expected 11"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000: evaluation seed base",
+   "ok": true,
+   "detail": "stored 20261201, expected 20261201"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000: audit membership and order 0..999",
+   "ok": true,
+   "detail": "1000 records, n_audits 1000"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000: every u is an integer in [0, r]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000: per_u keys equal the observed u values",
+   "ok": true,
+   "detail": "138 keys, 138 observed"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000: u mean and sd",
+   "ok": true,
+   "detail": "mean 783.275000 vs 783.275000"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000: true eps by a second route",
+   "ok": true,
+   "detail": "validator 3.200000000, stored 3.200000000, diff 4.44e-16"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000: Beta weight integrates to 1 on the nodes",
+   "ok": true,
+   "detail": "0.999999999974"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/gdp: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 6.325357667 vs 6.325357667"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/gdp: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 1000, stored 1000, stored flags 1000, critical u 3260"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/gdp: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 138 flags differ"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/gdp: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/gdp: critical u",
+   "ok": true,
+   "detail": "validator 3260, stored 3260, p {3260: 0.04830144672343299, 3261: 0.05022411160675951}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/gdp: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {3260: 0.04830144672343299, 3261: 0.05022411160675951}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/gdp: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 1.000000000, stored 0.9999999999743956"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/four_atom: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 3.139898487 vs 3.139898487"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/four_atom: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 51, stored 51, stored flags 51, critical u 737"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/four_atom: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 138 flags differ"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/four_atom: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/four_atom: critical u",
+   "ok": true,
+   "detail": "validator 737, stored 737, p {737: 0.04783842471856393, 738: 0.05165321278752769}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/four_atom: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {737: 0.04783842471856393, 738: 0.05165321278752769}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/four_atom: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.047838425, stored 0.04783842471674824"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/laplace: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 3.140220261 vs 3.140220261"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/laplace: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 51, stored 51, stored flags 51, critical u 737"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/laplace: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 138 flags differ"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/laplace: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/laplace: critical u",
+   "ok": true,
+   "detail": "validator 737, stored 737, p {737: 0.04697767666915149, 738: 0.05073778921693682}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/laplace: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {737: 0.04697767666915149, 738: 0.05073778921693682}"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/laplace: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.047838425, stored 0.04783842471674824"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/steinke: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 2.833823570 vs 2.833823570"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/steinke_shifted: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 2.834754986 vs 2.834754986"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/gdp: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "138 entries, largest relative delta error 8.42e-07"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/gdp: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "3 entries, largest |p - 0.05| 9.94e-09"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/four_atom: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "138 entries, largest relative delta error 0.00e+00"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/four_atom: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "138 entries, largest |p - 0.05| 3.48e-12"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/laplace: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "138 entries, largest relative delta error 1.22e-07"
+  },
+  {
+   "name": "S-rr3.2-d1e-4-n100000/laplace: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "5 entries, largest |p - 0.05| 3.49e-12"
+  },
+  {
+   "name": "S-gauss1-n100: cell spec equals config entry 12",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-gauss1-n100: cell_index is its config position",
+   "ok": true,
+   "detail": "stored 12, expected 12"
+  },
+  {
+   "name": "S-gauss1-n100: evaluation seed base",
+   "ok": true,
+   "detail": "stored 20261201, expected 20261201"
+  },
+  {
+   "name": "S-gauss1-n100: audit membership and order 0..999",
+   "ok": true,
+   "detail": "1000 records, n_audits 1000"
+  },
+  {
+   "name": "S-gauss1-n100: every u is an integer in [0, r]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-gauss1-n100: per_u keys equal the observed u values",
+   "ok": true,
+   "detail": "9 keys, 9 observed"
+  },
+  {
+   "name": "S-gauss1-n100: u mean and sd",
+   "ok": true,
+   "detail": "mean 2.698000 vs 2.698000"
+  },
+  {
+   "name": "S-gauss1-n100: true eps by a second route",
+   "ok": true,
+   "detail": "validator 4.377178082, stored 4.377178096, diff 1.34e-08"
+  },
+  {
+   "name": "S-gauss1-n100: Beta weight integrates to 1 on the nodes",
+   "ok": true,
+   "detail": "1.000000000000"
+  },
+  {
+   "name": "S-gauss1-n100/gdp: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.754172809 vs 1.754172809"
+  },
+  {
+   "name": "S-gauss1-n100/gdp: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u -1"
+  },
+  {
+   "name": "S-gauss1-n100/gdp: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 9 flags differ"
+  },
+  {
+   "name": "S-gauss1-n100/gdp: status counts",
+   "ok": true,
+   "detail": "{'nothing_rejected': 41, 'ok': 959}"
+  },
+  {
+   "name": "S-gauss1-n100/gdp: critical u",
+   "ok": true,
+   "detail": "validator -1, stored -1, p {0: 0.05961267347996104}"
+  },
+  {
+   "name": "S-gauss1-n100/gdp: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {0: 0.05961267347996104}"
+  },
+  {
+   "name": "S-gauss1-n100/gdp: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.000000000, stored 0.0"
+  },
+  {
+   "name": "S-gauss1-n100/four_atom: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.785502201 vs 0.785502201"
+  },
+  {
+   "name": "S-gauss1-n100/four_atom: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u -1"
+  },
+  {
+   "name": "S-gauss1-n100/four_atom: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 9 flags differ"
+  },
+  {
+   "name": "S-gauss1-n100/four_atom: status counts",
+   "ok": true,
+   "detail": "{'nothing_rejected': 41, 'ok': 959}"
+  },
+  {
+   "name": "S-gauss1-n100/four_atom: critical u",
+   "ok": true,
+   "detail": "validator -1, stored -1, p {0: 0.7790828506596086}"
+  },
+  {
+   "name": "S-gauss1-n100/four_atom: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {0: 0.7790828506596086}"
+  },
+  {
+   "name": "S-gauss1-n100/four_atom: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.000000000, stored 0.0"
+  },
+  {
+   "name": "S-gauss1-n100/laplace: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.785553757 vs 0.785553757"
+  },
+  {
+   "name": "S-gauss1-n100/laplace: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u -1"
+  },
+  {
+   "name": "S-gauss1-n100/laplace: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 9 flags differ"
+  },
+  {
+   "name": "S-gauss1-n100/laplace: status counts",
+   "ok": true,
+   "detail": "{'nothing_rejected': 41, 'ok': 959}"
+  },
+  {
+   "name": "S-gauss1-n100/laplace: critical u",
+   "ok": true,
+   "detail": "validator -1, stored -1, p {0: 0.7790769305857241}"
+  },
+  {
+   "name": "S-gauss1-n100/laplace: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {0: 0.7790769305857241}"
+  },
+  {
+   "name": "S-gauss1-n100/laplace: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.000000000, stored 0.0"
+  },
+  {
+   "name": "S-gauss1-n100/steinke: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.784031448 vs 0.784031448"
+  },
+  {
+   "name": "S-gauss1-n100/steinke_shifted: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.784246559 vs 0.784246559"
+  },
+  {
+   "name": "S-gauss1-n100/gdp: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "6 entries, largest relative delta error 9.12e-07"
+  },
+  {
+   "name": "S-gauss1-n100/gdp: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "2 entries, largest |p - 0.05| 1.63e-10"
+  },
+  {
+   "name": "S-gauss1-n100/four_atom: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "6 entries, largest relative delta error 0.00e+00"
+  },
+  {
+   "name": "S-gauss1-n100/four_atom: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "6 entries, largest |p - 0.05| 6.77e-15"
+  },
+  {
+   "name": "S-gauss1-n100/laplace: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "6 entries, largest relative delta error 1.28e-07"
+  },
+  {
+   "name": "S-gauss1-n100/laplace: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "2 entries, largest |p - 0.05| 4.70e-15"
+  },
+  {
+   "name": "S-gauss1-n1000: cell spec equals config entry 13",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-gauss1-n1000: cell_index is its config position",
+   "ok": true,
+   "detail": "stored 13, expected 13"
+  },
+  {
+   "name": "S-gauss1-n1000: evaluation seed base",
+   "ok": true,
+   "detail": "stored 20261201, expected 20261201"
+  },
+  {
+   "name": "S-gauss1-n1000: audit membership and order 0..999",
+   "ok": true,
+   "detail": "1000 records, n_audits 1000"
+  },
+  {
+   "name": "S-gauss1-n1000: every u is an integer in [0, r]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-gauss1-n1000: per_u keys equal the observed u values",
+   "ok": true,
+   "detail": "30 keys, 30 observed"
+  },
+  {
+   "name": "S-gauss1-n1000: u mean and sd",
+   "ok": true,
+   "detail": "mean 25.940000 vs 25.940000"
+  },
+  {
+   "name": "S-gauss1-n1000: true eps by a second route",
+   "ok": true,
+   "detail": "validator 4.377178082, stored 4.377178096, diff 1.34e-08"
+  },
+  {
+   "name": "S-gauss1-n1000: Beta weight integrates to 1 on the nodes",
+   "ok": true,
+   "detail": "1.000000000001"
+  },
+  {
+   "name": "S-gauss1-n1000/gdp: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 3.587481244 vs 3.587481244"
+  },
+  {
+   "name": "S-gauss1-n1000/gdp: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 49, stored 49, stored flags 49, critical u 18"
+  },
+  {
+   "name": "S-gauss1-n1000/gdp: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 30 flags differ"
+  },
+  {
+   "name": "S-gauss1-n1000/gdp: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-gauss1-n1000/gdp: critical u",
+   "ok": true,
+   "detail": "validator 18, stored 18, p {18: 0.04882983643647952, 19: 0.07643255548302703}"
+  },
+  {
+   "name": "S-gauss1-n1000/gdp: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {18: 0.04882983643647952, 19: 0.07643255548302703}"
+  },
+  {
+   "name": "S-gauss1-n1000/gdp: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.048829836, stored 0.04882983707137389"
+  },
+  {
+   "name": "S-gauss1-n1000/four_atom: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.560448939 vs 1.560448939"
+  },
+  {
+   "name": "S-gauss1-n1000/four_atom: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u -1"
+  },
+  {
+   "name": "S-gauss1-n1000/four_atom: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 30 flags differ"
+  },
+  {
+   "name": "S-gauss1-n1000/four_atom: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-gauss1-n1000/four_atom: critical u",
+   "ok": true,
+   "detail": "validator -1, stored -1, p {0: 0.08238278068319904}"
+  },
+  {
+   "name": "S-gauss1-n1000/four_atom: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {0: 0.08238278068319904}"
+  },
+  {
+   "name": "S-gauss1-n1000/four_atom: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.000000000, stored 0.0"
+  },
+  {
+   "name": "S-gauss1-n1000/laplace: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.560489627 vs 1.560489627"
+  },
+  {
+   "name": "S-gauss1-n1000/laplace: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u -1"
+  },
+  {
+   "name": "S-gauss1-n1000/laplace: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 30 flags differ"
+  },
+  {
+   "name": "S-gauss1-n1000/laplace: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-gauss1-n1000/laplace: critical u",
+   "ok": true,
+   "detail": "validator -1, stored -1, p {0: 0.0823765208166217}"
+  },
+  {
+   "name": "S-gauss1-n1000/laplace: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {0: 0.0823765208166217}"
+  },
+  {
+   "name": "S-gauss1-n1000/laplace: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.000000000, stored 0.0"
+  },
+  {
+   "name": "S-gauss1-n1000/steinke: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.558311478 vs 1.558311478"
+  },
+  {
+   "name": "S-gauss1-n1000/steinke_shifted: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.558427662 vs 1.558427662"
+  },
+  {
+   "name": "S-gauss1-n1000/gdp: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "30 entries, largest relative delta error 9.56e-07"
+  },
+  {
+   "name": "S-gauss1-n1000/gdp: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "5 entries, largest |p - 0.05| 7.81e-10"
+  },
+  {
+   "name": "S-gauss1-n1000/four_atom: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "30 entries, largest relative delta error 0.00e+00"
+  },
+  {
+   "name": "S-gauss1-n1000/four_atom: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "30 entries, largest |p - 0.05| 7.87e-14"
+  },
+  {
+   "name": "S-gauss1-n1000/laplace: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "30 entries, largest relative delta error 1.26e-07"
+  },
+  {
+   "name": "S-gauss1-n1000/laplace: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "3 entries, largest |p - 0.05| 7.13e-14"
+  },
+  {
+   "name": "S-gauss1-n10000: cell spec equals config entry 14",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-gauss1-n10000: cell_index is its config position",
+   "ok": true,
+   "detail": "stored 14, expected 14"
+  },
+  {
+   "name": "S-gauss1-n10000: evaluation seed base",
+   "ok": true,
+   "detail": "stored 20261201, expected 20261201"
+  },
+  {
+   "name": "S-gauss1-n10000: audit membership and order 0..999",
+   "ok": true,
+   "detail": "1000 records, n_audits 1000"
+  },
+  {
+   "name": "S-gauss1-n10000: every u is an integer in [0, r]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-gauss1-n10000: per_u keys equal the observed u values",
+   "ok": true,
+   "detail": "81 keys, 81 observed"
+  },
+  {
+   "name": "S-gauss1-n10000: u mean and sd",
+   "ok": true,
+   "detail": "mean 261.746000 vs 261.746000"
+  },
+  {
+   "name": "S-gauss1-n10000: true eps by a second route",
+   "ok": true,
+   "detail": "validator 4.377178082, stored 4.377178096, diff 1.34e-08"
+  },
+  {
+   "name": "S-gauss1-n10000: Beta weight integrates to 1 on the nodes",
+   "ok": true,
+   "detail": "0.999999999997"
+  },
+  {
+   "name": "S-gauss1-n10000/gdp: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 4.123461067 vs 4.123461067"
+  },
+  {
+   "name": "S-gauss1-n10000/gdp: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 41, stored 41, stored flags 41, critical u 236"
+  },
+  {
+   "name": "S-gauss1-n10000/gdp: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 81 flags differ"
+  },
+  {
+   "name": "S-gauss1-n10000/gdp: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-gauss1-n10000/gdp: critical u",
+   "ok": true,
+   "detail": "validator 236, stored 236, p {236: 0.0440502774635179, 237: 0.050695084880582775}"
+  },
+  {
+   "name": "S-gauss1-n10000/gdp: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {236: 0.0440502774635179, 237: 0.050695084880582775}"
+  },
+  {
+   "name": "S-gauss1-n10000/gdp: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.044050277, stored 0.044050279346255876"
+  },
+  {
+   "name": "S-gauss1-n10000/four_atom: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.784380888 vs 1.784380888"
+  },
+  {
+   "name": "S-gauss1-n10000/four_atom: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u 16"
+  },
+  {
+   "name": "S-gauss1-n10000/four_atom: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 81 flags differ"
+  },
+  {
+   "name": "S-gauss1-n10000/four_atom: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-gauss1-n10000/four_atom: critical u",
+   "ok": true,
+   "detail": "validator 16, stored 16, p {16: 0.03990559605813285, 17: 0.06378841690853587}"
+  },
+  {
+   "name": "S-gauss1-n10000/four_atom: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {16: 0.03990559605813285, 17: 0.06378841690853587}"
+  },
+  {
+   "name": "S-gauss1-n10000/four_atom: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.000000000, stored 5.029662892311358e-95"
+  },
+  {
+   "name": "S-gauss1-n10000/laplace: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.784419300 vs 1.784419300"
+  },
+  {
+   "name": "S-gauss1-n10000/laplace: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u 16"
+  },
+  {
+   "name": "S-gauss1-n10000/laplace: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 81 flags differ"
+  },
+  {
+   "name": "S-gauss1-n10000/laplace: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-gauss1-n10000/laplace: critical u",
+   "ok": true,
+   "detail": "validator 16, stored 16, p {16: 0.039893316089739075, 17: 0.0637704252413068}"
+  },
+  {
+   "name": "S-gauss1-n10000/laplace: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {16: 0.039893316089739075, 17: 0.0637704252413068}"
+  },
+  {
+   "name": "S-gauss1-n10000/laplace: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.000000000, stored 5.029662892311358e-95"
+  },
+  {
+   "name": "S-gauss1-n10000/steinke: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.781960107 vs 1.781960107"
+  },
+  {
+   "name": "S-gauss1-n10000/steinke_shifted: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.782004888 vs 1.782004888"
+  },
+  {
+   "name": "S-gauss1-n10000/gdp: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "81 entries, largest relative delta error 9.27e-07"
+  },
+  {
+   "name": "S-gauss1-n10000/gdp: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "5 entries, largest |p - 0.05| 2.19e-09"
+  },
+  {
+   "name": "S-gauss1-n10000/four_atom: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "81 entries, largest relative delta error 0.00e+00"
+  },
+  {
+   "name": "S-gauss1-n10000/four_atom: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "81 entries, largest |p - 0.05| 2.93e-13"
+  },
+  {
+   "name": "S-gauss1-n10000/laplace: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "81 entries, largest relative delta error 1.25e-07"
+  },
+  {
+   "name": "S-gauss1-n10000/laplace: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "3 entries, largest |p - 0.05| 2.45e-13"
+  },
+  {
+   "name": "S-gauss1-n100000: cell spec equals config entry 15",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-gauss1-n100000: cell_index is its config position",
+   "ok": true,
+   "detail": "stored 15, expected 15"
+  },
+  {
+   "name": "S-gauss1-n100000: evaluation seed base",
+   "ok": true,
+   "detail": "stored 20261201, expected 20261201"
+  },
+  {
+   "name": "S-gauss1-n100000: audit membership and order 0..999",
+   "ok": true,
+   "detail": "1000 records, n_audits 1000"
+  },
+  {
+   "name": "S-gauss1-n100000: every u is an integer in [0, r]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-gauss1-n100000: per_u keys equal the observed u values",
+   "ok": true,
+   "detail": "216 keys, 216 observed"
+  },
+  {
+   "name": "S-gauss1-n100000: u mean and sd",
+   "ok": true,
+   "detail": "mean 2623.588000 vs 2623.588000"
+  },
+  {
+   "name": "S-gauss1-n100000: true eps by a second route",
+   "ok": true,
+   "detail": "validator 4.377178082, stored 4.377178096, diff 1.34e-08"
+  },
+  {
+   "name": "S-gauss1-n100000: Beta weight integrates to 1 on the nodes",
+   "ok": true,
+   "detail": "0.999999999974"
+  },
+  {
+   "name": "S-gauss1-n100000/gdp: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 4.294520211 vs 4.294520211"
+  },
+  {
+   "name": "S-gauss1-n100000/gdp: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 53, stored 53, stored flags 53, critical u 2543"
+  },
+  {
+   "name": "S-gauss1-n100000/gdp: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 216 flags differ"
+  },
+  {
+   "name": "S-gauss1-n100000/gdp: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-gauss1-n100000/gdp: critical u",
+   "ok": true,
+   "detail": "validator 2543, stored 2543, p {2543: 0.04982903398138519, 2544: 0.05201247414462962}"
+  },
+  {
+   "name": "S-gauss1-n100000/gdp: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {2543: 0.04982903398138519, 2544: 0.05201247414462962}"
+  },
+  {
+   "name": "S-gauss1-n100000/gdp: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.049829034, stored 0.049829040580348476"
+  },
+  {
+   "name": "S-gauss1-n100000/four_atom: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.856104574 vs 1.856104574"
+  },
+  {
+   "name": "S-gauss1-n100000/four_atom: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u 222"
+  },
+  {
+   "name": "S-gauss1-n100000/four_atom: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 216 flags differ"
+  },
+  {
+   "name": "S-gauss1-n100000/four_atom: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-gauss1-n100000/four_atom: critical u",
+   "ok": true,
+   "detail": "validator 222, stored 222, p {222: 0.04915980045333716, 223: 0.05626711680147435}"
+  },
+  {
+   "name": "S-gauss1-n100000/four_atom: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {222: 0.04915980045333716, 223: 0.05626711680147435}"
+  },
+  {
+   "name": "S-gauss1-n100000/four_atom: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.000000000, stored 0.0"
+  },
+  {
+   "name": "S-gauss1-n100000/laplace: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.856142391 vs 1.856142391"
+  },
+  {
+   "name": "S-gauss1-n100000/laplace: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u 222"
+  },
+  {
+   "name": "S-gauss1-n100000/laplace: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 216 flags differ"
+  },
+  {
+   "name": "S-gauss1-n100000/laplace: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-gauss1-n100000/laplace: critical u",
+   "ok": true,
+   "detail": "validator 222, stored 222, p {222: 0.04911187588046437, 223: 0.056213732424897106}"
+  },
+  {
+   "name": "S-gauss1-n100000/laplace: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {222: 0.04911187588046437, 223: 0.056213732424897106}"
+  },
+  {
+   "name": "S-gauss1-n100000/laplace: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.000000000, stored 0.0"
+  },
+  {
+   "name": "S-gauss1-n100000/steinke: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.853455356 vs 1.853455356"
+  },
+  {
+   "name": "S-gauss1-n100000/steinke_shifted: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.853472170 vs 1.853472170"
+  },
+  {
+   "name": "S-gauss1-n100000/gdp: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "216 entries, largest relative delta error 9.22e-07"
+  },
+  {
+   "name": "S-gauss1-n100000/gdp: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "3 entries, largest |p - 0.05| 6.80e-09"
+  },
+  {
+   "name": "S-gauss1-n100000/four_atom: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "216 entries, largest relative delta error 0.00e+00"
+  },
+  {
+   "name": "S-gauss1-n100000/four_atom: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "216 entries, largest |p - 0.05| 3.56e-12"
+  },
+  {
+   "name": "S-gauss1-n100000/laplace: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "216 entries, largest relative delta error 1.24e-07"
+  },
+  {
+   "name": "S-gauss1-n100000/laplace: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "3 entries, largest |p - 0.05| 1.91e-12"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100: cell spec equals config entry 16",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100: cell_index is its config position",
+   "ok": true,
+   "detail": "stored 16, expected 16"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100: evaluation seed base",
+   "ok": true,
+   "detail": "stored 20261201, expected 20261201"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100: audit membership and order 0..999",
+   "ok": true,
+   "detail": "1000 records, n_audits 1000"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100: every u is an integer in [0, r]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100: per_u keys equal the observed u values",
+   "ok": true,
+   "detail": "14 keys, 14 observed"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100: u mean and sd",
+   "ok": true,
+   "detail": "mean 6.723000 vs 6.723000"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100: true eps by a second route",
+   "ok": true,
+   "detail": "validator 2.598807691, stored 2.598807701, diff 1.04e-08"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100: Beta weight integrates to 1 on the nodes",
+   "ok": true,
+   "detail": "1.000000000000"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/gdp: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.213148819 vs 0.213148819"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/gdp: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 2, stored 2, stored flags 2, critical u 1"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/gdp: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 14 flags differ"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/gdp: status counts",
+   "ok": true,
+   "detail": "{'nothing_rejected': 710, 'ok': 290}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/gdp: critical u",
+   "ok": true,
+   "detail": "validator 1, stored 1, p {1: 0.029316667588816937, 2: 0.10527323373885172}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/gdp: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {1: 0.029316667588816937, 2: 0.10527323373885172}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/gdp: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.003350405, stored 0.00335040483552153"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/four_atom: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.101402287 vs 0.101402287"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/four_atom: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u -1"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/four_atom: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 14 flags differ"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/four_atom: status counts",
+   "ok": true,
+   "detail": "{'nothing_rejected': 710, 'ok': 290}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/four_atom: critical u",
+   "ok": true,
+   "detail": "validator -1, stored -1, p {0: 0.23824181780783843}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/four_atom: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {0: 0.23824181780783843}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/four_atom: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.000000000, stored 0.0"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/laplace: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.101421442 vs 0.101421442"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/laplace: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u -1"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/laplace: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 14 flags differ"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/laplace: status counts",
+   "ok": true,
+   "detail": "{'nothing_rejected': 710, 'ok': 290}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/laplace: critical u",
+   "ok": true,
+   "detail": "validator -1, stored -1, p {0: 0.23823069784414078}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/laplace: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {0: 0.23823069784414078}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/laplace: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.000000000, stored 0.0"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/steinke: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.101057661 vs 0.101057661"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/steinke_shifted: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.101103705 vs 0.101103705"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/gdp: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "5 entries, largest relative delta error 8.55e-07"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/gdp: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "2 entries, largest |p - 0.05| 1.13e-10"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/four_atom: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "5 entries, largest relative delta error 0.00e+00"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/four_atom: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "5 entries, largest |p - 0.05| 6.77e-15"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/laplace: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "5 entries, largest relative delta error 1.28e-07"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100/laplace: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "1 entries, largest |p - 0.05| 2.82e-15"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000: cell spec equals config entry 17",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000: cell_index is its config position",
+   "ok": true,
+   "detail": "stored 17, expected 17"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000: evaluation seed base",
+   "ok": true,
+   "detail": "stored 20261201, expected 20261201"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000: audit membership and order 0..999",
+   "ok": true,
+   "detail": "1000 records, n_audits 1000"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000: every u is an integer in [0, r]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000: per_u keys equal the observed u values",
+   "ok": true,
+   "detail": "40 keys, 40 observed"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000: u mean and sd",
+   "ok": true,
+   "detail": "mean 66.609000 vs 66.609000"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000: true eps by a second route",
+   "ok": true,
+   "detail": "validator 2.598807691, stored 2.598807701, diff 1.04e-08"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000: Beta weight integrates to 1 on the nodes",
+   "ok": true,
+   "detail": "1.000000000001"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/gdp: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.933161582 vs 0.933161582"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/gdp: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u 37"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/gdp: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 40 flags differ"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/gdp: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/gdp: critical u",
+   "ok": true,
+   "detail": "validator 37, stored 37, p {37: 0.035860030428211294, 38: 0.05183202549212138}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/gdp: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {37: 0.035860030428211294, 38: 0.05183202549212138}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/gdp: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.000002454, stored 2.4544605860204537e-06"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/four_atom: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.441809437 vs 0.441809437"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/four_atom: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u 7"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/four_atom: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 40 flags differ"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/four_atom: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/four_atom: critical u",
+   "ok": true,
+   "detail": "validator 7, stored 7, p {7: 0.030069222196245395, 8: 0.06040493962573004}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/four_atom: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {7: 0.030069222196245395, 8: 0.06040493962573004}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/four_atom: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.000000000, stored 1.6794504018851603e-25"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/laplace: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.441871916 vs 0.441871916"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/laplace: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u 7"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/laplace: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 40 flags differ"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/laplace: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/laplace: critical u",
+   "ok": true,
+   "detail": "validator 7, stored 7, p {7: 0.030061606136910664, 8: 0.06039134780499177}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/laplace: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {7: 0.030061606136910664, 8: 0.06039134780499177}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/laplace: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.000000000, stored 1.6794504018851603e-25"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/steinke: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.440632812 vs 0.440632812"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/steinke_shifted: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.440683042 vs 0.440683042"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/gdp: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "40 entries, largest relative delta error 8.14e-07"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/gdp: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "3 entries, largest |p - 0.05| 2.74e-10"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/four_atom: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "40 entries, largest relative delta error 0.00e+00"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/four_atom: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "40 entries, largest |p - 0.05| 7.72e-14"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/laplace: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "40 entries, largest relative delta error 1.28e-07"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n1000/laplace: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "3 entries, largest |p - 0.05| 8.91e-14"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000: cell spec equals config entry 18",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000: cell_index is its config position",
+   "ok": true,
+   "detail": "stored 18, expected 18"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000: evaluation seed base",
+   "ok": true,
+   "detail": "stored 20261201, expected 20261201"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000: audit membership and order 0..999",
+   "ok": true,
+   "detail": "1000 records, n_audits 1000"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000: every u is an integer in [0, r]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000: per_u keys equal the observed u values",
+   "ok": true,
+   "detail": "107 keys, 107 observed"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000: u mean and sd",
+   "ok": true,
+   "detail": "mean 667.555000 vs 667.555000"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000: true eps by a second route",
+   "ok": true,
+   "detail": "validator 2.598807691, stored 2.598807701, diff 1.04e-08"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000: Beta weight integrates to 1 on the nodes",
+   "ok": true,
+   "detail": "0.999999999997"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/gdp: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.323710523 vs 1.323710523"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/gdp: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u 450"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/gdp: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 107 flags differ"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/gdp: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/gdp: critical u",
+   "ok": true,
+   "detail": "validator 450, stored 450, p {450: 0.04851864556280876, 451: 0.054062015584054934}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/gdp: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {450: 0.04851864556280876, 451: 0.054062015584054934}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/gdp: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.000000000, stored 2.4348027272391306e-26"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/four_atom: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.612517267 vs 0.612517267"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/four_atom: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u 119"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/four_atom: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 107 flags differ"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/four_atom: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/four_atom: critical u",
+   "ok": true,
+   "detail": "validator 119, stored 119, p {119: 0.045371726205478385, 120: 0.05486021401244155}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/four_atom: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {119: 0.045371726205478385, 120: 0.05486021401244155}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/four_atom: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.000000000, stored 9.914407434023305e-193"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/laplace: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.612574396 vs 0.612574396"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/laplace: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u 119"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/laplace: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 107 flags differ"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/laplace: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/laplace: critical u",
+   "ok": true,
+   "detail": "validator 119, stored 119, p {119: 0.04533600123927086, 120: 0.054818595689669396}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/laplace: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {119: 0.04533600123927086, 120: 0.054818595689669396}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/laplace: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.000000000, stored 9.914407434023305e-193"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/steinke: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.611281476 vs 0.611281476"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/steinke_shifted: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.611298708 vs 0.611298708"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/gdp: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "107 entries, largest relative delta error 7.86e-07"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/gdp: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "3 entries, largest |p - 0.05| 6.34e-10"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/four_atom: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "107 entries, largest relative delta error 0.00e+00"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/four_atom: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "107 entries, largest |p - 0.05| 2.90e-13"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/laplace: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "107 entries, largest relative delta error 1.27e-07"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n10000/laplace: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "3 entries, largest |p - 0.05| 2.20e-13"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000: cell spec equals config entry 19",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000: cell_index is its config position",
+   "ok": true,
+   "detail": "stored 19, expected 19"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000: evaluation seed base",
+   "ok": true,
+   "detail": "stored 20261201, expected 20261201"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000: audit membership and order 0..999",
+   "ok": true,
+   "detail": "1000 records, n_audits 1000"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000: every u is an integer in [0, r]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000: per_u keys equal the observed u values",
+   "ok": true,
+   "detail": "284 keys, 284 observed"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000: u mean and sd",
+   "ok": true,
+   "detail": "mean 6667.189000 vs 6667.189000"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000: true eps by a second route",
+   "ok": true,
+   "detail": "validator 2.598807691, stored 2.598807701, diff 1.04e-08"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000: Beta weight integrates to 1 on the nodes",
+   "ok": true,
+   "detail": "0.999999999974"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/gdp: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.454553420 vs 1.454553420"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/gdp: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u 4722"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/gdp: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 284 flags differ"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/gdp: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/gdp: critical u",
+   "ok": true,
+   "detail": "validator 4722, stored 4722, p {4722: 0.04947584454201796, 4723: 0.05118536979493869}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/gdp: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {4722: 0.04947584454201796, 4723: 0.05118536979493869}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/gdp: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.000000000, stored 1.0676667118278686e-196"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/four_atom: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.668227977 vs 0.668227977"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/four_atom: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u 1324"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/four_atom: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 284 flags differ"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/four_atom: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/four_atom: critical u",
+   "ok": true,
+   "detail": "validator 1324, stored 1324, p {1324: 0.04731966427483788, 1325: 0.050172832473513895}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/four_atom: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {1324: 0.04731966427483788, 1325: 0.050172832473513895}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/four_atom: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.000000000, stored 0.0"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/laplace: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.668283611 vs 0.668283611"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/laplace: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u 1324"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/laplace: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 284 flags differ"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/laplace: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/laplace: critical u",
+   "ok": true,
+   "detail": "validator 1324, stored 1324, p {1324: 0.04720113165619358, 1325: 0.05004860468316596}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/laplace: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {1324: 0.04720113165619358, 1325: 0.05004860468316596}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/laplace: exact prediction P[T <= critical u]",
+   "ok": true,
+   "detail": "validator 0.000000000, stored 0.0"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/steinke: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.666925921 vs 0.666925921"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/steinke_shifted: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.666931948 vs 0.666931948"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/gdp: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "284 entries, largest relative delta error 7.76e-07"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/gdp: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "3 entries, largest |p - 0.05| 1.80e-09"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/four_atom: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "284 entries, largest relative delta error 0.00e+00"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/four_atom: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "284 entries, largest |p - 0.05| 2.65e-12"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/laplace: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "284 entries, largest relative delta error 1.27e-07"
+  },
+  {
+   "name": "S-sgm0.8q0.5-n100000/laplace: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "3 entries, largest |p - 0.05| 1.31e-12"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000: cell spec equals config entry 20",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-gauss1-balanced-n1000: cell_index is its config position",
+   "ok": true,
+   "detail": "stored 20, expected 20"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000: evaluation seed base",
+   "ok": true,
+   "detail": "stored 20261201, expected 20261201"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000: audit membership and order 0..999",
+   "ok": true,
+   "detail": "1000 records, n_audits 1000"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000: every u is an integer in [0, r]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-gauss1-balanced-n1000: per_u keys equal the observed u values",
+   "ok": true,
+   "detail": "29 keys, 29 observed"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000: u mean and sd",
+   "ok": true,
+   "detail": "mean 26.148000 vs 26.148000"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000: true eps by a second route",
+   "ok": true,
+   "detail": "validator 4.377178082, stored 4.377178096, diff 1.34e-08"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000: Beta weight integrates to 1 on the nodes",
+   "ok": true,
+   "detail": "1.000000000001"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000/gdp: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 3.566666884 vs 3.566666884"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000/gdp: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 51, stored 51, stored flags 51, critical u 18"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000/gdp: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 29 flags differ"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000/gdp: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000/gdp: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {18: 0.04882983643647952, 19: 0.07643255548302703}"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000/gdp: no prediction stored for the balanced rule",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-gauss1-balanced-n1000/four_atom: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.551667385 vs 1.551667385"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000/four_atom: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u -1"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000/four_atom: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 29 flags differ"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000/four_atom: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000/four_atom: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {0: 0.08238278068319904}"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000/four_atom: no prediction stored for the balanced rule",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-gauss1-balanced-n1000/laplace: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.551708156 vs 1.551708156"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000/laplace: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u -1"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000/laplace: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 29 flags differ"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000/laplace: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000/laplace: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {0: 0.0823765208166217}"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000/laplace: no prediction stored for the balanced rule",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-gauss1-balanced-n1000/steinke: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.549545434 vs 1.549545434"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000/steinke_shifted: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.549660248 vs 1.549660248"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000/gdp: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "29 entries, largest relative delta error 9.44e-07"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000/gdp: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "5 entries, largest |p - 0.05| 7.32e-10"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000/four_atom: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "29 entries, largest relative delta error 0.00e+00"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000/four_atom: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "29 entries, largest |p - 0.05| 7.87e-14"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000/laplace: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "29 entries, largest relative delta error 1.26e-07"
+  },
+  {
+   "name": "S-gauss1-balanced-n1000/laplace: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "3 entries, largest |p - 0.05| 7.13e-14"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000: cell spec equals config entry 21",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000: cell_index is its config position",
+   "ok": true,
+   "detail": "stored 21, expected 21"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000: evaluation seed base",
+   "ok": true,
+   "detail": "stored 20261201, expected 20261201"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000: audit membership and order 0..999",
+   "ok": true,
+   "detail": "1000 records, n_audits 1000"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000: every u is an integer in [0, r]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000: per_u keys equal the observed u values",
+   "ok": true,
+   "detail": "37 keys, 37 observed"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000: u mean and sd",
+   "ok": true,
+   "detail": "mean 67.500000 vs 67.500000"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000: true eps by a second route",
+   "ok": true,
+   "detail": "validator 2.598807691, stored 2.598807701, diff 1.04e-08"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000: Beta weight integrates to 1 on the nodes",
+   "ok": true,
+   "detail": "1.000000000001"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000/gdp: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.889715893 vs 0.889715893"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000/gdp: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u 37"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000/gdp: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 37 flags differ"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000/gdp: status counts",
+   "ok": true,
+   "detail": "{'nothing_rejected': 2, 'ok': 998}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000/gdp: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {37: 0.035860030428211294, 38: 0.05183202549212138}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000/gdp: no prediction stored for the balanced rule",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000/four_atom: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.422638057 vs 0.422638057"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000/four_atom: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u 7"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000/four_atom: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 37 flags differ"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000/four_atom: status counts",
+   "ok": true,
+   "detail": "{'nothing_rejected': 2, 'ok': 998}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000/four_atom: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {7: 0.030069222196245395, 8: 0.06040493962573004}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000/four_atom: no prediction stored for the balanced rule",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000/laplace: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.422700997 vs 0.422700997"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000/laplace: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u 7"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000/laplace: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 37 flags differ"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000/laplace: status counts",
+   "ok": true,
+   "detail": "{'nothing_rejected': 2, 'ok': 998}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000/laplace: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {7: 0.030061606136910664, 8: 0.06039134780499177}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000/laplace: no prediction stored for the balanced rule",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000/steinke: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.421470326 vs 0.421470326"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000/steinke_shifted: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.421520071 vs 0.421520071"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000/gdp: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "35 entries, largest relative delta error 7.88e-07"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000/gdp: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "2 entries, largest |p - 0.05| 2.01e-10"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000/four_atom: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "35 entries, largest relative delta error 0.00e+00"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000/four_atom: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "35 entries, largest |p - 0.05| 7.72e-14"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000/laplace: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "35 entries, largest relative delta error 1.28e-07"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n1000/laplace: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "2 entries, largest |p - 0.05| 7.31e-14"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000: cell spec equals config entry 22",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-gauss1-balanced-n10000: cell_index is its config position",
+   "ok": true,
+   "detail": "stored 22, expected 22"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000: evaluation seed base",
+   "ok": true,
+   "detail": "stored 20261201, expected 20261201"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000: audit membership and order 0..999",
+   "ok": true,
+   "detail": "1000 records, n_audits 1000"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000: every u is an integer in [0, r]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-gauss1-balanced-n10000: per_u keys equal the observed u values",
+   "ok": true,
+   "detail": "83 keys, 83 observed"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000: u mean and sd",
+   "ok": true,
+   "detail": "mean 261.839000 vs 261.839000"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000: true eps by a second route",
+   "ok": true,
+   "detail": "validator 4.377178082, stored 4.377178096, diff 1.34e-08"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000: Beta weight integrates to 1 on the nodes",
+   "ok": true,
+   "detail": "0.999999999997"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000/gdp: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 4.122917244 vs 4.122917244"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000/gdp: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 54, stored 54, stored flags 54, critical u 236"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000/gdp: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 83 flags differ"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000/gdp: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000/gdp: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {236: 0.0440502774635179, 237: 0.050695084880582775}"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000/gdp: no prediction stored for the balanced rule",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-gauss1-balanced-n10000/four_atom: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.784163700 vs 1.784163700"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000/four_atom: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u 16"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000/four_atom: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 83 flags differ"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000/four_atom: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000/four_atom: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {16: 0.03990559605813285, 17: 0.06378841690853587}"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000/four_atom: no prediction stored for the balanced rule",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-gauss1-balanced-n10000/laplace: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.784202116 vs 1.784202116"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000/laplace: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u 16"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000/laplace: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 83 flags differ"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000/laplace: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000/laplace: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {16: 0.039893316089739075, 17: 0.0637704252413068}"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000/laplace: no prediction stored for the balanced rule",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-gauss1-balanced-n10000/steinke: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.781742855 vs 1.781742855"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000/steinke_shifted: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.781787644 vs 1.781787644"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000/gdp: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "83 entries, largest relative delta error 9.28e-07"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000/gdp: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "5 entries, largest |p - 0.05| 2.21e-09"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000/four_atom: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "83 entries, largest relative delta error 0.00e+00"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000/four_atom: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "83 entries, largest |p - 0.05| 2.93e-13"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000/laplace: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "83 entries, largest relative delta error 1.25e-07"
+  },
+  {
+   "name": "S-gauss1-balanced-n10000/laplace: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "3 entries, largest |p - 0.05| 2.10e-13"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000: cell spec equals config entry 23",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000: cell_index is its config position",
+   "ok": true,
+   "detail": "stored 23, expected 23"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000: evaluation seed base",
+   "ok": true,
+   "detail": "stored 20261201, expected 20261201"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000: audit membership and order 0..999",
+   "ok": true,
+   "detail": "1000 records, n_audits 1000"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000: every u is an integer in [0, r]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000: per_u keys equal the observed u values",
+   "ok": true,
+   "detail": "116 keys, 116 observed"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000: u mean and sd",
+   "ok": true,
+   "detail": "mean 672.197000 vs 672.197000"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000: true eps by a second route",
+   "ok": true,
+   "detail": "validator 2.598807691, stored 2.598807701, diff 1.04e-08"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000: Beta weight integrates to 1 on the nodes",
+   "ok": true,
+   "detail": "0.999999999997"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000/gdp: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 1.299760189 vs 1.299760189"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000/gdp: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u 450"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000/gdp: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 116 flags differ"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000/gdp: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000/gdp: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {450: 0.04851864556280876, 451: 0.054062015584054934}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000/gdp: no prediction stored for the balanced rule",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000/four_atom: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.602262201 vs 0.602262201"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000/four_atom: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u 119"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000/four_atom: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 116 flags differ"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000/four_atom: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000/four_atom: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {119: 0.045371726205478385, 120: 0.05486021401244155}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000/four_atom: no prediction stored for the balanced rule",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000/laplace: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.602319613 vs 0.602319613"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000/laplace: exceedance count recomputed from u",
+   "ok": true,
+   "detail": "validator 0, stored 0, stored flags 0, critical u 119"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000/laplace: every per-u exceedance flag equals u <= critical u",
+   "ok": true,
+   "detail": "0 of 116 flags differ"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000/laplace: status counts",
+   "ok": true,
+   "detail": "{'ok': 1000}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000/laplace: critical u not numerically ambiguous",
+   "ok": true,
+   "detail": "p {119: 0.04533600123927086, 120: 0.054818595689669396}"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000/laplace: no prediction stored for the balanced rule",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000/steinke: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.601030733 vs 0.601030733"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000/steinke_shifted: eps mean, sd, min, max from per-audit values",
+   "ok": true,
+   "detail": "mean 0.601047886 vs 0.601047886"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000/gdp: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "116 entries, largest relative delta error 7.81e-07"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000/gdp: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "3 entries, largest |p - 0.05| 5.98e-10"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000/four_atom: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "116 entries, largest relative delta error 0.00e+00"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000/four_atom: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "116 entries, largest |p - 0.05| 2.91e-13"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000/laplace: stored eps is the (eps, delta) conversion of stored theta",
+   "ok": true,
+   "detail": "116 entries, largest relative delta error 1.27e-07"
+  },
+  {
+   "name": "S-sgm0.8q0.5-balanced-n10000/laplace: p-value at stored theta is 0.05",
+   "ok": true,
+   "detail": "3 entries, largest |p - 0.05| 1.83e-13"
+  },
+  {
+   "name": "all config cells have a record and a receipt",
+   "ok": true,
+   "detail": "24 records, 24 receipts, 24 cells"
+  },
+  {
+   "name": "summary.json has exactly the config cells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "summary.json equals every cell record's summary",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "every cell receipt holds the same record, cell spec, index and seed base",
+   "ok": true,
+   "detail": "24 of 24"
+  },
+  {
+   "name": "progress: start, one cell_done per cell in config order, end, no failures",
+   "ok": true,
+   "detail": "24 cell_done events"
+  },
+  {
+   "name": "primary: n_audits",
+   "ok": true,
+   "detail": "validator 1000, stored 1000"
+  },
+  {
+   "name": "primary: exceed_family",
+   "ok": true,
+   "detail": "validator 878, stored 878"
+  },
+  {
+   "name": "primary: exceed_control",
+   "ok": true,
+   "detail": "validator 41, stored 41"
+  },
+  {
+   "name": "primary: rate_family",
+   "ok": true,
+   "detail": "validator 0.878, stored 0.878"
+  },
+  {
+   "name": "primary: rate_control",
+   "ok": true,
+   "detail": "validator 0.041, stored 0.041"
+  },
+  {
+   "name": "primary: wilson95_family",
+   "ok": true,
+   "detail": "validator [0.8562557152982502, 0.8968512552866701], stored [0.8562557152982502, 0.8968512552866701]"
+  },
+  {
+   "name": "primary: wilson95_control",
+   "ok": true,
+   "detail": "validator [0.03036497108209831, 0.0551479932076413], stored [0.030364971082098315, 0.0551479932076413]"
+  },
+  {
+   "name": "primary: clopper_pearson95_control",
+   "ok": true,
+   "detail": "validator [0.02958016853403612, 0.05521245931529929], stored [0.02958016853403612, 0.05521245931529929]"
+  },
+  {
+   "name": "primary: discordant_family_only",
+   "ok": true,
+   "detail": "validator 837, stored 837"
+  },
+  {
+   "name": "primary: discordant_control_only",
+   "ok": true,
+   "detail": "validator 0, stored 0"
+  },
+  {
+   "name": "primary: mcnemar_exact_p",
+   "ok": true,
+   "detail": "validator 2.182346090406108e-252, stored 2.182346090406108e-252"
+  },
+  {
+   "name": "primary: binomial_p_family_above_nominal",
+   "ok": true,
+   "detail": "validator 0.0, stored 0.0"
+  },
+  {
+   "name": "primary: predicted_rate_family",
+   "ok": true,
+   "detail": "validator 0.8735265657768757, stored 0.8735265657779567"
+  },
+  {
+   "name": "primary: predicted_99_interval_counts",
+   "ok": true,
+   "detail": "validator [846, 900], stored [846, 900]"
+  },
+  {
+   "name": "primary: simulation_agrees_with_prediction",
+   "ok": true,
+   "detail": "validator True, stored True"
+  },
+  {
+   "name": "primary: decision",
+   "ok": true,
+   "detail": "validator supported, stored supported"
+  },
+  {
+   "name": "primary: family and control labels match the config",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary: control count inside the 99 percent interval of its exact prediction",
+   "ok": true,
+   "detail": "41 in [23, 54], prediction 0.037361"
+  },
+  {
+   "name": "secondary: simulated counts inside the 99 percent interval (stated 60 of 60)",
+   "ok": true,
+   "detail": "60 of 60"
+  },
+  {
+   "name": "secondary: four-atom count above 50 per 1,000 (stated 4 of 24, 51 to 56)",
+   "ok": true,
+   "detail": "4 of 24: [51, 53, 55, 56]"
+  },
+  {
+   "name": "secondary: Holm-adjusted McNemar below 0.01 (stated 16 of 24; others 7 with 0 discordant, 1 with 2)",
+   "ok": true,
+   "detail": "16 of 24; discordant in the others [0, 0, 0, 0, 0, 0, 0, 2]"
+  },
+  {
+   "name": "secondary: four-atom over Steinke within 1 percent of 1 (stated 5,959 of 5,959; GDP ratio 1.97 to 2.32)",
+   "ok": true,
+   "detail": "5959 of 5959; GDP over Steinke 1.967 to 2.321"
+  },
+  {
+   "name": "secondary: direction of the GDP mean (stated 15 of 15)",
+   "ok": true,
+   "detail": "15 of 15"
+  },
+  {
+   "name": "secondary: GDP balanced vs score on the Gaussian mechanism (stated 51 vs 49 and 54 vs 41)",
+   "ok": true,
+   "detail": "[('gaussian', 1000, 51, 49), ('gaussian', 10000, 54, 41), ('sgm', 1000, 0, 0), ('sgm', 10000, 0, 0)]"
+  },
+  {
+   "name": "secondary: Steinke et al. at 0 on the delta = 1e-2 randomized-response audits (stated 4,000 of 4,000)",
+   "ok": true,
+   "detail": "4000"
+  },
+  {
+   "name": "secondary: largest Steinke window difference (stated 0.047, rr delta 1e-4, n 1e3)",
+   "ok": true,
+   "detail": "0.0467 in S-rr3.2-d1e-4-n1000"
+  },
+  {
+   "name": "run receipt lists exactly the files in the run directory",
+   "ok": true,
+   "detail": "51 listed, 51 present"
+  },
+  {
+   "name": "sha256 of every run file matches the run receipt",
+   "ok": true,
+   "detail": "0 mismatches"
+  },
+  {
+   "name": "sealed files unchanged (sha256 against results/freeze.json)",
+   "ok": true,
+   "detail": "23 files, 0 changed"
+  },
+  {
+   "name": "run started after the seal",
+   "ok": true,
+   "detail": "sealed 2026-12-01T01:20:58+0530, started 2026-12-01T01:28:46+0530"
+  },
+  {
+   "name": "re-serializing the stored objects reproduces the stored bytes (needed for the hash corruption layer)",
+   "ok": true,
+   "detail": "26 of 26 files"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap the first two audit records of the primary cell",
+   "rejected": true,
+   "rejected_by_content_checks": true,
+   "rejected_by_hash_checks": true,
+   "failed_checks": [
+    "P-laplace0.8-n1000: audit membership and order 0..999",
+    "every cell receipt holds the same record, cell spec, index and seed base",
+    "sha256 of every run file matches the run receipt"
+   ]
+  },
+  {
+   "name": "reorder: swap the u values of two audits (indices kept)",
+   "rejected": true,
+   "rejected_by_content_checks": true,
+   "rejected_by_hash_checks": true,
+   "failed_checks": [
+    "every cell receipt holds the same record, cell spec, index and seed base",
+    "sha256 of every run file matches the run receipt"
+   ]
+  },
+  {
+   "name": "score change: one error count moved from the GDP critical u to critical u + 1",
+   "rejected": true,
+   "rejected_by_content_checks": true,
+   "rejected_by_hash_checks": true,
+   "failed_checks": [
+    "P-laplace0.8-n1000: u mean and sd",
+    "P-laplace0.8-n1000/gdp: eps mean, sd, min, max from per-audit values",
+    "P-laplace0.8-n1000/gdp: exceedance count recomputed from u",
+    "P-laplace0.8-n1000/four_atom: eps mean, sd, min, max from per-audit values",
+    "P-laplace0.8-n1000/laplace: eps mean, sd, min, max from per-audit values",
+    "P-laplace0.8-n1000/steinke: eps mean, sd, min, max from per-audit values"
+   ]
+  },
+  {
+   "name": "score change: one stored GDP eps raised by 1 percent",
+   "rejected": true,
+   "rejected_by_content_checks": true,
+   "rejected_by_hash_checks": true,
+   "failed_checks": [
+    "P-laplace0.8-n1000/gdp: eps mean, sd, min, max from per-audit values",
+    "P-laplace0.8-n1000/gdp: stored eps is the (eps, delta) conversion of stored theta",
+    "every cell receipt holds the same record, cell spec, index and seed base",
+    "sha256 of every run file matches the run receipt"
+   ]
+  },
+  {
+   "name": "membership change: last audit of the primary cell dropped",
+   "rejected": true,
+   "rejected_by_content_checks": true,
+   "rejected_by_hash_checks": true,
+   "failed_checks": [
+    "P-laplace0.8-n1000: audit membership and order 0..999",
+    "P-laplace0.8-n1000: u mean and sd",
+    "P-laplace0.8-n1000/gdp: eps mean, sd, min, max from per-audit values",
+    "P-laplace0.8-n1000/gdp: exceedance count recomputed from u",
+    "P-laplace0.8-n1000/gdp: status counts",
+    "P-laplace0.8-n1000/four_atom: eps mean, sd, min, max from per-audit values"
+   ]
+  },
+  {
+   "name": "membership change: an audit from another cell substituted for audit 999",
+   "rejected": true,
+   "rejected_by_content_checks": true,
+   "rejected_by_hash_checks": true,
+   "failed_checks": [
+    "P-laplace0.8-n1000: every u is an integer in [0, r]",
+    "every cell receipt holds the same record, cell spec, index and seed base",
+    "primary: exceed_family",
+    "primary: rate_family",
+    "primary: wilson95_family",
+    "primary: discordant_family_only"
+   ]
+  },
+  {
+   "name": "label flip: GDP and four-atom swapped in the per-u table and summary",
+   "rejected": true,
+   "rejected_by_content_checks": true,
+   "rejected_by_hash_checks": true,
+   "failed_checks": [
+    "P-laplace0.8-n1000/gdp: exceedance count recomputed from u",
+    "P-laplace0.8-n1000/gdp: every per-u exceedance flag equals u <= critical u",
+    "P-laplace0.8-n1000/gdp: critical u",
+    "P-laplace0.8-n1000/gdp: exact prediction P[T <= critical u]",
+    "P-laplace0.8-n1000/four_atom: exceedance count recomputed from u",
+    "P-laplace0.8-n1000/four_atom: every per-u exceedance flag equals u <= critical u"
+   ]
+  },
+  {
+   "name": "label flip: one GDP exceedance flag set to false at the critical u",
+   "rejected": true,
+   "rejected_by_content_checks": true,
+   "rejected_by_hash_checks": true,
+   "failed_checks": [
+    "P-laplace0.8-n1000/gdp: exceedance count recomputed from u",
+    "P-laplace0.8-n1000/gdp: every per-u exceedance flag equals u <= critical u",
+    "every cell receipt holds the same record, cell spec, index and seed base",
+    "sha256 of every run file matches the run receipt"
+   ]
+  },
+  {
+   "name": "changed seed: seed base 20261201 replaced by the development base 7",
+   "rejected": true,
+   "rejected_by_content_checks": true,
+   "rejected_by_hash_checks": true,
+   "failed_checks": [
+    "P-laplace0.8-n1000: evaluation seed base",
+    "every cell receipt holds the same record, cell spec, index and seed base",
+    "sha256 of every run file matches the run receipt"
+   ]
+  },
+  {
+   "name": "changed seed: cell index 0 replaced by 1",
+   "rejected": true,
+   "rejected_by_content_checks": true,
+   "rejected_by_hash_checks": true,
+   "failed_checks": [
+    "P-laplace0.8-n1000: cell_index is its config position",
+    "every cell receipt holds the same record, cell spec, index and seed base",
+    "sha256 of every run file matches the run receipt"
+   ]
+  },
+  {
+   "name": "edited endpoint: primary.json GDP count lowered by 5",
+   "rejected": true,
+   "rejected_by_content_checks": true,
+   "rejected_by_hash_checks": true,
+   "failed_checks": [
+    "primary: exceed_family",
+    "sha256 of every run file matches the run receipt"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.878,
+  "primary": {
+   "n_audits": 1000,
+   "exceed_family": 878,
+   "exceed_control": 41,
+   "rate_family": 0.878,
+   "rate_control": 0.041,
+   "wilson95_family": [
+    0.8562557152982502,
+    0.8968512552866701
+   ],
+   "wilson95_control": [
+    0.03036497108209831,
+    0.0551479932076413
+   ],
+   "clopper_pearson95_control": [
+    0.02958016853403612,
+    0.05521245931529929
+   ],
+   "discordant_family_only": 837,
+   "discordant_control_only": 0,
+   "mcnemar_exact_p": 2.182346090406108e-252,
+   "binomial_p_family_above_nominal": 0.0,
+   "predicted_rate_family": 0.8735265657768757,
+   "predicted_99_interval_counts": [
+    846,
+    900
+   ],
+   "simulation_agrees_with_prediction": true,
+   "decision": "supported"
+  },
+  "cells": {
+   "P-laplace0.8-n1000": {
+    "true_eps": 0.7999799999001576,
+    "theta_star": {
+     "four_atom": 0.7999799999001576,
+     "gdp": 0.21868123023185881,
+     "laplace": 0.8
+    },
+    "families": {
+     "gdp": {
+      "critical_u": 69,
+      "predicted": 0.8735265657768757,
+      "p_near_critical": {
+       "69": 0.04823132084031161,
+       "70": 0.06478583578257316
+      }
+     },
+     "four_atom": {
+      "critical_u": 50,
+      "predicted": 0.03736142227015879,
+      "p_near_critical": {
+       "50": 0.037388917556319436,
+       "51": 0.052285376017406696
+      }
+     },
+     "laplace": {
+      "critical_u": 50,
+      "predicted": 0.03736142227015879,
+      "p_near_critical": {
+       "50": 0.03736142227015879,
+       "51": 0.05224928266107893
+      }
+     }
+    },
+    "exceed_counts": {
+     "gdp": 878,
+     "four_atom": 41,
+     "laplace": 41
+    }
+   },
+   "S-laplace0.8-n100": {
+    "true_eps": 0.7999799999001576,
+    "theta_star": {
+     "four_atom": 0.7999799999001576,
+     "gdp": 0.21868123023185881,
+     "laplace": 0.8
+    },
+    "families": {
+     "gdp": {
+      "critical_u": 4,
+      "predicted": 0.20883691082565778,
+      "p_near_critical": {
+       "4": 0.046209328516847774,
+       "5": 0.11591990765262922
+      }
+     },
+     "four_atom": {
+      "critical_u": 2,
+      "predicted": 0.028908753258605317,
+      "p_near_critical": {
+       "2": 0.028915469856078152,
+       "3": 0.09076431458341985
+      }
+     },
+     "laplace": {
+      "critical_u": 2,
+      "predicted": 0.028908753258605317,
+      "p_near_critical": {
+       "2": 0.028908753258605317,
+       "3": 0.09074721328466856
+      }
+     }
+    },
+    "exceed_counts": {
+     "gdp": 213,
+     "four_atom": 30,
+     "laplace": 30
+    }
+   },
+   "S-laplace0.8-n10000": {
+    "true_eps": 0.7999799999001576,
+    "theta_star": {
+     "four_atom": 0.7999799999001576,
+     "gdp": 0.21868123023185881,
+     "laplace": 0.8
+    },
+    "families": {
+     "gdp": {
+      "critical_u": 773,
+      "predicted": 0.9999999999998292,
+      "p_near_critical": {
+       "773": 0.049238978231646066,
+       "774": 0.05407742320126531
+      }
+     },
+     "four_atom": {
+      "critical_u": 585,
+      "predicted": 0.04685485128503841,
+      "p_near_critical": {
+       "585": 0.0469606608322429,
+       "586": 0.051952783903619244
+      }
+     },
+     "laplace": {
+      "critical_u": 585,
+      "predicted": 0.04685485128503841,
+      "p_near_critical": {
+       "585": 0.04685485128503841,
+       "586": 0.0518380664077142
+      }
+     }
+    },
+    "exceed_counts": {
+     "gdp": 1000,
+     "four_atom": 45,
+     "laplace": 45
+    }
+   },
+   "S-laplace0.8-n100000": {
+    "true_eps": 0.7999799999001576,
+    "theta_star": {
+     "four_atom": 0.7999799999001576,
+     "gdp": 0.21868123023185881,
+     "laplace": 0.8
+    },
+    "families": {
+     "gdp": {
+      "critical_u": 7982,
+      "predicted": 0.9999999999999998,
+      "p_near_critical": {
+       "7982": 0.04903532665059405,
+       "7983": 0.05051635956241505
+      }
+     },
+     "four_atom": {
+      "critical_u": 6092,
+      "predicted": 0.04916256048609436,
+      "p_near_critical": {
+       "6092": 0.04951219215388806,
+       "6093": 0.05110173676734505
+      }
+     },
+     "laplace": {
+      "critical_u": 6092,
+      "predicted": 0.04916256048609436,
+      "p_near_critical": {
+       "6092": 0.04916256048609436,
+       "6093": 0.050743173292438604
+      }
+     }
+    },
+    "exceed_counts": {
+     "gdp": 1000,
+     "four_atom": 55,
+     "laplace": 55
+    }
+   },
+   "S-rr3.2-d1e-2-n100": {
+    "true_eps": 3.2,
+    "theta_star": {
+     "four_atom": 3.2,
+     "gdp": 1.2695880295109188,
+     "laplace": 3.2201006715542793
+    },
+    "families": {
+     "gdp": {
+      "critical_u": -1,
+      "predicted": 0.0,
+      "p_near_critical": {
+       "0": 0.20366092684302692
+      }
+     },
+     "four_atom": {
+      "critical_u": -1,
+      "predicted": 0.0,
+      "p_near_critical": {
+       "0": 0.4684561563097611
+      }
+     },
+     "laplace": {
+      "critical_u": -1,
+      "predicted": 0.0,
+      "p_near_critical": {
+       "0": 0.4568168985853668
+      }
+     }
+    },
+    "exceed_counts": {
+     "gdp": 0,
+     "four_atom": 0,
+     "laplace": 0
+    }
+   },
+   "S-rr3.2-d1e-2-n1000": {
+    "true_eps": 3.2,
+    "theta_star": {
+     "four_atom": 3.2,
+     "gdp": 1.2695880295109188,
+     "laplace": 3.2201006715542793
+    },
+    "families": {
+     "gdp": {
+      "critical_u": 8,
+      "predicted": 0.6714620127188698,
+      "p_near_critical": {
+       "8": 0.03109493614107009,
+       "9": 0.059857946586183576
+      }
+     },
+     "four_atom": {
+      "critical_u": 2,
+      "predicted": 0.01956637305301219,
+      "p_near_critical": {
+       "2": 0.01956637305301219,
+       "3": 0.058138805998977985
+      }
+     },
+     "laplace": {
+      "critical_u": 3,
+      "predicted": 0.058138805998977985,
+      "p_near_critical": {
+       "3": 0.049271585341327105,
+       "4": 0.1144850156390624
+      }
+     }
+    },
+    "exceed_counts": {
+     "gdp": 653,
+     "four_atom": 16,
+     "laplace": 55
+    }
+   },
+   "S-rr3.2-d1e-2-n10000": {
+    "true_eps": 3.2,
+    "theta_star": {
+     "four_atom": 3.2,
+     "gdp": 1.2695880295109188,
+     "laplace": 3.2201006715542793
+    },
+    "families": {
+     "gdp": {
+      "critical_u": 131,
+      "predicted": 0.9999999995367695,
+      "p_near_critical": {
+       "131": 0.046395614788290046,
+       "132": 0.05548674574888247
+      }
+     },
+     "four_atom": {
+      "critical_u": 60,
+      "predicted": 0.04662396946792652,
+      "p_near_critical": {
+       "60": 0.04662396946792652,
+       "61": 0.060247227631201564
+      }
+     },
+     "laplace": {
+      "critical_u": 62,
+      "predicted": 0.0767120549206476,
+      "p_near_critical": {
+       "62": 0.04428338658835486,
+       "63": 0.057152818589528864
+      }
+     }
+    },
+    "exceed_counts": {
+     "gdp": 1000,
+     "four_atom": 56,
+     "laplace": 81
+    }
+   },
+   "S-rr3.2-d1e-2-n100000": {
+    "true_eps": 3.2,
+    "theta_star": {
+     "four_atom": 3.2,
+     "gdp": 1.2695880295109188,
+     "laplace": 3.2201006715542793
+    },
+    "families": {
+     "gdp": {
+      "critical_u": 1450,
+      "predicted": 0.9999999999999998,
+      "p_near_critical": {
+       "1450": 0.047768028149689536,
+       "1451": 0.05048488310582517
+      }
+     },
+     "four_atom": {
+      "critical_u": 699,
+      "predicted": 0.04661309891132675,
+      "p_near_critical": {
+       "699": 0.04661309891132675,
+       "700": 0.05044804227351994
+      }
+     },
+     "laplace": {
+      "critical_u": 723,
+      "predicted": 0.22092453934851297,
+      "p_near_critical": {
+       "723": 0.048537535170970446,
+       "724": 0.052432930337760655
+      }
+     }
+    },
+    "exceed_counts": {
+     "gdp": 1000,
+     "four_atom": 53,
+     "laplace": 250
+    }
+   },
+   "S-rr3.2-d1e-4-n100": {
+    "true_eps": 3.2000000000000006,
+    "theta_star": {
+     "four_atom": 3.2000000000000006,
+     "gdp": 0.8637651288306298,
+     "laplace": 3.200200009999147
+    },
+    "families": {
+     "gdp": {
+      "critical_u": 0,
+      "predicted": 0.4499318995336678,
+      "p_near_critical": {
+       "0": 0.025520706741512772,
+       "1": 0.12699873033514128
+      }
+     },
+     "four_atom": {
+      "critical_u": -1,
+      "predicted": 0.0,
+      "p_near_critical": {
+       "0": 0.44993189953366797
+      }
+     },
+     "laplace": {
+      "critical_u": -1,
+      "predicted": 0.0,
+      "p_near_critical": {
+       "0": 0.44981899630015104
+      }
+     }
+    },
+    "exceed_counts": {
+     "gdp": 488,
+     "four_atom": 0,
+     "laplace": 0
+    }
+   },
+   "S-rr3.2-d1e-4-n1000": {
+    "true_eps": 3.2000000000000006,
+    "theta_star": {
+     "four_atom": 3.2000000000000006,
+     "gdp": 0.8637651288306298,
+     "laplace": 3.200200009999147
+    },
+    "families": {
+     "gdp": {
+      "critical_u": 24,
+      "predicted": 0.9999996247774573,
+      "p_near_critical": {
+       "24": 0.04114893859344821,
+       "25": 0.06242139154414622
+      }
+     },
+     "four_atom": {
+      "critical_u": 3,
+      "predicted": 0.04453713415118259,
+      "p_near_critical": {
+       "3": 0.04453713415118269,
+       "4": 0.10512665336084363
+      }
+     },
+     "laplace": {
+      "critical_u": 3,
+      "predicted": 0.04453713415118259,
+      "p_near_critical": {
+       "3": 0.04446254568889341,
+       "4": 0.10497772816427328
+      }
+     }
+    },
+    "exceed_counts": {
+     "gdp": 1000,
+     "four_atom": 43,
+     "laplace": 43
+    }
+   },
+   "S-rr3.2-d1e-4-n10000": {
+    "true_eps": 3.2000000000000006,
+    "theta_star": {
+     "four_atom": 3.2000000000000006,
+     "gdp": 0.8637651288306298,
+     "laplace": 3.200200009999147
+    },
+    "families": {
+     "gdp": {
+      "critical_u": 306,
+      "predicted": 0.9999999999999999,
+      "p_near_critical": {
+       "306": 0.04481819102236008,
+       "307": 0.050849497916821494
+      }
+     },
+     "four_atom": {
+      "critical_u": 63,
+      "predicted": 0.04065157407981,
+      "p_near_critical": {
+       "63": 0.04065157407981027,
+       "64": 0.05258395343205438
+      }
+     },
+     "laplace": {
+      "critical_u": 63,
+      "predicted": 0.04065157407981,
+      "p_near_critical": {
+       "63": 0.04041694035055196,
+       "64": 0.05229474104041139
+      }
+     }
+    },
+    "exceed_counts": {
+     "gdp": 1000,
+     "four_atom": 44,
+     "laplace": 44
+    }
+   },
+   "S-rr3.2-d1e-4-n100000": {
+    "true_eps": 3.2000000000000006,
+    "theta_star": {
+     "four_atom": 3.2000000000000006,
+     "gdp": 0.8637651288306298,
+     "laplace": 3.200200009999147
+    },
+    "families": {
+     "gdp": {
+      "critical_u": 3260,
+      "predicted": 0.9999999999999998,
+      "p_near_critical": {
+       "3260": 0.04830144672343299,
+       "3261": 0.05022411160675951
+      }
+     },
+     "four_atom": {
+      "critical_u": 737,
+      "predicted": 0.04783842471856304,
+      "p_near_critical": {
+       "737": 0.04783842471856393,
+       "738": 0.05165321278752769
+      }
+     },
+     "laplace": {
+      "critical_u": 737,
+      "predicted": 0.04783842471856304,
+      "p_near_critical": {
+       "737": 0.04697767666915149,
+       "738": 0.05073778921693682
+      }
+     }
+    },
+    "exceed_counts": {
+     "gdp": 1000,
+     "four_atom": 51,
+     "laplace": 51
+    }
+   },
+   "S-gauss1-n100": {
+    "true_eps": 4.377178082283432,
+    "theta_star": {
+     "four_atom": 4.377178082283432,
+     "gdp": 1.0000000000000004,
+     "laplace": 4.377198082383284
+    },
+    "families": {
+     "gdp": {
+      "critical_u": -1,
+      "predicted": 0.0,
+      "p_near_critical": {
+       "0": 0.05961267347996104
+      }
+     },
+     "four_atom": {
+      "critical_u": -1,
+      "predicted": 0.0,
+      "p_near_critical": {
+       "0": 0.7790828506596086
+      }
+     },
+     "laplace": {
+      "critical_u": -1,
+      "predicted": 0.0,
+      "p_near_critical": {
+       "0": 0.7790769305857241
+      }
+     }
+    },
+    "exceed_counts": {
+     "gdp": 0,
+     "four_atom": 0,
+     "laplace": 0
+    }
+   },
+   "S-gauss1-n1000": {
+    "true_eps": 4.377178082283432,
+    "theta_star": {
+     "four_atom": 4.377178082283432,
+     "gdp": 1.0000000000000004,
+     "laplace": 4.377198082383284
+    },
+    "families": {
+     "gdp": {
+      "critical_u": 18,
+      "predicted": 0.04882983643647899,
+      "p_near_critical": {
+       "18": 0.04882983643647952,
+       "19": 0.07643255548302703
+      }
+     },
+     "four_atom": {
+      "critical_u": -1,
+      "predicted": 0.0,
+      "p_near_critical": {
+       "0": 0.08238278068319904
+      }
+     },
+     "laplace": {
+      "critical_u": -1,
+      "predicted": 0.0,
+      "p_near_critical": {
+       "0": 0.0823765208166217
+      }
+     }
+    },
+    "exceed_counts": {
+     "gdp": 49,
+     "four_atom": 0,
+     "laplace": 0
+    }
+   },
+   "S-gauss1-n10000": {
+    "true_eps": 4.377178082283432,
+    "theta_star": {
+     "four_atom": 4.377178082283432,
+     "gdp": 1.0000000000000004,
+     "laplace": 4.377198082383284
+    },
+    "families": {
+     "gdp": {
+      "critical_u": 236,
+      "predicted": 0.044050277463516224,
+      "p_near_critical": {
+       "236": 0.0440502774635179,
+       "237": 0.050695084880582775
+      }
+     },
+     "four_atom": {
+      "critical_u": 16,
+      "predicted": 5.029661222438788e-95,
+      "p_near_critical": {
+       "16": 0.03990559605813285,
+       "17": 0.06378841690853587
+      }
+     },
+     "laplace": {
+      "critical_u": 16,
+      "predicted": 5.029661222438788e-95,
+      "p_near_critical": {
+       "16": 0.039893316089739075,
+       "17": 0.0637704252413068
+      }
+     }
+    },
+    "exceed_counts": {
+     "gdp": 41,
+     "four_atom": 0,
+     "laplace": 0
+    }
+   },
+   "S-gauss1-n100000": {
+    "true_eps": 4.377178082283432,
+    "theta_star": {
+     "four_atom": 4.377178082283432,
+     "gdp": 1.0000000000000004,
+     "laplace": 4.377198082383284
+    },
+    "families": {
+     "gdp": {
+      "critical_u": 2543,
+      "predicted": 0.04982903398138072,
+      "p_near_critical": {
+       "2543": 0.04982903398138519,
+       "2544": 0.05201247414462962
+      }
+     },
+     "four_atom": {
+      "critical_u": 222,
+      "predicted": 0.0,
+      "p_near_critical": {
+       "222": 0.04915980045333716,
+       "223": 0.05626711680147435
+      }
+     },
+     "laplace": {
+      "critical_u": 222,
+      "predicted": 0.0,
+      "p_near_critical": {
+       "222": 0.04911187588046437,
+       "223": 0.056213732424897106
+      }
+     }
+    },
+    "exceed_counts": {
+     "gdp": 53,
+     "four_atom": 0,
+     "laplace": 0
+    }
+   },
+   "S-sgm0.8q0.5-n100": {
+    "true_eps": 2.5988076907970687,
+    "theta_star": {
+     "four_atom": 2.5988076907970687,
+     "gdp": 0.6334118405165816,
+     "laplace": 2.5988276908969157
+    },
+    "families": {
+     "gdp": {
+      "critical_u": 1,
+      "predicted": 0.0033504048466340094,
+      "p_near_critical": {
+       "1": 0.029316667588816937,
+       "2": 0.10527323373885172
+      }
+     },
+     "four_atom": {
+      "critical_u": -1,
+      "predicted": 0.0,
+      "p_near_critical": {
+       "0": 0.23824181780783843
+      }
+     },
+     "laplace": {
+      "critical_u": -1,
+      "predicted": 0.0,
+      "p_near_critical": {
+       "0": 0.23823069784414078
+      }
+     }
+    },
+    "exceed_counts": {
+     "gdp": 2,
+     "four_atom": 0,
+     "laplace": 0
+    }
+   },
+   "S-sgm0.8q0.5-n1000": {
+    "true_eps": 2.5988076907970687,
+    "theta_star": {
+     "four_atom": 2.5988076907970687,
+     "gdp": 0.6334118405165816,
+     "laplace": 2.5988276908969157
+    },
+    "families": {
+     "gdp": {
+      "critical_u": 37,
+      "predicted": 2.4544606238383318e-06,
+      "p_near_critical": {
+       "37": 0.035860030428211294,
+       "38": 0.05183202549212138
+      }
+     },
+     "four_atom": {
+      "critical_u": 7,
+      "predicted": 1.67945045297196e-25,
+      "p_near_critical": {
+       "7": 0.030069222196245395,
+       "8": 0.06040493962573004
+      }
+     },
+     "laplace": {
+      "critical_u": 7,
+      "predicted": 1.67945045297196e-25,
+      "p_near_critical": {
+       "7": 0.030061606136910664,
+       "8": 0.06039134780499177
+      }
+     }
+    },
+    "exceed_counts": {
+     "gdp": 0,
+     "four_atom": 0,
+     "laplace": 0
+    }
+   },
+   "S-sgm0.8q0.5-n10000": {
+    "true_eps": 2.5988076907970687,
+    "theta_star": {
+     "four_atom": 2.5988076907970687,
+     "gdp": 0.6334118405165816,
+     "laplace": 2.5988276908969157
+    },
+    "families": {
+     "gdp": {
+      "critical_u": 450,
+      "predicted": 2.434802998946329e-26,
+      "p_near_critical": {
+       "450": 0.04851864556280876,
+       "451": 0.054062015584054934
+      }
+     },
+     "four_atom": {
+      "critical_u": 119,
+      "predicted": 9.914410314415722e-193,
+      "p_near_critical": {
+       "119": 0.045371726205478385,
+       "120": 0.05486021401244155
+      }
+     },
+     "laplace": {
+      "critical_u": 119,
+      "predicted": 9.914410314415722e-193,
+      "p_near_critical": {
+       "119": 0.04533600123927086,
+       "120": 0.054818595689669396
+      }
+     }
+    },
+    "exceed_counts": {
+     "gdp": 0,
+     "four_atom": 0,
+     "laplace": 0
+    }
+   },
+   "S-sgm0.8q0.5-n100000": {
+    "true_eps": 2.5988076907970687,
+    "theta_star": {
+     "four_atom": 2.5988076907970687,
+     "gdp": 0.6334118405165816,
+     "laplace": 2.5988276908969157
+    },
+    "families": {
+     "gdp": {
+      "critical_u": 4722,
+      "predicted": 1.067667795550636e-196,
+      "p_near_critical": {
+       "4722": 0.04947584454201796,
+       "4723": 0.05118536979493869
+      }
+     },
+     "four_atom": {
+      "critical_u": 1324,
+      "predicted": 0.0,
+      "p_near_critical": {
+       "1324": 0.04731966427483788,
+       "1325": 0.050172832473513895
+      }
+     },
+     "laplace": {
+      "critical_u": 1324,
+      "predicted": 0.0,
+      "p_near_critical": {
+       "1324": 0.04720113165619358,
+       "1325": 0.05004860468316596
+      }
+     }
+    },
+    "exceed_counts": {
+     "gdp": 0,
+     "four_atom": 0,
+     "laplace": 0
+    }
+   },
+   "S-gauss1-balanced-n1000": {
+    "true_eps": 4.377178082283432,
+    "theta_star": {
+     "four_atom": 4.377178082283432,
+     "gdp": 1.0000000000000004,
+     "laplace": 4.377198082383284
+    },
+    "families": {
+     "gdp": {
+      "critical_u": 18,
+      "predicted": null,
+      "p_near_critical": {
+       "18": 0.04882983643647952,
+       "19": 0.07643255548302703
+      }
+     },
+     "four_atom": {
+      "critical_u": -1,
+      "predicted": null,
+      "p_near_critical": {
+       "0": 0.08238278068319904
+      }
+     },
+     "laplace": {
+      "critical_u": -1,
+      "predicted": null,
+      "p_near_critical": {
+       "0": 0.0823765208166217
+      }
+     }
+    },
+    "exceed_counts": {
+     "gdp": 51,
+     "four_atom": 0,
+     "laplace": 0
+    }
+   },
+   "S-sgm0.8q0.5-balanced-n1000": {
+    "true_eps": 2.5988076907970687,
+    "theta_star": {
+     "four_atom": 2.5988076907970687,
+     "gdp": 0.6334118405165816,
+     "laplace": 2.5988276908969157
+    },
+    "families": {
+     "gdp": {
+      "critical_u": 37,
+      "predicted": null,
+      "p_near_critical": {
+       "37": 0.035860030428211294,
+       "38": 0.05183202549212138
+      }
+     },
+     "four_atom": {
+      "critical_u": 7,
+      "predicted": null,
+      "p_near_critical": {
+       "7": 0.030069222196245395,
+       "8": 0.06040493962573004
+      }
+     },
+     "laplace": {
+      "critical_u": 7,
+      "predicted": null,
+      "p_near_critical": {
+       "7": 0.030061606136910664,
+       "8": 0.06039134780499177
+      }
+     }
+    },
+    "exceed_counts": {
+     "gdp": 0,
+     "four_atom": 0,
+     "laplace": 0
+    }
+   },
+   "S-gauss1-balanced-n10000": {
+    "true_eps": 4.377178082283432,
+    "theta_star": {
+     "four_atom": 4.377178082283432,
+     "gdp": 1.0000000000000004,
+     "laplace": 4.377198082383284
+    },
+    "families": {
+     "gdp": {
+      "critical_u": 236,
+      "predicted": null,
+      "p_near_critical": {
+       "236": 0.0440502774635179,
+       "237": 0.050695084880582775
+      }
+     },
+     "four_atom": {
+      "critical_u": 16,
+      "predicted": null,
+      "p_near_critical": {
+       "16": 0.03990559605813285,
+       "17": 0.06378841690853587
+      }
+     },
+     "laplace": {
+      "critical_u": 16,
+      "predicted": null,
+      "p_near_critical": {
+       "16": 0.039893316089739075,
+       "17": 0.0637704252413068
+      }
+     }
+    },
+    "exceed_counts": {
+     "gdp": 54,
+     "four_atom": 0,
+     "laplace": 0
+    }
+   },
+   "S-sgm0.8q0.5-balanced-n10000": {
+    "true_eps": 2.5988076907970687,
+    "theta_star": {
+     "four_atom": 2.5988076907970687,
+     "gdp": 0.6334118405165816,
+     "laplace": 2.5988276908969157
+    },
+    "families": {
+     "gdp": {
+      "critical_u": 450,
+      "predicted": null,
+      "p_near_critical": {
+       "450": 0.04851864556280876,
+       "451": 0.054062015584054934
+      }
+     },
+     "four_atom": {
+      "critical_u": 119,
+      "predicted": null,
+      "p_near_critical": {
+       "119": 0.045371726205478385,
+       "120": 0.05486021401244155
+      }
+     },
+     "laplace": {
+      "critical_u": 119,
+      "predicted": null,
+      "p_near_critical": {
+       "119": 0.04533600123927086,
+       "120": 0.054818595689669396
+      }
+     }
+    },
+    "exceed_counts": {
+     "gdp": 0,
+     "four_atom": 0,
+     "laplace": 0
+    }
+   }
+  }
+ },
+ "seconds": {
+  "independent_numbers": 40.8,
+  "total": 87.8
+ }
+}

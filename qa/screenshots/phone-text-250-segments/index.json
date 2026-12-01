@@ -1,0 +1,192 @@
+{
+ "captured_at": "2026-12-01T04:49:54.268Z",
+ "page": "website/dist/index.html served at /study/",
+ "viewport_width": 390,
+ "text_size_percent": 250,
+ "segment_height": 1600,
+ "page_height": 33208,
+ "segments": [
+  {
+   "file": "segment-01.png",
+   "page_y_from": 0,
+   "page_y_to": 1600
+  },
+  {
+   "file": "segment-02.png",
+   "page_y_from": 1600,
+   "page_y_to": 3200
+  },
+  {
+   "file": "segment-03.png",
+   "page_y_from": 3200,
+   "page_y_to": 4800
+  },
+  {
+   "file": "segment-04.png",
+   "page_y_from": 4800,
+   "page_y_to": 6400
+  },
+  {
+   "file": "segment-05.png",
+   "page_y_from": 6400,
+   "page_y_to": 8000
+  },
+  {
+   "file": "segment-06.png",
+   "page_y_from": 8000,
+   "page_y_to": 9600
+  },
+  {
+   "file": "segment-07.png",
+   "page_y_from": 9600,
+   "page_y_to": 11200
+  },
+  {
+   "file": "segment-08.png",
+   "page_y_from": 11200,
+   "page_y_to": 12800
+  },
+  {
+   "file": "segment-09.png",
+   "page_y_from": 12800,
+   "page_y_to": 14400
+  },
+  {
+   "file": "segment-10.png",
+   "page_y_from": 14400,
+   "page_y_to": 16000
+  },
+  {
+   "file": "segment-11.png",
+   "page_y_from": 16000,
+   "page_y_to": 17600
+  },
+  {
+   "file": "segment-12.png",
+   "page_y_from": 17600,
+   "page_y_to": 19200
+  },
+  {
+   "file": "segment-13.png",
+   "page_y_from": 19200,
+   "page_y_to": 20800
+  },
+  {
+   "file": "segment-14.png",
+   "page_y_from": 20800,
+   "page_y_to": 22400
+  },
+  {
+   "file": "segment-15.png",
+   "page_y_from": 22400,
+   "page_y_to": 24000
+  },
+  {
+   "file": "segment-16.png",
+   "page_y_from": 24000,
+   "page_y_to": 25600
+  },
+  {
+   "file": "segment-17.png",
+   "page_y_from": 25600,
+   "page_y_to": 27200
+  },
+  {
+   "file": "segment-18.png",
+   "page_y_from": 27200,
+   "page_y_to": 28800
+  },
+  {
+   "file": "segment-19.png",
+   "page_y_from": 28800,
+   "page_y_to": 30400
+  },
+  {
+   "file": "segment-20.png",
+   "page_y_from": 30400,
+   "page_y_to": 32000
+  },
+  {
+   "file": "segment-21.png",
+   "page_y_from": 31608,
+   "page_y_to": 33208
+  }
+ ],
+ "checks": [
+  {
+   "name": "tablet 200% text: skip link above the viewport until focused",
+   "ok": true,
+   "detail": {
+    "top": -75.1875,
+    "bottom": -8,
+    "left": 8,
+    "right": 242.59375
+   }
+  },
+  {
+   "name": "tablet 200% text: focused skip link inside the viewport",
+   "ok": true,
+   "detail": {
+    "top": 8,
+    "bottom": 75.1875,
+    "left": 8,
+    "right": 242.59375
+   }
+  },
+  {
+   "name": "phone 250% text: skip link above the viewport until focused",
+   "ok": true,
+   "detail": {
+    "top": -88,
+    "bottom": -8,
+    "left": 8,
+    "right": 295.25
+   }
+  },
+  {
+   "name": "phone 250% text: focused skip link inside the viewport",
+   "ok": true,
+   "detail": {
+    "top": 8,
+    "bottom": 88,
+    "left": 8,
+    "right": 295.25
+   }
+  },
+  {
+   "name": "focus ring on the audit input is not the accent",
+   "ok": true,
+   "detail": {
+    "accent": "#0c616e",
+    "accentRgb": "rgb(12, 97, 110)",
+    "valid": {
+     "outline": "solid 2px rgb(26, 34, 40)",
+     "border": "rgb(119, 130, 138)"
+    },
+    "rejected": {
+     "outline": "solid 2px rgb(26, 34, 40)",
+     "border": "rgb(12, 97, 110)"
+    }
+   }
+  },
+  {
+   "name": "page height unchanged by the taller capture viewport",
+   "ok": true,
+   "detail": {
+    "before": {
+     "width": 390,
+     "height": 33208
+    },
+    "after": {
+     "width": 390,
+     "height": 33208
+    }
+   }
+  },
+  {
+   "name": "segments cover the page from top to bottom",
+   "ok": true,
+   "detail": "21 segments over 33208 px"
+  }
+ ]
+}

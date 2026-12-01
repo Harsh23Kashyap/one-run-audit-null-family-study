@@ -1,0 +1,29 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-01T01:20:58+0530",
+ "files": {
+  "PROTOCOL.md": "48642beb519bef8ca5b5a313fc2865d95251c72ea0c02ea2bda6969dc8fb6728",
+  "environment/.python-version": "02e735b3dfe1c32833eb550b7ff8ffa17f5f2bc3fa1e7bae61a8f5a3883ce398",
+  "environment/pyproject.toml": "75d26fddcdbbbdf5f0a6750da850e7d65980e630f890b988c5328adaed21237c",
+  "environment/uv.lock": "5fd58202a4621a80c993afe48e47824a68d8651c42d401d125da9321521e953c",
+  "scripts/dev_power_check.py": "708b8a28b41acd7d71fecfab82653fab1ba497a8805253f1db8c421a9d9c6e1c",
+  "scripts/extension_config.json": "543285d5940bb695580f4ce7e6313dc1ce57b58a7e554f7787a8f57ea0a6cc7f",
+  "scripts/run_baseline.py": "bc04dbec9f86ecb64597b6455beb9df762711e4dbc8cf6c89d34e66acded0572",
+  "scripts/run_extension.py": "7ba8b26f64483fbc8e7e564524d49a056b0285834535edf6cb29a88b7b6b7f44",
+  "src/famaudit/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/famaudit/analysis.py": "6776566237a05a2a0c7f2e3bc76ce22ee0d63dd5765013289db90f7ffdc10ace",
+  "src/famaudit/cells.py": "f5e3f4b16cd817cf485bce8098dd1f25d45f5adb24e11edadde8f9baf746b558",
+  "src/famaudit/pairs.py": "b09eb3c55e2ce1cdfdfed75c303b8f87cbca6be60a0c5e063d2d62ec9556d6fc",
+  "src/famaudit/runio.py": "086f0df5fde54fab609ec05fd5815ae25b8a45cf61bd7678f27abc3a48bb9ca1",
+  "src/famaudit/search.py": "3f7c1e0e1e9e96b4b46dcaf8fdf768f03efddd525d2d52fa428b6c12d3f58554",
+  "src/famaudit/simulate.py": "dcd37779a5ecbef812df10828684580fd58d5cd2098eef4c5de450c7d40fa6a7",
+  "src/famaudit/stats.py": "dea944b373d342840c87eb252ba636539480daf6dc06e8d80cdd0bc43287c988",
+  "src/famaudit/steinke.py": "ca2bd3d020cbbf1b8a512ed9134900b843e21cb7dee9a74174a7ee94c678d20b",
+  "src/famaudit/tail.py": "4fb8597f981670b3fb7308ce9e51786e479fa75fa0eb262f043cc34136806cf3",
+  "tests/conftest.py": "70ee3774864d70d5002540c5aaefc5e6bbf5d493d76576dca7ab6ce8edf48b08",
+  "tests/test_pairs.py": "039d72c47a649cb1099b9902677e073ac9c135e0df32c4f805eccc3fdb37cdf3",
+  "tests/test_runner.py": "7cf12cdc4f8454f0d52f45b96960047e817047f53923aef5013057330a690657",
+  "tests/test_steinke.py": "2ad2dd1140a5f6c2c0df9037e419e1525dede0dc8b55b4d2cd8a3eb85f6b7a51",
+  "tests/test_tail_and_search.py": "8f53b119a6deff78138dff3a61f067f553e6973c908259f970dbbeedbb1b7b10"
+ }
+}
