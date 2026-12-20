@@ -66,7 +66,7 @@ cd website && npm ci && npx tsc --noEmit && npx vite build && npm run check && n
 - Ratios to Steinke et al.: `clean rerun`.
 - Baseline and Figure 3(b): `actual local execution`.
 - Protocol and cohort: `locally frozen`.
-- Website: `locally QA checked` (44 of 44 checks); hosting: `awaiting deployment`.
+- Website: original supplied QA record, `locally QA checked` (44 of 44 checks). The [live website](https://harsh23kashyap.github.io/one-run-audit-null-family-study/) and [publication workflow](https://github.com/Harsh23Kashyap/one-run-audit-null-family-study/actions/workflows/pages.yml) track the hosted presentation; website revisions do not imply a new scientific rerun.
 
 ## Limits
 
