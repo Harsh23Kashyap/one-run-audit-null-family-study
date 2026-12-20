@@ -5,13 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <meta name="color-scheme" content="light dark">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <title>One-run privacy audits when the null family does not fit the mechanism</title>
   <meta name="description" content="An independent study of Tight Privacy Audit in One Run: what the audit reports when its null family does not contain the mechanism, with every simulated audit open to inspection.">
-  <link rel="preload" href="/one-run-audit-null-family-study/assets/atkinson-hyperlegible-next-latin-wght-normal-BcXVPD7q.woff2" as="font" type="font/woff2" crossorigin>
-  <script type="module" crossorigin src="/one-run-audit-null-family-study/assets/main-DzWQmGxl.js"></script>
-  <link rel="stylesheet" crossorigin href="/one-run-audit-null-family-study/assets/main-hzQ5jJ5R.css">
-<link rel="stylesheet" href="/one-run-audit-null-family-study/mobile-case-access.css">
-<script defer src="/one-run-audit-null-family-study/mobile-case-access.js" data-case-href="#evidence-title" data-case-label="Inspect this audit"></script>
+  <link rel="preload" href="./assets/atkinson-hyperlegible-next-latin-wght-normal-BcXVPD7q.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="./assets/main-gOIAmuzt.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-9StoaBNg.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -21,17 +20,30 @@
   <main id="main">
     <section class="first" aria-labelledby="question">
       <div class="claim-col">
-        <h1 id="question">A privacy audit with a mismatched null family</h1>
+        <h1 id="question">One audit, two null families</h1>
         <p class="lede" data-claim="C0">The paper's Gaussian experiments search the GDP family, which contains the Gaussian mechanism; this study asks what a one-run audit reports when the searched family does not contain the mechanism.</p>
+        <p class="primary-action"><a class="button" id="inspect-saved" href="#evidence-title">Inspect this audit</a></p>
+        <section class="primary-comparison" aria-labelledby="comparison-title">
+          <h2 class="minor" id="comparison-title">Audits reporting above the known privacy loss</h2>
+          <p class="help" id="comparison-context">Loading the primary simulated setting</p>
+          <dl class="comparison-counts">
+            <div><dt>Gaussian (GDP) null family</dt><dd id="primary-gdp">—</dd></div>
+            <div><dt>Family-free null</dt><dd id="primary-control">—</dd></div>
+          </dl>
+          <details id="exact-primary" class="opening-detail"><summary>Full setup, finding and control</summary>
+            <p>A privacy audit with a mismatched null family</p>
         <h2 class="minor">What we found on a Laplace mechanism</h2>
         <p data-claim="C1">In 1,000 simulated one-run audits of a Laplace mechanism whose true eps is 0.79998 at delta = <span class="nb">1e-5</span> (1,000 canaries, 200 released guesses, 95 percent confidence), the audit that searched the Gaussian (GDP) null family reported an eps above the true eps in 878 of 1,000 (Wilson 95 percent interval 0.856 to 0.897).</p>
         <h2 class="minor">The control, on the same audits and in all 24 settings</h2>
         <p data-claim="C2">On the same 1,000 audits, the family-free (eps, delta) null, which assumes nothing about the mechanism's trade-off curve, reported an eps above the true eps in 41 (Wilson 95 percent interval 0.030 to 0.055; exact prediction 0.037).</p>
+
+          </details>
+        </section>
         <p class="limit" data-claim="C11">The family-free null exceeded in more than 50 of 1,000 audits in 4 of 24 settings (51 to 56), each inside the 99 percent interval of its own exact prediction (at most 0.049).</p>
         <div class="saved">
           <h2 class="minor">One saved audit from the Laplace setting</h2>
-          <p data-claim="C22">The first of those 1,000 audits got 67 of its 200 released guesses wrong; from that one count the GDP-family audit reported eps 0.903, above the true 0.79998, and the family-free audit reported 0.431.</p>
-          <a class="button" id="inspect-saved" href="#evidence-title">Inspect this audit</a>
+          <details id="saved-audit-details" class="opening-detail"><summary>What this saved audit reported</summary><p data-claim="C22">The first of those 1,000 audits got 67 of its 200 released guesses wrong; from that one count the GDP-family audit reported eps 0.903, above the true 0.79998, and the family-free audit reported 0.431.</p></details>
+
         </div>
       </div>
 
@@ -106,6 +118,7 @@
       </div>
     </section>
 
+    <details id="study-overview" class="study-context"><summary>What was replicated and extended</summary>
     <section class="statements" aria-labelledby="statements-title">
       <h2 id="statements-title">What was replicated, what was extended, what the inspector does</h2>
       <div class="three">
@@ -124,13 +137,16 @@
       </div>
     </section>
 
+    </details>
+
+    <details id="complete-study" class="study-context"><summary>Matched-family controls, other settings and failed predictions</summary>
     <div class="halves">
     <section class="prose" aria-labelledby="paper-title">
       <h2 id="paper-title">What the paper does</h2>
       <p>A one-run audit plants canaries in a single run of a mechanism, includes each one by a fair coin, and then guesses which canaries were included. Only the guesses with the most confident scores are released, and the audit counts the wrong ones among them.</p>
       <p>Earlier one-run audits were tight only for pure differential privacy. The paper's Theorem 1 compares the real audit with independent <span class="nb">f-DP</span> channels, which removes the dependence between guesses, and its Theorem 2 bounds the chance of that many wrong guesses or fewer for those channels. That bound becomes a test of the null hypothesis that the mechanism is <span class="nb">f-DP</span> for a given trade-off curve. The audit searches a family of curves for the strongest null it can reject at 95 percent confidence and reports the eps of that curve.</p>
       <p data-claim="C20">The paper's Appendix A turns the strongest rejected null into (eps, delta) through that null family's own trade-off curve; the authors' repository documentation states that the bound assumes the mechanism's curve is in the searched family.</p>
-      <details open data-open-wide>
+      <details data-open-wide>
         <summary>Reproduction method and limits</summary>
         <p>We wrote the tail bound, the three null families and Steinke et al.'s bound from the papers, without code from the authors' repository, which has no license. The repository was used only to compare outputs on shared inputs.</p>
         <p>The paper's <span class="nb">DP-SGD</span> audit was not reproduced; it needs a GPU.</p>
@@ -161,7 +177,7 @@
       <p data-claim="C15">A separately written validator that imports none of the study's code recomputed every count from the stored error counts with its own numerics, passed 936 of 936 checks and rejected 11 of 11 planted corruptions.</p>
       <p data-claim="C16">A clean rerun from a fresh environment with bytecode caches off reproduced all 24,000 audits' error counts exactly, with a largest float difference of 0, on the same laptop.</p>
 
-      <details open data-open-wide>
+      <details data-open-wide>
         <summary>The extension's other settings</summary>
         <h3>Randomized response at eps 3.2 and delta = <span class="nb">1e-2</span></h3>
         <p data-claim="C7">On the paper's randomized-response mechanism (eps = 3.2, delta = <span class="nb">1e-2</span>), the GDP family exceeded the true eps in 653 of 1,000 audits at n = 1,000 and in 1,000 of 1,000 at n = 10,000 and 100,000; the family-free null exceeded in 16, 56 and 53.</p>
@@ -173,6 +189,8 @@
       </details>
     </section>
     </div>
+
+    </details>
 
     <section class="disclosures" aria-labelledby="disclosures-title">
       <h2 id="disclosures-title">Methods, evidence and sources</h2>

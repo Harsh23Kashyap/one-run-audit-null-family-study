@@ -5,11 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <meta name="color-scheme" content="light dark">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <title>One-run privacy audits when the null family does not fit the mechanism</title>
   <meta name="description" content="An independent study of Tight Privacy Audit in One Run: what the audit reports when its null family does not contain the mechanism, with every simulated audit open to inspection.">
-  <link rel="preload" href="/one-run-audit-null-family-study/src/fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/mobile-case-access.css">
-<script defer src="/mobile-case-access.js" data-case-href="#evidence-title" data-case-label="Inspect this audit"></script>
+  <link rel="preload" href="./src/fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -19,17 +18,30 @@
   <main id="main">
     <section class="first" aria-labelledby="question">
       <div class="claim-col">
-        <h1 id="question">A privacy audit with a mismatched null family</h1>
+        <h1 id="question">One audit, two null families</h1>
         <p class="lede" data-claim="C0"><!--claim:C0--></p>
+        <p class="primary-action"><a class="button" id="inspect-saved" href="#evidence-title">Inspect this audit</a></p>
+        <section class="primary-comparison" aria-labelledby="comparison-title">
+          <h2 class="minor" id="comparison-title">Audits reporting above the known privacy loss</h2>
+          <p class="help" id="comparison-context">Loading the primary simulated setting</p>
+          <dl class="comparison-counts">
+            <div><dt>Gaussian (GDP) null family</dt><dd id="primary-gdp">—</dd></div>
+            <div><dt>Family-free null</dt><dd id="primary-control">—</dd></div>
+          </dl>
+          <details id="exact-primary" class="opening-detail"><summary>Full setup, finding and control</summary>
+            <p>A privacy audit with a mismatched null family</p>
         <h2 class="minor">What we found on a Laplace mechanism</h2>
         <p data-claim="C1"><!--claim:C1--></p>
         <h2 class="minor">The control, on the same audits and in all 24 settings</h2>
         <p data-claim="C2"><!--claim:C2--></p>
+
+          </details>
+        </section>
         <p class="limit" data-claim="C11"><!--claim:C11--></p>
         <div class="saved">
           <h2 class="minor">One saved audit from the Laplace setting</h2>
-          <p data-claim="C22"><!--claim:C22--></p>
-          <a class="button" id="inspect-saved" href="#evidence-title">Inspect this audit</a>
+          <details id="saved-audit-details" class="opening-detail"><summary>What this saved audit reported</summary><p data-claim="C22"><!--claim:C22--></p></details>
+
         </div>
       </div>
 
@@ -104,6 +116,7 @@
       </div>
     </section>
 
+    <details id="study-overview" class="study-context"><summary>What was replicated and extended</summary>
     <section class="statements" aria-labelledby="statements-title">
       <h2 id="statements-title">What was replicated, what was extended, what the inspector does</h2>
       <div class="three">
@@ -122,13 +135,16 @@
       </div>
     </section>
 
+    </details>
+
+    <details id="complete-study" class="study-context"><summary>Matched-family controls, other settings and failed predictions</summary>
     <div class="halves">
     <section class="prose" aria-labelledby="paper-title">
       <h2 id="paper-title">What the paper does</h2>
       <p>A one-run audit plants canaries in a single run of a mechanism, includes each one by a fair coin, and then guesses which canaries were included. Only the guesses with the most confident scores are released, and the audit counts the wrong ones among them.</p>
       <p>Earlier one-run audits were tight only for pure differential privacy. The paper's Theorem 1 compares the real audit with independent f-DP channels, which removes the dependence between guesses, and its Theorem 2 bounds the chance of that many wrong guesses or fewer for those channels. That bound becomes a test of the null hypothesis that the mechanism is f-DP for a given trade-off curve. The audit searches a family of curves for the strongest null it can reject at 95 percent confidence and reports the eps of that curve.</p>
       <p data-claim="C20"><!--claim:C20--></p>
-      <details open data-open-wide>
+      <details data-open-wide>
         <summary>Reproduction method and limits</summary>
         <p>We wrote the tail bound, the three null families and Steinke et al.'s bound from the papers, without code from the authors' repository, which has no license. The repository was used only to compare outputs on shared inputs.</p>
         <p>The paper's DP-SGD audit was not reproduced; it needs a GPU.</p>
@@ -159,7 +175,7 @@
       <p data-claim="C15"><!--claim:C15--></p>
       <p data-claim="C16"><!--claim:C16--></p>
 
-      <details open data-open-wide>
+      <details data-open-wide>
         <summary>The extension's other settings</summary>
         <h3>Randomized response at eps 3.2 and delta = 1e-2</h3>
         <p data-claim="C7"><!--claim:C7--></p>
@@ -171,6 +187,8 @@
       </details>
     </section>
     </div>
+
+    </details>
 
     <section class="disclosures" aria-labelledby="disclosures-title">
       <h2 id="disclosures-title">Methods, evidence and sources</h2>
@@ -220,5 +238,5 @@
   </footer>
   <noscript><p class="noscript">The audit inspector needs JavaScript. The findings and claims on this page do not.</p></noscript>
   <script type="module" src="/src/main.ts"></script>
-</body>
+<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/one-run-audit-null-family-study">Source and supplied research evidence</a></p></body>
 </html>

@@ -81,7 +81,7 @@ def main():
         "primary_cell": report["primary_cell"],
         "saved_example": {"cell": report["primary_cell"], "audit": 0, "claim": "C22"},
         "validation": {"file": VALIDATION, "passed": validation["passed"], "sha256": sha256(os.path.join(PKG, VALIDATION))},
-        "rerun": {"file": "results/rerun.json", "matched": load("results/rerun.json")["matched"]},
+        "rerun": {"file": "results/rerun.public.json", "matched": load("results/rerun.public.json")["matched"]},
         "cells": cells,
     }
     body = json.dumps(data, sort_keys=True)

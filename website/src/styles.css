@@ -222,3 +222,21 @@ details > h3 { font-size: 1rem; }
   .replay, .export button, .skip { display: none; }
   html { background: #ffffff; color: #1a2228; }
 }
+
+.primary-comparison { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+.comparison-counts[hidden] { display: none; }
+.comparison-counts { display: grid; gap: 16px; margin: 20px 0; }
+.comparison-counts > div { display: grid; gap: 4px; }
+.comparison-counts dt { color: var(--ink-2); }
+.comparison-counts dd { margin: 0; font-family: var(--mono); font-size: clamp(1.5rem, 2.5vw, 2rem); line-height: 1.2; font-variant-numeric: tabular-nums; }
+.opening-detail { border: 0; border-top: 1px solid var(--line); border-radius: 0; background: transparent; margin-top: 16px; }
+.opening-detail > summary { gap: 8px; min-height: 44px; padding: 12px 0; cursor: pointer; color: var(--ink-2); }
+.opening-detail > p { margin: 12px 0; }
+
+.opening-detail > summary::before { content: "+"; }
+.opening-detail[open] > summary::before { content: "−"; }
+
+.study-context { margin: 16px 0; }
+.study-context > summary::before { content: "+"; margin-right: 8px; }
+.study-context[open] > summary::before { content: "−"; }
+.study-context > .statements, .study-context > .halves { border: 0; padding: 16px 0; }

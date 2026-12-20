@@ -55,7 +55,7 @@ The runner refuses to start if a sealed file changed or the output folder exists
 Build and preview the site:
 
 ```
-cd website && npm ci && npm run build && npm run check && npm run preview
+cd website && npm ci && npx tsc --noEmit && npx vite build && npm run check && npm run preview
 ```
 
 `SITE_BASE` sets the base path (default `./`). The preview binds 127.0.0.1. In this public tree the data step of `npm run build` stops, because two of the files it hash-checks (the sealed protocol and the run receipt) are kept private (`PUBLIC_REDACTIONS.md`); `npx tsc && npx vite build` skips that step and uses the committed `website/public/data.json`.

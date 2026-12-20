@@ -198,7 +198,14 @@ function wire(): void {
     playback?.jump(BATCHES - 1);
     setPlayState("ready");
   });
-  const syncMotion = () => { $("#replay").hidden = reducedMotion.matches; };
+  const syncMotion = () => {
+    $("#replay").hidden = reducedMotion.matches;
+    if (reducedMotion.matches) {
+      playback?.pause();
+      playback?.jump(BATCHES - 1);
+      setPlayState("ready");
+    }
+  };
   reducedMotion.addEventListener("change", syncMotion);
   syncMotion();
 }
@@ -209,10 +216,18 @@ async function start(): Promise<void> {
   status.setAttribute("aria-busy", "true");
   status.textContent = "Loading saved results";
   errorBox.hidden = true;
+  $(".comparison-counts").hidden = true;
+  $("#comparison-context").textContent = "Loading the primary simulated setting";
   setControlsEnabled(false);
   try {
     study = asStudy(await loadData());
+    // Keep the headline on the frozen primary cohort when the inspector changes setting.
+    const primary = study.cells.find((c) => c.id === study!.primary_cell)!;
+    $("#primary-gdp").textContent = overText(primary.families.gdp.exceed_count, primary.n_audits);
+    $("#primary-control").textContent = overText(primary.families.four_atom.exceed_count, primary.n_audits);
+    $("#comparison-context").textContent = `Primary setting: ${count(primary.n_audits)} simulated Laplace audits; true eps ${eps5(primary.true_eps)}, delta ${deltaText(primary.delta)}, 95 percent confidence.`;
     for (const c of study.cells) settingSel.add(new Option(settingLabel(c, study.primary_cell), c.id));
+    $(".comparison-counts").hidden = false;
     wire();
     const prefs = readPrefs<{ cell?: unknown; audit?: unknown; below?: unknown }>(PREFS_KEY, {});
     const below = prefs.below === "laplace" || prefs.below === "four_atom" ? prefs.below : "four_atom";
@@ -228,6 +243,7 @@ async function start(): Promise<void> {
     status.classList.add("done");
   } catch {
     study = null;
+    $("#comparison-context").textContent = "Primary summary unavailable. The fixed study claims below remain available; Retry reloads the saved data.";
     settingSel.replaceChildren();
     status.setAttribute("aria-busy", "false");
     status.textContent = "";

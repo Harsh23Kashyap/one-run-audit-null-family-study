@@ -2,15 +2,18 @@
 
 Static site for the study of "Tight Privacy Audit in One Run". It shows the paper's method, what was reproduced, the extension's result, and an inspector for every simulated audit, with a downloadable record and a checker.
 
-Build from this folder (Node 24 and Python 3 were used):
+Build the public website from this folder (Node 24 and Python 3 were used):
 
 ```
 npm ci
-npm run build    # writes public/data.json from validated results, type-checks, builds dist/
-npm run check    # projection check, then the export checker's self-test
+npx tsc --noEmit
+npx vite build
+npm run check
 ```
 
-`npm run build` stops if `results/eval-1-validation.json` did not pass or if any file it validated has changed. Set `SITE_BASE` to the path the host serves the site under (default `./`).
+This uses the committed public projection and checks every saved setting and claim against the published records. Its rerun reference points to the existing sanitized `results/rerun.public.json`; numerical results are unchanged.
+
+Full data regeneration via `npm run build` requires the original private protocol and execution receipt. Its strict input-hash gate remains in place and intentionally stops in this public derivative. See `PUBLIC_REDACTIONS.md`; no private input or scientific result is reconstructed by the website build. Set `SITE_BASE` to the path served by the host (default `./`).
 
 Files:
 
