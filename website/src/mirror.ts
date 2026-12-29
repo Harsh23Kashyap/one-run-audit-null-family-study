@@ -32,7 +32,8 @@ export function drawMirror(svg: SVGSVGElement, view: MirrorView, onPick: (u: num
   const { cell, below, audit, upto } = view;
   svg.replaceChildren();
   // The viewBox follows the rendered width so labels draw at their CSS pixel size on every screen.
-  const W = Math.round(Math.max(300, Math.min(900, svg.getBoundingClientRect().width || 640)));
+  const textScale = parseFloat(getComputedStyle(document.documentElement).fontSize) / 16;
+  const W = Math.round(Math.max(300, Math.min(900, svg.getBoundingClientRect().width / textScale || 640)));
   svg.setAttribute("viewBox", `0 0 ${W} 344`);
   const tally = new Map<number, number>();
   for (let i = 0; i < upto; i++) tally.set(cell.u[i], (tally.get(cell.u[i]) ?? 0) + 1);
@@ -51,7 +52,7 @@ export function drawMirror(svg: SVGSVGElement, view: MirrorView, onPick: (u: num
   for (let t = 0; t <= xMax + 1e-9; t += step) {
     const x = X(t);
     el("line", { class: "grid", x1: x, x2: x, y1: TOP_BASE - BAND, y2: BOTTOM_BASE + BAND }, svg);
-    const label = el("text", { class: "tick", x, y: BOTTOM_BASE + BAND + 18, "text-anchor": t === 0 ? "start" : "middle" }, svg);
+    const label = el("text", { class: "tick", x, y: BOTTOM_BASE + BAND + 18, "text-anchor": t === 0 ? "start" : Math.abs(t - xMax) < 1e-9 ? "end" : "middle" }, svg);
     label.textContent = Number(t.toFixed(2)).toString();
   }
   el("line", { class: "axis", x1: LEFT, x2: W - RIGHT, y1: TOP_BASE, y2: TOP_BASE }, svg);

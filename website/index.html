@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <meta name="color-scheme" content="light dark">
+  <!--study-data-digest-->
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <title>One-run privacy audits when the null family does not fit the mechanism</title>
   <meta name="description" content="An independent study of Tight Privacy Audit in One Run: what the audit reports when its null family does not contain the mechanism, with every simulated audit open to inspection.">
@@ -15,14 +16,14 @@
   <header class="masthead">
     <p class="study-line">Independent study of "Tight Privacy Audit in One Run" by Zihang Xiang, Tianhao Wang, Hanshen Xiao, Yuan Tian and Di Wang</p>
   </header>
-  <main id="main">
+  <main id="main" tabindex="-1">
     <section class="first" aria-labelledby="question">
       <div class="claim-col">
         <h1 id="question">One audit, two null families</h1>
         <p class="lede" data-claim="C0"><!--claim:C0--></p>
         <p class="primary-action"><a class="button" id="inspect-saved" href="#evidence-title">Inspect this audit</a></p>
         <section class="primary-comparison" aria-labelledby="comparison-title">
-          <h2 class="minor" id="comparison-title">Audits reporting above the known privacy loss</h2>
+          <h2 class="minor" id="comparison-title">Audits reporting above the mechanism’s true eps</h2>
           <p class="help" id="comparison-context">Loading the primary simulated setting</p>
           <dl class="comparison-counts">
             <div><dt>Gaussian (GDP) null family</dt><dd id="primary-gdp">—</dd></div>
@@ -73,7 +74,7 @@
               </fieldset>
             </div>
             <div id="legend" class="legend" aria-live="polite"></div>
-            <div class="mirror-wrap">
+            <div class="mirror-wrap" role="region" tabindex="0" aria-label="Calibration mirror; scroll horizontally for the complete chart">
               <svg id="mirror" class="mirror" viewBox="0 0 640 344" role="img" aria-labelledby="mirror-title mirror-summary"></svg>
               <p id="status" class="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
             </div>
@@ -82,7 +83,7 @@
               <button id="play" type="button" class="button quiet" disabled>Replay the audits</button>
               <button id="pause" type="button" class="button quiet" disabled>Pause</button>
               <button id="reset" type="button" class="button quiet" disabled>Show all</button>
-              <p class="help">Replay state: <span id="playstate">ready</span></p>
+              <p class="help" role="status">Replay state: <span id="playstate">ready</span></p>
             </div>
           </div>
           <div id="error" class="error" hidden>
@@ -112,7 +113,7 @@
       </div>
       <div class="export">
         <button id="export" type="button" class="button">Download this audit record</button>
-        <p class="help">The file names the package version, the sha256 of data.json and the claim ids it relates to. The checker check_export.py sits next to this page; run <code>python3 check_export.py record.json <span class="nb">--data</span> data.json</code> to compare a record with the published data.</p>
+        <p class="help">The file includes the package version, the canonical data hash and its claim ids. The checker check_export.py sits next to this page; run <code>python3 check_export.py record.json <span class="nb">--data</span> data.json</code> to compare a record with the published data.</p>
       </div>
     </section>
 
@@ -209,11 +210,11 @@
 
         <details>
           <summary>Evidence and how to check it</summary>
-          <p>The primary result, the control and every exceedance count carry the evidence labels "separately implemented local validation" and "clean rerun"; the ratios to Steinke et al. are "clean rerun"; the baseline is "actual local execution"; the protocol is "locally frozen". This page is "locally QA checked".</p>
+          <p>The primary result, the control and every exceedance count carry the evidence labels "separately implemented local validation" and "clean rerun"; the ratios to Steinke et al. are "clean rerun"; the baseline is "actual local execution"; the protocol is "locally frozen". The <a href="https://github.com/Harsh23Kashyap/one-run-audit-null-family-study/actions/workflows/pages.yml">publication workflow</a> checks the exact release files before publishing.</p>
           <ul class="files">
             <li><code>results/runs/eval-1/</code>: one record per setting, with every audit's error count and every family's reading.</li>
             <li><code>results/eval-1-validation.json</code>: the separate validator's checks and planted corruptions.</li>
-            <li><code>results/rerun.json</code>: the clean rerun compared with the run of record.</li>
+            <li><code>results/rerun.public.json</code>: the sanitized clean-rerun record, compared with the run of record.</li>
             <li><code>claims.json</code>: every sentence on this page with its evidence pointers.</li>
           </ul>
           <p>To rerun the validator from the package: <code>environment/.venv/bin/python <span class="nb">-B</span> validate/validate_eval.py <span class="nb">--run</span> results/runs/eval-1</code>. To check a downloaded record against the raw run as well: <code>python3 website/tools/check_export.py record.json <span class="nb">--data</span> website/dist/data.json <span class="nb">--run</span> results/runs/eval-1</code>.</p>
@@ -234,9 +235,10 @@
   </main>
   <footer class="footer">
     <p>Built by Harsh Kashyap.</p>
+    <p><a href="https://github.com/Harsh23Kashyap/one-run-audit-null-family-study">Code and saved results</a></p>
     <p>An independent study of "Tight Privacy Audit in One Run"; not affiliated with or endorsed by its authors.</p>
   </footer>
   <noscript><p class="noscript">The audit inspector needs JavaScript. The findings and claims on this page do not.</p></noscript>
   <script type="module" src="/src/main.ts"></script>
-<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/one-run-audit-null-family-study">Source and supplied research evidence</a></p></body>
+</body>
 </html>

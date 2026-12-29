@@ -63,7 +63,9 @@ function renderSummary(s: State): void {
   const scope = s.upto < c.n_audits ? `Replay at ${count(s.upto)} of ${count(c.n_audits)} audits. ` : "";
   $("#mirror-summary").textContent =
     `${scope}Out of ${count(c.n_audits)} audits in this setting, the ${FAMILY_NAME.gdp} read above the true eps ${eps5(c.true_eps)} in ${count(fam.gdp.exceed_count)} and the ${FAMILY_NAME[s.below]} in ${count(fam[s.below].exceed_count)}. ` +
-    `The outlined stems are audit ${count(s.audit + 1)}, which got ${count(u)} of ${count(c.r)} released guesses wrong.`;
+    (s.audit < s.upto
+      ? `The outlined stems are audit ${count(s.audit + 1)}, which got ${count(u)} of ${count(c.r)} released guesses wrong.`
+      : `The replay has not reached selected audit ${count(s.audit + 1)} yet. Its table still shows its saved readings: ${count(u)} of ${count(c.r)} released guesses were wrong.`);
 }
 
 function renderEvidence(s: State): void {
@@ -147,6 +149,7 @@ function exportRecord(): void {
 }
 
 function setPlayState(s: "ready" | "playing" | "paused" | "done"): void {
+  $("#legend").setAttribute("aria-live", s === "playing" ? "off" : "polite");
   playState.textContent = s;
   playBtn.disabled = s === "playing";
   pauseBtn.disabled = s !== "playing";
@@ -208,6 +211,12 @@ function wire(): void {
   };
   reducedMotion.addEventListener("change", syncMotion);
   syncMotion();
+  document.addEventListener("focusin", (event) => {
+    if (event.target instanceof Element && !event.target.closest("#replay")) playback?.pause();
+  });
+  new IntersectionObserver((entries) => {
+    if (!entries[0].isIntersecting) playback?.pause();
+  }, { threshold: 0.05 }).observe(svg);
 }
 
 async function start(): Promise<void> {
@@ -258,5 +267,8 @@ window.addEventListener("resize", () => {
   window.clearTimeout(resizeTimer);
   resizeTimer = window.setTimeout(() => { if (state) drawMirror(svg, state, pickU); }, 150);
 });
+new ResizeObserver(() => {
+  if (state) drawMirror(svg, state, pickU);
+}).observe($(".mirror-wrap"));
 $("#retry").addEventListener("click", () => void start());
 void start();

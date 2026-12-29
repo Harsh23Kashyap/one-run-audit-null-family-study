@@ -64,6 +64,7 @@ h3 { font-size: 1.25rem; }
 h2.minor { font-size: 1rem; font-weight: 500; color: var(--ink); margin-top: 8px; }
 p { margin: 0; }
 p, li, dd, td, th { hyphens: manual; }
+p, li, dd, td, th, h1, h2, h3, summary { overflow-wrap: anywhere; }
 /* Exponents such as 1e-5, terms such as DP-SGD and command flags never break at their hyphen. */
 .nb { white-space: nowrap; }
 :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
@@ -88,7 +89,7 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 32px; }
 .panel-head { display: grid; gap: 4px; }
 .panel-head h2.minor { margin-top: 0; }
 .panel-note, .help, .summary { color: var(--ink-3); font-size: 0.875rem; }
-.mirror-wrap { position: relative; }
+.mirror-wrap { position: relative; overflow-x: auto; max-width: 100%; }
 .status { position: absolute; inset: 0; display: grid; place-items: center; color: var(--ink-3); font-size: 0.9375rem; border: 1px dashed var(--line); border-radius: 8px; background: var(--panel); }
 /* Loaded: clipped to nothing but kept at full size, so the live region still reads and no 1 px text box remains. */
 .status.done { overflow: hidden; clip-path: inset(50%); pointer-events: none; border: 0; }
@@ -104,7 +105,7 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 32px; }
 .field { display: grid; gap: 4px; min-width: 0; }
 .field > label, legend { font-size: 0.875rem; color: var(--ink-2); }
 legend { padding: 0; }
-select, input[type="number"] { font: inherit; font-size: 0.9375rem; color: var(--ink); background: var(--panel); border: 1px solid var(--stem); border-radius: 8px; min-height: 40px; padding: 0 12px; width: 100%; min-width: 0; }
+select, input[type="number"] { font: inherit; font-size: 0.9375rem; color: var(--ink); background: var(--panel); border: 1px solid var(--stem); border-radius: 8px; min-height: 44px; padding: 0 12px; width: 100%; min-width: 0; }
 input[type="number"] { font-family: var(--mono); font-variant-numeric: tabular-nums; width: 6.5em; text-align: right; }
 input[aria-invalid="true"] { border-color: var(--accent); }
 .stepper { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
@@ -112,7 +113,7 @@ input[aria-invalid="true"] { border-color: var(--accent); }
 .compare label { display: flex; gap: 8px; align-items: center; font-size: 0.9375rem; min-height: 28px; }
 input[type="radio"] { accent-color: var(--ink); width: 16px; height: 16px; min-height: 0; margin: 0; }
 
-.button { font: inherit; font-size: 0.9375rem; font-weight: 500; display: inline-flex; align-items: center; justify-content: center; min-height: 40px; padding: 0 16px; border-radius: 8px; border: 1px solid var(--button); background: var(--button); color: var(--button-text); cursor: pointer; text-decoration: none; transition: background-color 120ms var(--ease), color 120ms var(--ease), transform 120ms var(--ease); }
+.button { font: inherit; font-size: 0.9375rem; font-weight: 500; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid var(--button); background: var(--button); color: var(--button-text); cursor: pointer; text-decoration: none; transition: transform 120ms var(--ease); }
 .button.quiet { background: transparent; color: var(--ink); border-color: var(--stem); padding: 0 12px; }
 .button:active { transform: translateY(1px); }
 .button:disabled { color: var(--ink-3); border-color: var(--line); background: transparent; cursor: default; transform: none; }
@@ -123,16 +124,17 @@ input[type="radio"] { accent-color: var(--ink); width: 16px; height: 16px; min-h
 
 .legend { display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 0.9375rem; color: var(--ink-2); }
 .legend .figure { font-family: var(--mono); font-variant-numeric: tabular-nums; font-size: 1.25rem; color: var(--ink); font-weight: 500; }
-.mirror { display: block; width: 100%; height: 344px; font-family: var(--mono); }
+.mirror { display: block; width: 100%; min-width: 18.75rem; height: 21.5rem; font-family: var(--mono); }
 .mirror .axis { stroke: var(--ink); stroke-width: 1; }
 .mirror .grid { stroke: var(--line); stroke-width: 1; }
-.mirror .tick { fill: var(--ink-3); font-size: 12px; font-variant-numeric: tabular-nums; }
-.mirror .band { fill: var(--ink-2); font-family: var(--sans); font-size: 13px; }
+.mirror .tick { fill: var(--ink-3); font-size: 14px; font-variant-numeric: tabular-nums; }
+.mirror .band { fill: var(--ink-2); font-family: var(--sans); font-size: 14px; }
 .mirror .stem { fill: var(--stem); }
 .mirror .stem.over { fill: var(--accent); }
 .mirror .stem.hit { cursor: pointer; }
+.mirror > line, .mirror > text, .mirror .stem:not(.hit), .mirror .pick, .mirror .link { pointer-events: none; }
 .mirror .truth { stroke: var(--ink); stroke-width: 1.5; stroke-dasharray: 4 3; }
-.mirror .truth-label { fill: var(--ink); font-size: 12px; }
+.mirror .truth-label { fill: var(--ink); font-size: 14px; }
 .mirror .pick { fill: none; stroke: var(--ink); stroke-width: 1.5; }
 .mirror .link { stroke: var(--ink); stroke-width: 1; }
 .summary { max-width: 68ch; }
@@ -179,9 +181,9 @@ input[type="radio"] { accent-color: var(--ink); width: 16px; height: 16px; min-h
 .export { display: grid; gap: 8px; justify-items: start; }
 .export .help { max-width: 72ch; }
 
-.statements { padding: 48px 0; border-top: 1px solid var(--line); display: grid; gap: 24px; }
+.statements { padding: 48px 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
 .three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
-.three > div { display: grid; gap: 8px; align-content: start; }
+.three > div { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; align-content: start; }
 .halves { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; border-top: 1px solid var(--line); align-items: start; }
 .prose { padding: 48px 0; display: grid; gap: 16px; max-width: 72ch; }
 .prose h3 { margin-top: 16px; }

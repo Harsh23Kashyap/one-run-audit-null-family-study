@@ -2,6 +2,10 @@
 
 An independent study of "Tight Privacy Audit in One Run" (Xiang, Wang, Xiao, Tian and Wang, arXiv 2509.08704v2). It reimplements the paper's Theorem 2 tail bound from the paper, checks it against the authors' code, runs one sealed extension, and ships a static website that lets a reader inspect every simulated audit.
 
+**[Open the study website](https://harsh23kashyap.github.io/one-run-audit-null-family-study/)** · [Paper](https://arxiv.org/abs/2509.08704) · [Findings and limits](FINDINGS.md) · [Website build guide](website/README.md)
+
+The website is public and needs no account. Choose a setting, compare the same saved audit under two null families, and download its record. The checker below can compare that download with both the website projection and the original saved run.
+
 ## The question
 
 The paper's Gaussian experiments search the GDP family, which contains the Gaussian mechanism; this study asks what a one-run audit reports when the searched family does not contain the mechanism.

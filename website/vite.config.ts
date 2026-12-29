@@ -1,9 +1,12 @@
 import { defineConfig, type Plugin } from "vite";
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
+import { createHash } from "node:crypto";
 
 // Claim sentences are written into the page at build time from claims.json, so the page and the ledger cannot drift.
 function claimSentences(): Plugin {
+  const dataPath = fileURLToPath(new URL("./public/data.json", import.meta.url));
+  const dataDigest = createHash("sha256").update(readFileSync(dataPath)).digest("hex");
   const path = fileURLToPath(new URL("../claims.json", import.meta.url));
   const claims = JSON.parse(readFileSync(path, "utf8")).claims as { id: string; text: string }[];
   const byId = new Map(claims.map((c) => [c.id, c.text]));
@@ -14,7 +17,7 @@ function claimSentences(): Plugin {
   return {
     name: "claim-sentences",
     transformIndexHtml(html) {
-      return html.replace(/<!--claim:(C\d+)-->/g, (_m, id: string) => {
+      return html.replace("<!--study-data-digest-->", `<meta name="study-data-sha256" content="${dataDigest}">`).replace(/<!--claim:(C\d+)-->/g, (_m, id: string) => {
         const text = byId.get(id);
         if (text === undefined) throw new Error(`claim ${id} is not in claims.json`);
         return escape(text);

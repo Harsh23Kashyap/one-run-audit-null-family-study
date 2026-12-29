@@ -5,8 +5,9 @@ export function downloadJson(filename: string, payload: object, data: StudyData,
   const body = { schema: 1, package_version: data.package_version, data_sha256: data.data_sha256, claim_ids: claimIds, exported_at: new Date().toISOString(), ...payload };
   const blob = new Blob([JSON.stringify(body, null, 1)], { type: "application/json" });
   const a = document.createElement("a");
-  a.href = URL.createObjectURL(blob);
+  const url = URL.createObjectURL(blob);
+  a.href = url;
   a.download = filename;
   a.click();
-  URL.revokeObjectURL(a.href);
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
