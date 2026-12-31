@@ -10,6 +10,11 @@
   <title>One-run privacy audits when the null family does not fit the mechanism</title>
   <meta name="description" content="An independent study of Tight Privacy Audit in One Run: what the audit reports when its null family does not contain the mechanism, with every simulated audit open to inspection.">
   <link rel="preload" href="./src/fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@media (max-width: 500px) {
+  main select { overflow: clip; }
+}
+</style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -29,7 +34,7 @@
             <div><dt>Gaussian (GDP) null family</dt><dd id="primary-gdp">—</dd></div>
             <div><dt>Family-free null</dt><dd id="primary-control">—</dd></div>
           </dl>
-          <details id="exact-primary" class="opening-detail"><summary>Full setup, finding and control</summary>
+          <details id="exact-primary" class="opening-detail"><summary>Audit settings and the matched control</summary>
             <p>A privacy audit with a mismatched null family</p>
         <h2 class="minor">What we found on a Laplace mechanism</h2>
         <p data-claim="C1"><!--claim:C1--></p>
@@ -41,7 +46,7 @@
         <p class="limit" data-claim="C11"><!--claim:C11--></p>
         <div class="saved">
           <h2 class="minor">One saved audit from the Laplace setting</h2>
-          <details id="saved-audit-details" class="opening-detail"><summary>What this saved audit reported</summary><p data-claim="C22"><!--claim:C22--></p></details>
+          <details id="saved-audit-details" class="opening-detail"><summary>Open the result for this saved audit</summary><p data-claim="C22"><!--claim:C22--></p></details>
 
         </div>
       </div>

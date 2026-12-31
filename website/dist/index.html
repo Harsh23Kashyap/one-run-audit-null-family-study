@@ -12,6 +12,11 @@
   <link rel="preload" href="./assets/atkinson-hyperlegible-next-latin-wght-normal-BcXVPD7q.woff2" as="font" type="font/woff2" crossorigin>
   <script type="module" crossorigin src="./assets/main-kqXfjCZ1.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/main-gsb253SQ.css">
+<style>
+@media (max-width: 500px) {
+  main select { overflow: clip; }
+}
+</style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -31,7 +36,7 @@
             <div><dt>Gaussian (GDP) null family</dt><dd id="primary-gdp">—</dd></div>
             <div><dt>Family-free null</dt><dd id="primary-control">—</dd></div>
           </dl>
-          <details id="exact-primary" class="opening-detail"><summary>Full setup, finding and control</summary>
+          <details id="exact-primary" class="opening-detail"><summary>Audit settings and the matched control</summary>
             <p>A privacy audit with a mismatched null family</p>
         <h2 class="minor">What we found on a Laplace mechanism</h2>
         <p data-claim="C1">In 1,000 simulated one-run audits of a Laplace mechanism whose true eps is 0.79998 at delta = <span class="nb">1e-5</span> (1,000 canaries, 200 released guesses, 95 percent confidence), the audit that searched the Gaussian (GDP) null family reported an eps above the true eps in 878 of 1,000 (Wilson 95 percent interval 0.856 to 0.897).</p>
@@ -43,7 +48,7 @@
         <p class="limit" data-claim="C11">The family-free null exceeded in more than 50 of 1,000 audits in 4 of 24 settings (51 to 56), each inside the 99 percent interval of its own exact prediction (at most 0.049).</p>
         <div class="saved">
           <h2 class="minor">One saved audit from the Laplace setting</h2>
-          <details id="saved-audit-details" class="opening-detail"><summary>What this saved audit reported</summary><p data-claim="C22">The first of those 1,000 audits got 67 of its 200 released guesses wrong; from that one count the GDP-family audit reported eps 0.903, above the true 0.79998, and the family-free audit reported 0.431.</p></details>
+          <details id="saved-audit-details" class="opening-detail"><summary>Open the result for this saved audit</summary><p data-claim="C22">The first of those 1,000 audits got 67 of its 200 released guesses wrong; from that one count the GDP-family audit reported eps 0.903, above the true 0.79998, and the family-free audit reported 0.431.</p></details>
 
         </div>
       </div>
